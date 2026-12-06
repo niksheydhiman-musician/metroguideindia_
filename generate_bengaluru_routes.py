@@ -158,19 +158,25 @@ def transfer_text(before: str, after: str, ids: list[str]) -> str:
 
 
 def gate_text(st: dict) -> str:
-    return "; ".join(f'{g["gate"]}: {g["direction"]}' for g in st["gates"])
+    gates = st.get("gates", [])
+    if not gates:
+        return ""
+    return "; ".join(f'{g["gate"]}: {g["direction"]}' for g in gates)
 
 
 def gates_table(st: dict) -> str:
-    rows = "".join(f'<tr><td>{esc(g["gate"])}</td><td>{esc(g["direction"])}</td></tr>' for g in st["gates"])
-    p = st["parking"]
-    parking = f'{p["twoWheelerCapacity"]} two-wheelers, {p["fourWheelerCapacity"]} cars and {p["bicycleCapacity"]} bicycles'
-    if not p["available"]:
-        parking = f'No vehicle parking listed; bicycle capacity {p["bicycleCapacity"]}'
-    feeder = "Feeder bus connection available; check the gate directions and current BMTC services." if st["feederBusAvailable"] else "Check BMTC for current feeder connections."
+    gates = st.get("gates", [])
+    if not gates:
+        return ""
+    rows = "".join(f'<tr><td>{esc(g["gate"])}</td><td>{esc(g["direction"])}</td></tr>' for g in gates)
+    p = st.get("parking", {})
+    parking = f'{p.get("twoWheelerCapacity", 0)} two-wheelers, {p.get("fourWheelerCapacity", 0)} cars and {p.get("bicycleCapacity", 0)} bicycles'
+    if not p.get("available", True):
+        parking = f'No vehicle parking listed; bicycle capacity {p.get("bicycleCapacity", 0)}'
+    feeder = "Feeder bus connection available; check the gate directions and current BMTC services." if st.get("feederBusAvailable", False) else "Check BMTC for current feeder connections."
     return (f'<div><h3>{esc(st["name"])}</h3><div class="mgi-scroll"><table class="mgi-tbl">'
             f'<thead><tr><th>Gate</th><th>Roads, landmarks and bus connections</th></tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p>Nearby: {esc(", ".join(st["landmarks"]))}.</p><p>{esc(feeder)}</p><p>Parking capacity: {esc(parking)}.</p></div>')
+            f'<p>Nearby: {esc(", ".join(st.get("landmarks", [])))}.</p><p>{esc(feeder)}</p><p>Parking capacity: {esc(parking)}.</p></div>')
 
 
 def sec(id_: str, title: str, content: str, extra: str = "") -> str:
@@ -239,7 +245,11 @@ def common_sections(start: dict, end: dict, route: list[tuple[str, list[str]]],
             table += '<tr>' + ''.join(f'<td>{esc(value)}</td>' for value in values) + '</tr>'
         table += '</tbody></table></div><p>Estimates assume the same fare both ways and that every trip uses the indicated rate. Off-peak: 05:00–08:00, 11:00–16:30 and 20:00–23:00, and all day Sunday. Other times use the peak rate.</p>'
         parts.append(sec("savings", "Commuter Pass & Monthly Budget Savings", table))
-    parts.append(sec("gates", "Gate & Landmark Blueprint", '<div class="mgi-gates">' + gates_table(start) + (gates_table(end) if start["id"] != end["id"] else "") + '</div>'))
+    start_gates = gates_table(start)
+    end_gates = gates_table(end) if start["id"] != end["id"] else ""
+    gates_content = start_gates + end_gates
+    if gates_content:
+        parts.append(sec("gates", "Gate & Landmark Blueprint", '<div class="mgi-gates">' + gates_content + '</div>'))
     guides = [
         ("/bengaluru-metro/stations/nadaprabhu-kempegowda-station-majestic.html", "Majestic Metro Station: Purple and Green Interchange"),
         ("/blog/bengaluru-metro-fare-chart-2026-slabs-smart-card-discounts-price-calculator.html", "Namma Metro Fare, Smart Card & QR Guide"),
@@ -317,7 +327,9 @@ def render(path: Path) -> str:
                     step.append(f'<details class="rc-more"><summary>Show all {len(middle)} intermediate stops</summary><ol class="rc-list">{li}</ol></details>')
                 else:
                     step.append(f'<div class="rc-step"><h2>Intermediate stops</h2><ol>{li}</ol></div>')
-        step.append(f'<div class="rc-step"><h2>Arrive at {esc(destination["name"])}</h2>{tag(last_line)} <b>{esc(platform(destination, last_line, last_ids, True))}</b><p>{esc(gate_text(destination))}.</p></div>')
+        destination_gates = gate_text(destination)
+        gate_info = f'<p>{esc(destination_gates)}.</p>' if destination_gates else ''
+        step.append(f'<div class="rc-step"><h2>Arrive at {esc(destination["name"])}</h2>{tag(last_line)} <b>{esc(platform(destination, last_line, last_ids, True))}</b>{gate_info}</div>')
         steps = ''.join(step)
         transfer_answer = " ".join(transfer_text(route[i-1][0], line, ids) for i, (line, ids) in enumerate(route) if i) or f'Direct {line_label} journey; stay on the train.'
         fare_answer = (f'The token fare for the metro portion is {money(fare)}; Smart Card and WhatsApp QR fare is '
@@ -330,7 +342,9 @@ def render(path: Path) -> str:
         desc = f'{name}: local connection information, station gates and onward travel.'
         title = f"{name}: Station Connection & Travel Information"
         summary = ""
-        steps = f'<div class="rc-step"><h2>{esc(origin["name"])}</h2><p>No metro ride is needed for this connection. {esc(gate_text(origin))}.</p></div>'
+        origin_gates = gate_text(origin)
+        gate_info = f' {esc(origin_gates)}' if origin_gates else ''
+        steps = f'<div class="rc-step"><h2>{esc(origin["name"])}</h2><p>No metro ride is needed for this connection.{gate_info}</p></div>'
         transfer_answer = 'No train transfer is required for this connection.'
         fare_answer = 'No metro token is required for this connection.'
         duration_answer = 'No metro journey is required. Allow extra time for the onward connection.'
@@ -357,8 +371,10 @@ def render(path: Path) -> str:
     faq = [(f'How long does the journey from {origin_name} to {dest_name} take?', duration_answer),
            (f'What is the token and Smart Card fare from {origin_name} to {dest_name}?', fare_answer),
            ('Where do I change platforms?', transfer_answer),
-           ('What are the first and last train timings?', timing_answer),
-           (f'Which exit gates serve {destination["name"]}?', gate_text(destination) + '.')]
+           ('What are the first and last train timings?', timing_answer)]
+    dest_gates = gate_text(destination)
+    if dest_gates:
+        faq.append((f'Which exit gates serve {destination["name"]}?', dest_gates + '.'))
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i, "name": label, "item": url} for i, (label, url) in enumerate([
             ("Home", "https://metroguideindia.com/"), ("Bengaluru Metro", "https://metroguideindia.com/bengaluru-metro/"),

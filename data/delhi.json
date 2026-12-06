@@ -1,5 +1,12 @@
 {
   "city_key": "delhi",
+  "metadata": {
+    "totalOperationalLines": 11,
+    "totalOperationalStations": 256,
+    "totalNetworkLengthKm": 416.0,
+    "note": "Delhi Metro (DMRC) data only; excludes Aqua Line (3 stations) and Rapid Metro (5 stations) of wider Delhi-NCR network",
+    "lastUpdated": "2026-11-14"
+  },
   "systems": [
     {
       "system_id": "delhi_metro",

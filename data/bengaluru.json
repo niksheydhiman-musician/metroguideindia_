@@ -7,15 +7,17 @@
     "city": "Bengaluru",
     "state": "Karnataka",
     "country": "India",
-    "totalOperationalLines": 3,
-    "totalOperationalStations": 83,
-    "operationalNetworkLengthKm": 96.15,
+    "totalOperationalLines": 4,
+    "totalOperationalStations": 89,
+    "operationalNetworkLengthKm": 103.6,
     "gauge": "Standard Gauge (1435 mm)",
     "electrification": "750 V DC Third Rail",
-    "minFare": 10,
-    "benchmarkMaxFare": 90,
-    "fareRange": "₹10 to ₹90",
+    "minFare": 11,
+    "benchmarkMaxFare": 95,
+    "fareRange": "₹11 to ₹95",
     "qrDiscountPolicy": "Smart Card and WhatsApp QR: 5% off at peak; 10% off during 05:00–08:00, 11:00–16:30 and 20:00–23:00, and all day Sunday.",
+    "pinkLineOpened": "2026-11-14",
+    "pinkLineDescription": "Pink Line (Kalena Agrahara to SG Palya/Tavarekere): 6 operational stations, 7.5 km. Stations: Kalena Agrahara → Hulimavu → Bilekahalli-IIMB (IIM Bangalore) → NS Palya-JP Nagar 4th Phase → Jayadeva Hospital (Yellow Line interchange) → SG Palya (Tavarekere). Opened 14 November 2026.",
     "whitefieldToChallaghattaTrip": {
       "origin": "Whitefield (Kadugodi)",
       "destination": "Challaghatta",
@@ -25,9 +27,9 @@
       "interchangesCount": 0,
       "travelTimeMinutes": 75,
       "tokenFare": 85,
-      "fareRule": "Distance-based token fare with a ₹90 network maximum; Smart Card and WhatsApp QR discounts depend on travel time.",
-      "smartCardPeakFare": 80.75,
-      "smartCardOffPeakFare": 76.5
+      "fareRule": "Distance-based token fare with a ₹95 network maximum (2026 update); Smart Card and WhatsApp QR discounts depend on travel time.",
+      "smartCardPeakFare": 81,
+      "smartCardOffPeakFare": 77
     },
     "currency": "INR (₹)",
     "lastUpdated": "November 2026",
@@ -1704,48 +1706,48 @@
     }
   ],
   "fareRules": {
-    "minFare": 10,
-    "benchmarkMaxFare": 90,
+    "minFare": 11,
+    "benchmarkMaxFare": 95,
     "qrDiscountPolicy": "Smart Card and WhatsApp QR: 5% off at peak; 10% off during 05:00–08:00, 11:00–16:30 and 20:00–23:00, and all day Sunday.",
     "distanceSlabs": [
       {
         "slabIndex": 1,
         "distanceKm": "0 to 2 km",
         "maxDistanceKm": 2,
-        "tokenFare": 10,
-        "smartCardQrPeakFare": 9.5,
-        "smartCardQrOffPeakFare": 9.0
+        "tokenFare": 11,
+        "smartCardQrPeakFare": 10,
+        "smartCardQrOffPeakFare": 10
       },
       {
         "slabIndex": 2,
         "distanceKm": "2 to 4 km",
         "maxDistanceKm": 4,
-        "tokenFare": 15,
-        "smartCardQrPeakFare": 14.25,
-        "smartCardQrOffPeakFare": 13.5
+        "tokenFare": 21,
+        "smartCardQrPeakFare": 20,
+        "smartCardQrOffPeakFare": 19
       },
       {
         "slabIndex": 3,
         "distanceKm": "4 to 6 km",
         "maxDistanceKm": 6,
-        "tokenFare": 20,
-        "smartCardQrPeakFare": 19.0,
-        "smartCardQrOffPeakFare": 18.0
+        "tokenFare": 32,
+        "smartCardQrPeakFare": 30,
+        "smartCardQrOffPeakFare": 29
       },
       {
         "slabIndex": 4,
         "distanceKm": "6 to 8 km",
         "maxDistanceKm": 8,
-        "tokenFare": 25,
-        "smartCardQrPeakFare": 23.75,
-        "smartCardQrOffPeakFare": 22.5
+        "tokenFare": 42,
+        "smartCardQrPeakFare": 40,
+        "smartCardQrOffPeakFare": 38
       },
       {
         "slabIndex": 5,
         "distanceKm": "8 to 10 km",
         "maxDistanceKm": 10,
-        "tokenFare": 30,
-        "smartCardQrPeakFare": 28.5,
+        "tokenFare": 53,
+        "smartCardQrPeakFare": 50,
         "smartCardQrOffPeakFare": 27.0
       },
       {

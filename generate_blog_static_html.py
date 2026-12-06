@@ -305,7 +305,6 @@ def render_post_html(slug: str, post: dict) -> str:
   <div class="nav-inner">
     <a href="/" class="logo"><div class="logo-icon">🚄</div>MetroGuideIndia</a>
     <div class="nav-right">
-      <span class="nav-chip">Beta</span>
       <a href="/blog" style="font-size:.8rem;color:var(--muted);padding:6px 10px;border-radius:8px;border:1px solid var(--border2)">← Blog</a>
     </div>
   </div>

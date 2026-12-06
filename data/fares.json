@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-11-15",
+    "currency": "INR",
+    "note": "Single source of truth for all metro fare slabs across Delhi, Bengaluru, and Namo Bharat systems"
+  },
+  "delhi_metro": {
+    "operator": "DMRC",
+    "city": "Delhi NCR",
+    "minFare": 11,
+    "maxFare": 64,
+    "sundayMaxFare": 54,
+    "smartCardDiscount": 0.10,
+    "fareStructure": "distance-based",
+    "fareSlabs": [
+      {
+        "slab_id": "d1",
+        "range": "Up to 2 km",
+        "standardFare": 11,
+        "smartCardFare": 10,
+        "sundayFare": 10
+      },
+      {
+        "slab_id": "d2",
+        "range": "2 to 5 km",
+        "standardFare": 17,
+        "smartCardFare": 15,
+        "sundayFare": 15
+      },
+      {
+        "slab_id": "d3",
+        "range": "5 to 12 km",
+        "standardFare": 28,
+        "smartCardFare": 25,
+        "sundayFare": 25
+      },
+      {
+        "slab_id": "d4",
+        "range": "12 to 21 km",
+        "standardFare": 42,
+        "smartCardFare": 38,
+        "sundayFare": 38
+      },
+      {
+        "slab_id": "d5",
+        "range": "21 to 32 km",
+        "standardFare": 52,
+        "smartCardFare": 47,
+        "sundayFare": 47
+      },
+      {
+        "slab_id": "d6",
+        "range": "32+ km (Network Max)",
+        "standardFare": 64,
+        "smartCardFare": 58,
+        "sundayFare": 54
+      }
+    ],
+    "additionalNotes": "Smart Card discount applies Mon–Sat during all hours. Sunday all-day minimum 10% off. QR ticket pricing matches Smart Card tiers.",
+    "lastUpdated": "2026-11-01"
+  },
+  "bengaluru_metro": {
+    "operator": "BMRCL",
+    "city": "Bengaluru",
+    "minFare": 11,
+    "maxFare": 95,
+    "benchmarkMaxFare": 95,
+    "fareRange": "₹11 to ₹95",
+    "smartCardDiscountPeak": 0.05,
+    "smartCardDiscountOffpeak": 0.10,
+    "fareStructure": "distance-based with time-based multipliers",
+    "fareSlabs": [
+      {
+        "slab_id": "b1",
+        "range": "0 to 2 km",
+        "tokenFare": 11,
+        "peakSmartCard": 10,
+        "offpeakSmartCard": 10
+      },
+      {
+        "slab_id": "b2",
+        "range": "2 to 4 km",
+        "tokenFare": 21,
+        "peakSmartCard": 20,
+        "offpeakSmartCard": 19
+      },
+      {
+        "slab_id": "b3",
+        "range": "4 to 6 km",
+        "tokenFare": 32,
+        "peakSmartCard": 30,
+        "offpeakSmartCard": 29
+      },
+      {
+        "slab_id": "b4",
+        "range": "6 to 8 km",
+        "tokenFare": 42,
+        "peakSmartCard": 40,
+        "offpeakSmartCard": 38
+      },
+      {
+        "slab_id": "b5",
+        "range": "8 to 10 km",
+        "tokenFare": 53,
+        "peakSmartCard": 50,
+        "offpeakSmartCard": 48
+      },
+      {
+        "slab_id": "b6",
+        "range": "10 to 15 km",
+        "tokenFare": 63,
+        "peakSmartCard": 60,
+        "offpeakSmartCard": 57
+      },
+      {
+        "slab_id": "b7",
+        "range": "15 to 20 km",
+        "tokenFare": 74,
+        "peakSmartCard": 70,
+        "offpeakSmartCard": 67
+      },
+      {
+        "slab_id": "b8",
+        "range": "20 to 25 km",
+        "tokenFare": 84,
+        "peakSmartCard": 80,
+        "offpeakSmartCard": 76
+      },
+      {
+        "slab_id": "b9",
+        "range": "25+ km",
+        "tokenFare": 95,
+        "peakSmartCard": 90,
+        "offpeakSmartCard": 86
+      }
+    ],
+    "offpeakWindows": [
+      "05:00–08:00",
+      "11:00–16:30",
+      "20:00–23:00",
+      "All day Sunday & national holidays"
+    ],
+    "additionalNotes": "Whitefield to Challaghatta (43.95 km) token = ₹85 (not full max due to old pricing). QR tickets available via WhatsApp and official app. Tourist passes: 1-day ₹263, 3-day ₹578, 5-day ₹893.",
+    "lastUpdated": "2026-11-15"
+  },
+  "namo_bharat_rrts": {
+    "operator": "NCRTC",
+    "region": "Delhi–Meerut Corridor",
+    "minFare": 20,
+    "maxFare": 210,
+    "premiumCoachSurcharge": 0.20,
+    "fareStructure": "distance-based with stage breaks",
+    "fareSlabs": [
+      {
+        "slab_id": "n1",
+        "range": "Up to 2 km",
+        "standardFare": 20,
+        "premiumFare": 24,
+        "description": "Short hop (e.g., Sarai Kale Khan to New Ashok Nagar)"
+      },
+      {
+        "slab_id": "n2",
+        "range": "2 to 5 km",
+        "standardFare": 40,
+        "premiumFare": 48,
+        "description": "Local commute"
+      },
+      {
+        "slab_id": "n3",
+        "range": "5 to 10 km",
+        "standardFare": 60,
+        "premiumFare": 72,
+        "description": "Inter-city short distance"
+      },
+      {
+        "slab_id": "n4",
+        "range": "10 to 20 km",
+        "standardFare": 100,
+        "premiumFare": 120,
+        "description": "Medium corridor"
+      },
+      {
+        "slab_id": "n5",
+        "range": "20 to 35 km",
+        "standardFare": 150,
+        "premiumFare": 180,
+        "description": "Long inter-city"
+      },
+      {
+        "slab_id": "n6",
+        "range": "35+ km (Full Corridor)",
+        "standardFare": 210,
+        "premiumFare": 252,
+        "description": "Sarai Kale Khan to Modipuram (82.15 km)"
+      }
+    ],
+    "timingSpecial": {
+      "standardFirstTrain": "06:00 AM",
+      "sundayFirstTrain": "08:00 AM",
+      "lastTrain": "10:00 PM",
+      "superfastService": {
+        "startDate": "2026-10-01",
+        "travelTime": "~50 minutes",
+        "routeDistance": "Full corridor (Sarai Kale Khan to Modipuram)",
+        "operatingDays": "Tuesday to Sunday",
+        "faresApply": "Same standard/premium slabs as regular service"
+      }
+    },
+    "paymentMethods": "NCMC RuPay card, RRTS Connect app QR, Single-journey token at counter",
+    "discountPolicy": "10% digital discount on NCMC or app booking",
+    "additionalNotes": "Premium coach fares rounded to nearest ₹1. Luggage limit 60cm × 45cm × 25cm, 15 kg max. Bicycles allowed in designated coach during non-peak hours.",
+    "lastUpdated": "2026-11-15"
+  },
+  "meerut_metro": {
+    "operator": "NCRTC",
+    "region": "Meerut",
+    "minFare": 10,
+    "maxFare": 90,
+    "fareStructure": "distance-based, Meerut Metro only (13 stations)",
+    "fareSlabs": [
+      {
+        "slab_id": "m1",
+        "range": "Up to 2 km",
+        "standardFare": 10,
+        "description": "Adjacent stations"
+      },
+      {
+        "slab_id": "m2",
+        "range": "2 to 5 km",
+        "standardFare": 20,
+        "description": "Local"
+      },
+      {
+        "slab_id": "m3",
+        "range": "5 to 10 km",
+        "standardFare": 40,
+        "description": "Inter-city short"
+      },
+      {
+        "slab_id": "m4",
+        "range": "10+ km (Meerut South to Modipuram)",
+        "standardFare": 90,
+        "description": "Full line (13 stations, ~24 km)"
+      }
+    ],
+    "timingSpecial": {
+      "standardFirstTrain": "06:00 AM",
+      "sundayFirstTrain": "08:00 AM",
+      "lastTrain": "10:30 PM"
+    },
+    "additionalNotes": "Interchange with Namo Bharat RRTS at Meerut South and Modipuram stations. No premium coach on Meerut Metro (local service only).",
+    "lastUpdated": "2026-11-15"
+  }
+}

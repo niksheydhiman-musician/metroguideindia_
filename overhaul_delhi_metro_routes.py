@@ -290,6 +290,37 @@ def _peak_hours_html() -> str:
 </div>"""
 
 
+def _extract_route_summary_data(html: str) -> dict[str, str]:
+    """
+    Extract exact fare, time, distance, and stations from the route summary card.
+    Returns a dict with keys: fare, time, distance, stations (or empty on error).
+    """
+    data = {"fare": "", "time": "", "distance": "", "stations": ""}
+    
+    # Extract fare from .rc-val containing ₹
+    fare_match = re.search(r'<div class="rc-val">(₹[\d,]+)</div>', html, re.S)
+    if fare_match:
+        data["fare"] = fare_match.group(1).strip()
+    
+    # Extract time from .rc-val containing "min"
+    time_match = re.search(r'<div class="rc-val">(\d+)<span>\s*min', html, re.S)
+    if time_match:
+        data["time"] = f"~{time_match.group(1)} min"
+    
+    # Extract all .rc-val elements in order
+    rc_vals = re.findall(r'<div class="rc-val">([^<]+)</div>', html, re.S)
+    if len(rc_vals) >= 4:
+        # Typically: distance, fare, time, stations
+        # Try to identify which is which
+        for val in rc_vals:
+            if "km" in val.lower():
+                data["distance"] = val.strip()
+            elif re.search(r'^\d+$', val.strip()):  # Just a number = stations count
+                data["stations"] = val.strip()
+    
+    return data
+
+
 def _faq_html(origin: str, dest: str, fare_str: str, time_str: str) -> str:
     m = re.search(r"₹(\d+)", fare_str)
     fare_num = m.group(0) if m else fare_str
@@ -502,6 +533,13 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         box_inner = html
 
     table_data = _extract_table_data(box_inner)
+    
+    # Also extract from the .rc-val summary elements (more reliable)
+    summary_data = _extract_route_summary_data(html)
+    if summary_data["fare"]:
+        table_data["fare"] = summary_data["fare"]
+    if summary_data["time"]:
+        table_data["time"] = summary_data["time"]
 
     # ── A: HEAD INJECTION — Tabler Icons ─────────────────────────────────────
     if TABLER_CDN not in html:
