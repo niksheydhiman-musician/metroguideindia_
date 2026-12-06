@@ -96,26 +96,34 @@ def _compute_fare_from_distance(distance_km: float) -> dict[str, int]:
     """
     Compute DMRC fare from distance using official slabs from data/fares.json.
     Returns dict with 'standard', 'smart_card', 'sunday' keys.
+    
+    Official DMRC Mon–Sat fares (exact flat slabs, no interpolation):
+    - <= 2 km: ₹11
+    - <= 5 km: ₹21
+    - <= 12 km: ₹32
+    - <= 21 km: ₹43
+    - <= 32 km: ₹54
+    - > 32 km: ₹64
     """
     dist = float(distance_km) if distance_km else 0
     
     # Default to max fare if distance is out of range
     standard = 64
-    smart_card = 58
+    smart_card = 58  # ~10% off 64
     sunday = 54
     
-    # Apply official DMRC slabs (from data/fares.json)
+    # Apply official DMRC slabs (exact flat values)
     if dist <= 2:
-        standard, smart_card, sunday = 11, 10, 10
+        standard, smart_card, sunday = 11, 10, 11
     elif dist <= 5:
-        standard, smart_card, sunday = 17, 15, 15
+        standard, smart_card, sunday = 21, 19, 21
     elif dist <= 12:
-        standard, smart_card, sunday = 28, 25, 25
+        standard, smart_card, sunday = 32, 29, 32
     elif dist <= 21:
-        standard, smart_card, sunday = 42, 38, 38
+        standard, smart_card, sunday = 43, 39, 43
     elif dist <= 32:
-        standard, smart_card, sunday = 52, 47, 47
-    # else: 32+ km uses max fare already set
+        standard, smart_card, sunday = 54, 49, 54
+    # else: 32+ km uses max fare already set (64, 58, 54)
     
     return {
         "standard": standard,
@@ -623,6 +631,58 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
     # Always use extracted time if available
     if summary_data["time"]:
         table_data["time"] = summary_data["time"]
+
+    # ── UPDATE SEO METADATA: title, meta description, og:title, og:description, .rp-sub ──
+    # Extract numeric fare and time from strings for display
+    fare_num = table_data.get("fare_standard", 40)
+    time_match = re.search(r'(\d+)', table_data.get("time", "30"))
+    time_num = time_match.group(1) if time_match else "30"
+    distance_km = summary_data.get("distance", 0)
+    
+    # Update <title>
+    new_title = f"Route from {origin_name} to {dest_name}: ₹{fare_num} Fare, {time_num} Min, Route & Timings (2026–27) | MetroGuideIndia"
+    html = re.sub(
+        r'<title>[^<]+</title>',
+        f'<title>{new_title}</title>',
+        html,
+        count=1,
+    )
+    
+    # Update <meta name="description">
+    new_description = f"{origin_name} to {dest_name} Delhi Metro (DMRC) route: {distance_km} km, approx. {time_num} minutes, fare ₹{fare_num}. Smart Card ₹{table_data.get('fare_smart_card', 36)}. View stations, timings & interchange details."
+    html = re.sub(
+        r'<meta name="description" content="[^"]+"/>',
+        f'<meta name="description" content="{new_description}"/>',
+        html,
+        count=1,
+    )
+    
+    # Update <meta property="og:title">
+    new_og_title = f"Route from {origin_name} to {dest_name}: ₹{fare_num} Fare, {time_num} Min, Route & Timings (2026–27) | MetroGuideIndia"
+    html = re.sub(
+        r'<meta property="og:title" content="[^"]+"/>',
+        f'<meta property="og:title" content="{new_og_title}"/>',
+        html,
+        count=1,
+    )
+    
+    # Update <meta property="og:description">
+    new_og_description = f"{origin_name} to {dest_name}: {distance_km} km, ~{time_num} min, ₹{fare_num} fare (₹{table_data.get('fare_smart_card', 36)} Smart Card). Route, stations & timings."
+    html = re.sub(
+        r'<meta property="og:description" content="[^"]+"/>',
+        f'<meta property="og:description" content="{new_og_description}"/>',
+        html,
+        count=1,
+    )
+    
+    # Update .rp-sub (route summary subtitle line like "Delhi Metro (DMRC) · 8.4 km · ~14 min · ₹30")
+    html = re.sub(
+        r'(<p class="rp-sub">.*?)₹\d+(<\/p>)',
+        rf'\1₹{fare_num}\2',
+        html,
+        count=1,
+        flags=re.DOTALL,
+    )
 
     # ── A: HEAD INJECTION — Tabler Icons ─────────────────────────────────────
     if TABLER_CDN not in html:

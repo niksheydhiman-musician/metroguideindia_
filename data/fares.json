@@ -18,35 +18,35 @@
         "range": "Up to 2 km",
         "standardFare": 11,
         "smartCardFare": 10,
-        "sundayFare": 10
+        "sundayFare": 11
       },
       {
         "slab_id": "d2",
         "range": "2 to 5 km",
-        "standardFare": 17,
-        "smartCardFare": 15,
-        "sundayFare": 15
+        "standardFare": 21,
+        "smartCardFare": 19,
+        "sundayFare": 21
       },
       {
         "slab_id": "d3",
         "range": "5 to 12 km",
-        "standardFare": 28,
-        "smartCardFare": 25,
-        "sundayFare": 25
+        "standardFare": 32,
+        "smartCardFare": 29,
+        "sundayFare": 32
       },
       {
         "slab_id": "d4",
         "range": "12 to 21 km",
-        "standardFare": 42,
-        "smartCardFare": 38,
-        "sundayFare": 38
+        "standardFare": 43,
+        "smartCardFare": 39,
+        "sundayFare": 43
       },
       {
         "slab_id": "d5",
         "range": "21 to 32 km",
-        "standardFare": 52,
-        "smartCardFare": 47,
-        "sundayFare": 47
+        "standardFare": 54,
+        "smartCardFare": 49,
+        "sundayFare": 54
       },
       {
         "slab_id": "d6",
