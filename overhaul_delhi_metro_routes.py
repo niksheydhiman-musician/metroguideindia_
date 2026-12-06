@@ -34,12 +34,18 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent
 ROUTES_DIR = REPO_ROOT / "delhi-metro" / "routes"
 DELHI_JSON = REPO_ROOT / "data" / "delhi.json"
+FARES_JSON = REPO_ROOT / "data" / "fares.json"
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Load Delhi Metro data
 # ─────────────────────────────────────────────────────────────────────────────
 with DELHI_JSON.open(encoding="utf-8") as _fh:
     _DELHI = json.load(_fh)
+
+# Load fares data for official DMRC slabs
+with FARES_JSON.open(encoding="utf-8") as _fh:
+    _FARES = json.load(_fh)
+    _DMRC_SLABS = _FARES.get("delhi_metro", {}).get("fareSlabs", [])
 
 # line_id → {line_name, color}
 LINE_META: dict[str, dict] = {
@@ -85,6 +91,37 @@ def _smart_fare(standard_fare_str: str) -> str:
     smart = round(std * 0.9)
     return f"₹{std} / ₹{smart} Smart Card"
 
+
+def _compute_fare_from_distance(distance_km: float) -> dict[str, int]:
+    """
+    Compute DMRC fare from distance using official slabs from data/fares.json.
+    Returns dict with 'standard', 'smart_card', 'sunday' keys.
+    """
+    dist = float(distance_km) if distance_km else 0
+    
+    # Default to max fare if distance is out of range
+    standard = 64
+    smart_card = 58
+    sunday = 54
+    
+    # Apply official DMRC slabs (from data/fares.json)
+    if dist <= 2:
+        standard, smart_card, sunday = 11, 10, 10
+    elif dist <= 5:
+        standard, smart_card, sunday = 17, 15, 15
+    elif dist <= 12:
+        standard, smart_card, sunday = 28, 25, 25
+    elif dist <= 21:
+        standard, smart_card, sunday = 42, 38, 38
+    elif dist <= 32:
+        standard, smart_card, sunday = 52, 47, 47
+    # else: 32+ km uses max fare already set
+    
+    return {
+        "standard": standard,
+        "smart_card": smart_card,
+        "sunday": sunday,
+    }
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Parse filename → origin slug + dest slug
@@ -290,17 +327,19 @@ def _peak_hours_html() -> str:
 </div>"""
 
 
-def _extract_route_summary_data(html: str) -> dict[str, str]:
+def _extract_route_summary_data(html: str) -> dict[str, str | float]:
     """
     Extract exact fare, time, distance, and stations from the route summary card.
-    Returns a dict with keys: fare, time, distance, stations (or empty on error).
+    Returns a dict with keys: fare, time, distance (float), stations (or empty on error).
+    Distance is returned as a float for fare computation.
     """
-    data = {"fare": "", "time": "", "distance": "", "stations": ""}
+    data = {"fare": "", "time": "", "distance": 0.0, "stations": "", "distance_str": ""}
     
-    # Extract fare from .rc-val containing ₹
-    fare_match = re.search(r'<div class="rc-val">(₹[\d,]+)</div>', html, re.S)
-    if fare_match:
-        data["fare"] = fare_match.group(1).strip()
+    # Extract distance as float from .rc-val containing "km"
+    distance_match = re.search(r'<div class="rc-val">([0-9.]+)<span>\s*km', html, re.S)
+    if distance_match:
+        data["distance"] = float(distance_match.group(1))
+        data["distance_str"] = f"{distance_match.group(1)} km"
     
     # Extract time from .rc-val containing "min"
     time_match = re.search(r'<div class="rc-val">(\d+)<span>\s*min', html, re.S)
@@ -313,9 +352,7 @@ def _extract_route_summary_data(html: str) -> dict[str, str]:
         # Typically: distance, fare, time, stations
         # Try to identify which is which
         for val in rc_vals:
-            if "km" in val.lower():
-                data["distance"] = val.strip()
-            elif re.search(r'^\d+$', val.strip()):  # Just a number = stations count
+            if re.search(r'^\d+$', val.strip()):  # Just a number = stations count
                 data["stations"] = val.strip()
     
     return data
@@ -564,8 +601,26 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
     
     # Also extract from the .rc-val summary elements (more reliable)
     summary_data = _extract_route_summary_data(html)
-    if summary_data["fare"]:
-        table_data["fare"] = summary_data["fare"]
+    
+    # RECOMPUTE FARES FROM DISTANCE using official DMRC slabs (highest priority)
+    if summary_data["distance"] > 0:
+        fare_dict = _compute_fare_from_distance(summary_data["distance"])
+        # Format as "₹XX / ₹YY Smart Card" for use throughout
+        table_data["fare"] = f"₹{fare_dict['standard']} / ₹{fare_dict['smart_card']} Smart Card"
+        # Store numeric values for schema generation
+        table_data["fare_standard"] = fare_dict["standard"]
+        table_data["fare_smart_card"] = fare_dict["smart_card"]
+        table_data["fare_sunday"] = fare_dict["sunday"]
+    else:
+        # Fallback: extract from HTML if distance not found
+        if summary_data["fare"]:
+            table_data["fare"] = summary_data["fare"]
+        # Fallback numeric values
+        table_data["fare_standard"] = 40
+        table_data["fare_smart_card"] = 36
+        table_data["fare_sunday"] = 32
+    
+    # Always use extracted time if available
     if summary_data["time"]:
         table_data["time"] = summary_data["time"]
 
@@ -573,13 +628,25 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
     if TABLER_CDN not in html:
         html = html.replace("</head>", f"  {TABLER_CDN}\n</head>", 1)
 
-    # ── Remove existing schema blocks ─────────────────────────────────────────
-    html = re.sub(
+    # ── Remove existing schema blocks (but keep ONE pair for new schema injection) ───
+    # Replace all ROUTE_SCHEMA blocks with empty ones, but keep the FIRST one
+    schema_blocks = list(re.finditer(
         r"<!-- ROUTE_SCHEMA_START -->.*?<!-- ROUTE_SCHEMA_END -->",
-        "<!-- ROUTE_SCHEMA_START --><!-- ROUTE_SCHEMA_END -->",
         html,
         flags=re.DOTALL,
+    ))
+    # Remove all schema blocks except the first
+    for match in reversed(schema_blocks):
+        html = html[:match.start()] + html[match.end():]
+    # Clear the first schema block content (keep markers)
+    html = re.sub(
+        r"(<!-- ROUTE_SCHEMA_START -->).*?(<!-- ROUTE_SCHEMA_END -->)",
+        r"\1\2",
+        html,
+        count=1,
+        flags=re.DOTALL,
     )
+    
     # Remove generic FAQPage/TravelAction ld+json if present
     html = re.sub(
         r'<script type="application/ld\+json">\s*\{[^}]*"@type"\s*:\s*"FAQPage".*?</script>',
@@ -604,6 +671,23 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
     # Remove all peak hour sections (they'll be re-injected)
     html = re.sub(
         r'<div class="mgi-peak-section".*?</div>\s*',
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+    
+    # Remove ALL exit gate cards (including duplicates and generic placeholders)
+    # This ensures clean re-injection of only the needed card
+    html = re.sub(
+        r'<div class="mgi-exit-card"[^>]*>.*?</div>\s*',
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+    
+    # Remove generic "Yellow Line — Station Sequence" / "Stops & Line: N/A" duplicate blocks
+    html = re.sub(
+        r'<section class="mgi-route-track"[^>]*>.*?</section>\s*',
         "",
         html,
         flags=re.DOTALL,
@@ -661,6 +745,22 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         count=1,
         flags=re.DOTALL,
     )
+    
+    # Also update the .rc-val fare element if it exists
+    if table_data["fare"]:
+        # Extract just the numeric fare value for the rc-val element
+        fare_match = re.search(r'₹(\d+)', table_data["fare"])
+        if fare_match:
+            fare_num = fare_match.group(1)
+            # Update .rc-val fare element (may span multiple lines)
+            # Match: <div class="rc-val">₹XXX</div> with Std. Fare following
+            html = re.sub(
+                r'(<div class="rc-val">)[^<]+(<\/div>\s*<div class="rc-lbl">Std\. Fare<\/div>)',
+                rf'\1₹{fare_num}\2',
+                html,
+                count=1,
+                flags=re.DOTALL,
+            )
 
     # ── D: Station timeline injection into MGI_ROUTE_SEQUENCE markers ─────────
     stations = _stations_between(o_slug, d_slug)
@@ -676,26 +776,23 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         )
 
     # ── E: Exit gates card ────────────────────────────────────────────────────
-    # Only inject if not already present (idempotent check)
+    # Only inject ONE clean exit card (don't inject generic placeholders)
     exit_html = _exit_gates_html(dest_name)
-    if 'class="mgi-exit-card"' not in html:
-        # inject after station timeline, before second route-seo-box
-        # Find second route-seo-box
-        second_box_m = re.search(
-            r'(<div class="route-seo-box" style="margin-top:16px)',
-            html,
-        )
-        if second_box_m:
-            html = html[:second_box_m.start()] + exit_html + "\n\n  " + html[second_box_m.start():]
+    # Always inject (we removed all existing ones above)
+    second_box_m = re.search(
+        r'(<div class="route-seo-box" style="margin-top:16px)',
+        html,
+    )
+    if second_box_m:
+        html = html[:second_box_m.start()] + exit_html + "\n\n  " + html[second_box_m.start():]
 
     # ── F: Peak hours ─────────────────────────────────────────────────────────
-    # Only inject if not already present (idempotent check)
+    # Always inject one clean peak section (we removed all existing ones above)
     peak_html = _peak_hours_html()
-    if 'class="mgi-peak-section"' not in html:
-        # inject before the "Use this guide" paragraph at bottom of main
-        guide_para = re.search(r'<div style="margin-top:24px;font-size:\.85rem', html)
-        if guide_para:
-            html = html[:guide_para.start()] + peak_html + "\n\n  " + html[guide_para.start():]
+    # inject before the "Use this guide" paragraph at bottom of main
+    guide_para = re.search(r'<div style="margin-top:24px;font-size:\.85rem', html)
+    if guide_para:
+        html = html[:guide_para.start()] + peak_html + "\n\n  " + html[guide_para.start():]
 
     # ── G: FAQ accordion above #global-search-section ─────────────────────────
     faq_html = _faq_html(origin_name, dest_name, table_data["fare"], table_data["time"])

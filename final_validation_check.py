@@ -66,22 +66,52 @@ def validate_html_file(filepath):
         errors.append("Found Beta badge in span")
     
     # Check 3: Generic gate placeholders
-    if 'Main road access' in content and 'gate' in content.lower():
-        errors.append("Found generic 'Main road access' gate placeholder")
-    if re.search(r'Gate\s*1:\s*Main', content):
-        errors.append("Found generic 'Gate 1: Main...' placeholder")
+    if re.search(r'Gate\s*1\s*—?\s*Main\s*Road', content, re.I):
+        errors.append("Found generic 'Gate 1 — Main Road' placeholder")
+    if 'Local Market · Residential Colony' in content:
+        errors.append("Found generic 'Local Market · Residential Colony' placeholder")
+    if 'Main road access' in content:
+        errors.append("Found generic 'Main road access' placeholder")
     
-    # Check 4: Extract and validate JSON-LD
+    # Check 4: Duplicate sections
+    mgi_exit_count = len(re.findall(r'<div class="mgi-exit-card"', content))
+    if mgi_exit_count > 1:
+        errors.append(f"Found {mgi_exit_count} .mgi-exit-card blocks (should be ≤ 1)")
+    
+    mgi_peak_count = len(re.findall(r'<div class="mgi-peak-section"', content))
+    if mgi_peak_count > 1:
+        errors.append(f"Found {mgi_peak_count} .mgi-peak-section blocks (should be 1)")
+    
+    mgi_route_seq_count = len(re.findall(r'<!-- MGI_ROUTE_SEQUENCE_START -->', content))
+    if mgi_route_seq_count > 1:
+        errors.append(f"Found {mgi_route_seq_count} MGI_ROUTE_SEQUENCE markers (should be 1)")
+    
+    # Check 5: Duplicate "Yellow Line — Station Sequence" / "Stops & Line: N/A"
+    if content.count('Yellow Line — Station Sequence') > 1:
+        errors.append("Found duplicate 'Yellow Line — Station Sequence' blocks")
+    if 'Stops & Line: N/A' in content:
+        errors.append("Found generic 'Stops & Line: N/A' metric card (should not appear)")
+    
+    # Check 6: Extract and validate JSON-LD
     parser = SchemaExtractor()
     try:
         parser.feed(content)
+        
+        # Count FAQ and Trip schemas
+        faq_count = sum(1 for s in parser.schemas if s.get('@type') == 'FAQPage')
+        trip_count = sum(1 for s in parser.schemas if s.get('@type') == 'Trip')
+        
+        if faq_count > 1:
+            errors.append(f"Found {faq_count} FAQPage schemas (should be 1)")
+        if trip_count > 1:
+            errors.append(f"Found {trip_count} Trip schemas (should be 1)")
         
         for schema in parser.schemas:
             # Validate FAQ schema
             if schema.get('@type') == 'FAQPage':
                 for qa in schema.get('mainEntity', []):
                     if qa.get('@type') == 'Question':
-                        answer = qa.get('acceptedAnswer', {}).get('@text', '')
+                        answer = qa.get('acceptedAnswer', {}).get('text', '')
                         # Check if fare is present
                         if 'fare' in answer.lower() and not re.search(r'₹\d+', answer):
                             warnings.append(f"FAQ answer mentions 'fare' but no ₹ symbol found: {answer[:60]}...")
@@ -94,15 +124,22 @@ def validate_html_file(filepath):
     except Exception as e:
         warnings.append(f"Error parsing JSON-LD: {str(e)}")
     
-    # Check 5: Matching summary vs. FAQ fares
+    # Check 7: Matching summary vs. FAQ fares
     summary_fare = re.search(r'<div class="rc-val">(₹[\d,]+)</div>', content)
-    faq_fare = re.search(r'fare[^₹]*?(₹[\d,]+)', content, re.IGNORECASE)
+    faq_fare = re.search(r'What is the metro fare.*?\n.*?".*?(₹\d+)', content, re.DOTALL | re.I)
     
     if summary_fare and faq_fare:
         summary = summary_fare.group(1)
         faq = faq_fare.group(1)
-        if summary != faq:
+        # Extract just numbers for comparison
+        summary_num = re.search(r'\d+', summary)
+        faq_num = re.search(r'\d+', faq)
+        if summary_num and faq_num and summary_num.group(0) != faq_num.group(0):
             errors.append(f"Fare mismatch: Summary={summary}, FAQ={faq}")
+    
+    # Check 8: Verify metro time is used in road comparison (not 30 mins default)
+    if re.search(r'Delhi Metro.*?30\s+min', content, re.I) and 'mgi-road-vs-metro' in content:
+        warnings.append("Road vs Metro comparison may be using default 30 mins instead of actual time")
     
     return {
         'file': filepath,

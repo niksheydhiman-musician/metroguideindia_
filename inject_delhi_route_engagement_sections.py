@@ -273,13 +273,26 @@ def build_fallback_station_sequence_html(origin_slug: str, dest_slug: str, inter
 
 
 def parse_metro_time_minutes(html: str) -> int | None:
+    """Extract metro travel time in minutes from the page.
+    Tries multiple patterns to find the time."""
+    
+    # First try: Extract from .rc-val element (most reliable from summary card)
+    m = re.search(r'<div class="rc-val">(\d+)<span>\s*min', html, flags=re.S)
+    if m:
+        return int(m.group(1))
+    
+    # Fallback: Look for Travel Time in metric cards
     m = re.search(r"Travel Time</div>\s*<div[^>]*>([^<]+)</div>", html, flags=re.I | re.S)
-    if not m:
-        m = re.search(r"estimated travel time[^\d]*(\d+)\s*mins?", html, flags=re.I)
-    if not m:
-        return None
-    mm = re.search(r"(\d+)", m.group(1))
-    return int(mm.group(1)) if mm else None
+    if m:
+        mm = re.search(r"(\d+)", m.group(1))
+        return int(mm.group(1)) if mm else None
+    
+    # Fallback: Look for estimated travel time text
+    m = re.search(r"estimated travel time[^\d]*(\d+)\s*mins?", html, flags=re.I)
+    if m:
+        return int(m.group(1))
+    
+    return None
 
 
 def compute_route_stats(path_ids: list[str], graph: dict[str, list[tuple[str, float, bool]]], by_id: dict) -> tuple[float, int]:
