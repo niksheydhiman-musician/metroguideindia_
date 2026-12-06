@@ -28,6 +28,9 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+from bs4 import BeautifulSoup
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Paths
 # ─────────────────────────────────────────────────────────────────────────────
@@ -255,7 +258,36 @@ TABLER_CDN = (
 )
 
 
-def _metric_badges_html(
+def _cleanup_orphaned_blocks(html: str) -> str:
+    """
+    Use BeautifulSoup to properly remove all existing mgi-* blocks and orphans.
+    Removes:
+    - All .mgi-exit-card divs
+    - All .mgi-peak-section divs
+    - All .mgi-road-vs-metro sections
+    - All .mgi-route-sequence-box divs
+    - All orphan nested divs from incomplete regex removals
+    Returns cleaned HTML string.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    
+    # Remove all these class-based elements
+    for class_name in ["mgi-exit-card", "mgi-peak-section", "mgi-road-vs-metro", "mgi-route-sequence-box"]:
+        for elem in soup.find_all(class_=class_name):
+            elem.decompose()
+    
+    # Also remove any orphaned peak-hour grid fragments (e.g., divs with data-crowd without parent)
+    for elem in soup.find_all("div", class_="mgi-peak-section"):
+        elem.decompose()
+    
+    # Remove generic "Gate 1 — Main Road" blocks if they exist
+    for elem in soup.find_all("div", class_="mgi-exit-card"):
+        # Check if it contains generic placeholder text
+        if elem.get_text(strip=True).count("Gate 1") > 0:
+            elem.decompose()
+    
+    return str(soup)
+
     fare_str: str,
     time_str: str,
     stops_str: str,
@@ -728,30 +760,10 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         html,
         flags=re.DOTALL,
     )
-    # Remove all peak hour sections (they'll be re-injected)
-    html = re.sub(
-        r'<div class="mgi-peak-section".*?</div>\s*',
-        "",
-        html,
-        flags=re.DOTALL,
-    )
     
-    # Remove ALL exit gate cards (including duplicates and generic placeholders)
-    # This ensures clean re-injection of only the needed card
-    html = re.sub(
-        r'<div class="mgi-exit-card"[^>]*>.*?</div>\s*',
-        "",
-        html,
-        flags=re.DOTALL,
-    )
-    
-    # Remove generic "Yellow Line — Station Sequence" / "Stops & Line: N/A" duplicate blocks
-    html = re.sub(
-        r'<section class="mgi-route-track"[^>]*>.*?</section>\s*',
-        "",
-        html,
-        flags=re.DOTALL,
-    )
+    # ── CLEAN UP ALL ORPHANED BLOCKS using BeautifulSoup ───────────────────────
+    # This properly removes nested divs that regex leaves behind
+    html = _cleanup_orphaned_blocks(html)
 
     # ── Reorder: Move MGI_ROUTE_SEQUENCE to after .rc-summary ─────────────────
     # Extract ROUTE_SEQUENCE block

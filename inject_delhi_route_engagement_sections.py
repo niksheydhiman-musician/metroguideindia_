@@ -277,7 +277,7 @@ def parse_metro_time_minutes(html: str) -> int | None:
     Tries multiple patterns to find the time."""
     
     # First try: Extract from .rc-val element (most reliable from summary card)
-    m = re.search(r'<div class="rc-val">(\d+)<span>\s*min', html, flags=re.S)
+    m = re.search(r'<div class="rc-val">(\d+)<span>[^<]*min', html, flags=re.S)
     if m:
         return int(m.group(1))
     
