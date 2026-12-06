@@ -388,6 +388,31 @@ def _build_schema(origin: str, dest: str, fare_str: str, time_str: str, url: str
     t_m = re.search(r"~?(\d+)", time_str)
     duration = f"PT{t_m.group(1)}M" if t_m else "PT30M"
 
+    breadcrumb_schema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://metroguideindia.com/",
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Delhi Metro",
+                "item": "https://metroguideindia.com/delhi-metro/",
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": f"{origin} to {dest}",
+                "item": url,
+            },
+        ],
+    }
+
     faq_schema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -455,13 +480,16 @@ def _build_schema(origin: str, dest: str, fare_str: str, time_str: str, url: str
     }
 
     # Validate
+    breadcrumb_json = json.dumps(breadcrumb_schema, ensure_ascii=False, indent=2)
     faq_json = json.dumps(faq_schema, ensure_ascii=False, indent=2)
     travel_json = json.dumps(travel_schema, ensure_ascii=False, indent=2)
+    json.loads(breadcrumb_json)
     json.loads(faq_json)
     json.loads(travel_json)
 
     return (
         "<!-- ROUTE_SCHEMA_START -->\n"
+        f'<script type="application/ld+json">\n{breadcrumb_json}\n</script>\n'
         f'<script type="application/ld+json">\n{faq_json}\n</script>\n'
         f'<script type="application/ld+json">\n{travel_json}\n</script>\n'
         "<!-- ROUTE_SCHEMA_END -->"
