@@ -576,7 +576,7 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
     # ── Remove existing schema blocks ─────────────────────────────────────────
     html = re.sub(
         r"<!-- ROUTE_SCHEMA_START -->.*?<!-- ROUTE_SCHEMA_END -->",
-        "",
+        "<!-- ROUTE_SCHEMA_START --><!-- ROUTE_SCHEMA_END -->",
         html,
         flags=re.DOTALL,
     )
@@ -587,6 +587,46 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         html,
         flags=re.DOTALL,
     )
+    # Remove ROUTE_TIMELINE section (redundant with MGI_ROUTE_SEQUENCE)
+    html = re.sub(
+        r'<!-- ROUTE_TIMELINE_START -->.*?<!-- ROUTE_TIMELINE_END -->',
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+    # Remove all FAQ sections (they'll be re-injected before #global-search-section)
+    html = re.sub(
+        r'<section class="mgi-faq-wrap".*?</section>',
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+    # Remove all peak hour sections (they'll be re-injected)
+    html = re.sub(
+        r'<div class="mgi-peak-section".*?</div>\s*',
+        "",
+        html,
+        flags=re.DOTALL,
+    )
+
+    # ── Reorder: Move MGI_ROUTE_SEQUENCE to after .rc-summary ─────────────────
+    # Extract ROUTE_SEQUENCE block
+    route_seq_match = re.search(
+        r'  <!-- MGI_ROUTE_SEQUENCE_START -->.*?<!-- MGI_ROUTE_SEQUENCE_END -->',
+        html,
+        flags=re.DOTALL,
+    )
+    route_seq_block = ""
+    if route_seq_match:
+        route_seq_block = route_seq_match.group(0)
+        # Remove it from current location
+        html = html[:route_seq_match.start()] + html[route_seq_match.end():]
+        
+        # Find the first .route-seo-box and insert ROUTE_SEQUENCE before it
+        first_route_seo = re.search(r'(\n\s+)<div class="route-seo-box"', html)
+        if first_route_seo:
+            indent = first_route_seo.group(1)
+            html = html[:first_route_seo.start()] + f"{indent}{route_seq_block}\n" + html[first_route_seo.start():]
 
     # ── I: Schema injection before </head> ───────────────────────────────────
     schema_block = _build_schema(origin_name, dest_name, table_data["fare"], table_data["time"], url)
@@ -622,44 +662,40 @@ def _transform(html: str, origin_name: str, dest_name: str, url: str) -> str:
         flags=re.DOTALL,
     )
 
-    # ── D: Station timeline injection after metric badges ─────────────────────
+    # ── D: Station timeline injection into MGI_ROUTE_SEQUENCE markers ─────────
     stations = _stations_between(o_slug, d_slug)
     if stations:
         track_html = _station_timeline_html(stations, dest_name, line_color)
-        # inject after the metric badges div (after mgi-metric-grid closing div)
-        html = html.replace(
-            "</div>\n\n  </div>",
-            f"</div>\n\n{track_html}\n\n  </div>",
-            1,
+        # Inject into MGI_ROUTE_SEQUENCE markers if they're empty
+        html = re.sub(
+            r'(<!-- MGI_ROUTE_SEQUENCE_START -->)(<!-- MGI_ROUTE_SEQUENCE_END -->)',
+            r'\1' + track_html + r'\2',
+            html,
+            count=1,
+            flags=re.DOTALL,
         )
-        # fallback: try inserting after the first .route-seo-box closing div
-        if track_html not in html:
-            # insert after first route-seo-box block
-            html = re.sub(
-                r'(class="mgi-metric-grid".*?</div>\s*\n)',
-                lambda m: m.group(0) + track_html + "\n",
-                html,
-                count=1,
-                flags=re.DOTALL,
-            )
 
     # ── E: Exit gates card ────────────────────────────────────────────────────
+    # Only inject if not already present (idempotent check)
     exit_html = _exit_gates_html(dest_name)
-    # inject after station timeline, before second route-seo-box
-    # Find second route-seo-box
-    second_box_m = re.search(
-        r'(<div class="route-seo-box" style="margin-top:16px)',
-        html,
-    )
-    if second_box_m:
-        html = html[:second_box_m.start()] + exit_html + "\n\n  " + html[second_box_m.start():]
+    if 'class="mgi-exit-card"' not in html:
+        # inject after station timeline, before second route-seo-box
+        # Find second route-seo-box
+        second_box_m = re.search(
+            r'(<div class="route-seo-box" style="margin-top:16px)',
+            html,
+        )
+        if second_box_m:
+            html = html[:second_box_m.start()] + exit_html + "\n\n  " + html[second_box_m.start():]
 
     # ── F: Peak hours ─────────────────────────────────────────────────────────
+    # Only inject if not already present (idempotent check)
     peak_html = _peak_hours_html()
-    # inject before the "Use this guide" paragraph at bottom of main
-    guide_para = re.search(r'<div style="margin-top:24px;font-size:\.85rem', html)
-    if guide_para:
-        html = html[:guide_para.start()] + peak_html + "\n\n  " + html[guide_para.start():]
+    if 'class="mgi-peak-section"' not in html:
+        # inject before the "Use this guide" paragraph at bottom of main
+        guide_para = re.search(r'<div style="margin-top:24px;font-size:\.85rem', html)
+        if guide_para:
+            html = html[:guide_para.start()] + peak_html + "\n\n  " + html[guide_para.start():]
 
     # ── G: FAQ accordion above #global-search-section ─────────────────────────
     faq_html = _faq_html(origin_name, dest_name, table_data["fare"], table_data["time"])
