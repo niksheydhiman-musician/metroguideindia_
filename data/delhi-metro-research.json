@@ -1,0 +1,865 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Stage 2 independent research enrichment dataset kept separate from primary data/delhi-metro-kb.json",
+  "retrieval_date": "2026-12-12",
+  "operating_hours_and_helplines": {
+    "helplines": [
+      {
+        "entity_id": "dmrc_helpline_155370",
+        "data_category": "helpline",
+        "verified_value": {
+          "number": "155370",
+          "organization": "Delhi Metro Rail Corporation (DMRC)",
+          "role": "24x7 General Helpline (lost & found, passenger assistance; standard call charges apply)",
+          "hours": "24x7"
+        },
+        "source_name": "DMRC Official Portal",
+        "source_url": "https://www.delhimetrorail.com/",
+        "retrieval_date": "2026-12-12",
+        "verification_status": "verified_official",
+        "notes_and_limitations": "Verified active 24x7 DMRC passenger helpline."
+      },
+      {
+        "entity_id": "cisf_helpline_155655",
+        "data_category": "helpline",
+        "verified_value": {
+          "number": "155655",
+          "organization": "CISF Unit DMRC",
+          "role": "24x7 Metro Security & Emergency Assistance",
+          "hours": "24x7"
+        },
+        "source_name": "DMRC Official Portal",
+        "source_url": "https://www.delhimetrorail.com/",
+        "retrieval_date": "2026-12-12",
+        "verification_status": "verified_official",
+        "notes_and_limitations": "Verified CISF security helpline dedicated to Delhi Metro premises."
+      },
+      {
+        "entity_id": "dmrc_whatsapp_9650855800",
+        "data_category": "helpline",
+        "verified_value": {
+          "number": "+91-9650855800",
+          "organization": "Delhi Metro Rail Corporation (DMRC)",
+          "role": "WhatsApp QR Ticketing & Chatbot Support (send 'Hi' to purchase QR tickets / recharge Smart Card)",
+          "hours": "Service hours / Chatbot"
+        },
+        "source_name": "Indian Express / ET / India Today (reporting DMRC launch)",
+        "source_url": "https://www.newindianexpress.com/",
+        "retrieval_date": "2026-12-12",
+        "verification_status": "verified_secondary",
+        "notes_and_limitations": "Widely reported across Tier-1 Indian news outlets for DMRC WhatsApp ticketing; primary delhimetrorail.com chatbot page not parsed directly."
+      }
+    ],
+    "network_operating_hours": {
+      "entity_id": "dmrc_operating_hours",
+      "data_category": "operating_hours",
+      "verified_value": {
+        "regular_lines_typical": "05:30 – 23:00 (exact departure varies by line, station, direction, and Sunday later morning starts)",
+        "airport_express": "04:45 – 23:30 (ex-New Delhi) / 04:45 – 23:15 (ex-Dwarka Sec 21)",
+        "nmrc_aqua_line": "06:00 Mon–Sat (08:00 Sun) – ~23:25 from Noida Sector 51"
+      },
+      "source_name": "DMRC & NMRC Official Portals",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "notes_and_limitations": "Official DMRC and NMRC network operating windows (excludes Rapid Metro, which is tracked separately as verified_secondary under partner_corridors.RAPID_METRO)."
+    }
+  },
+  "crowd_and_headway": {
+    "headway_policy": {
+      "entity_id": "dmrc_headway",
+      "data_category": "train_frequency",
+      "verified_value": {
+        "core_peak_typical": "~2.5–3 minutes on busy core sections (e.g. Yellow Line Vishwavidyalaya–Sultanpur/Gurugram, Blue Line Dwarka–Yamuna Bank)",
+        "off_peak_typical": "~3.5–7+ minutes depending on line and Mon–Fri / Sat / Sun schedule",
+        "airport_express_peak": "10 minutes (08:00–20:00 ex-New Delhi; 07:30–19:30 ex-Dwarka 21)",
+        "airport_express_off_peak": "15 minutes",
+        "nmrc_aqua_peak": "~6 min 35 sec (Mon–Fri)",
+        "nmrc_aqua_off_peak": "~10 minutes",
+        "rapid_metro_peak": "~4–5 minutes",
+        "rapid_metro_off_peak": "~8–10 minutes"
+      },
+      "source_name": "DMRC Official Frequency & NMRC Official Schedule",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "notes_and_limitations": "Published typical headway ranges vary by sub-corridor (branch sections and outer extensions run wider headways) and day of week. Not live arrivals."
+    },
+    "live_occupancy": {
+      "entity_id": "dmrc_pids_coach_occupancy",
+      "data_category": "crowd_occupancy",
+      "verified_value": {
+        "station_pids_lines": ["Pink Line", "Magenta Line"],
+        "mechanism": "Coach load sensors display car-by-car crowd percentage (C1–C6) on physical platform PIDS boards prior to train arrival.",
+        "public_web_api_available": false
+      },
+      "source_name": "DMRC Official Portal",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "unavailable",
+      "notes_and_limitations": "Live coach occupancy is available only on physical platform PIDS displays (Pink & Magenta lines) and has no public static web feed. Route pages must NOT display fabricated occupancy percentages."
+    }
+  },
+  "road_comparison": {
+    "entity_id": "delhi_ncr_road_vs_metro",
+    "data_category": "road_comparison",
+    "verified_value": null,
+    "source_name": "No static official/live traffic API source available",
+    "source_url": "",
+    "retrieval_date": "2026-12-12",
+    "verification_status": "unavailable",
+    "notes_and_limitations": "Static site infrastructure has no authoritative pair-by-pair road distance table or live road traffic routing API. Omitted cleanly to prevent fabricated road travel times or unverified savings claims."
+  },
+  "partner_corridors": {
+    "AIRPORT_EXPRESS": {
+      "entity_id": "AIRPORT_EXPRESS",
+      "data_category": "partner_corridor",
+      "verified_value": {
+        "operator": "Delhi Metro Rail Corporation (DMRC)",
+        "first_train_terminals": "04:45 (New Delhi & Yashobhoomi Dwarka Sec 25 / Dwarka Sec 21)",
+        "last_train_new_delhi": "23:30 (may extend up to 23:45 for delayed Shatabdi Express per secondary timetable notes)",
+        "last_train_dwarka": "23:15 (Dwarka Sector 21)",
+        "headway_peak": "10 minutes",
+        "headway_off_peak": "15 minutes",
+        "verified_2025_fares_inr": {
+          "indira-gandhi-international-airport|new-delhi": 64,
+          "new-delhi|yashobhoomi-dwarka-sector-25": 75,
+          "shivaji-stadium|yashobhoomi-dwarka-sector-25": 75,
+          "dhaula-kuan|yashobhoomi-dwarka-sector-25": 64,
+          "delhi-aerocity|yashobhoomi-dwarka-sector-25": 43,
+          "indira-gandhi-international-airport|yashobhoomi-dwarka-sector-25": 32
+        },
+        "tariff_range_inr": { "min": 11, "max": 75 },
+        "ticketing_note": "Separate Airport Express tariff independent of standard DMRC distance slabs."
+      },
+      "source_name": "DMRC Official Portal (delhimetrorail.com) & New Delhi Airport Notes",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "validity_or_effective_date": "2025-08-25 fare revision",
+      "notes_and_limitations": "Exact pairwise post-Aug-2025 Airport Express token fares for Shivaji Stadium/Dhaula Kuan/Aerocity intermediate combinations other than those listed above remain unverified in official chart (third-party tables still show pre-revision ₹10–₹60 values and are marked requires_reverification)."
+    },
+    "RAPID_METRO": {
+      "entity_id": "RAPID_METRO",
+      "data_category": "partner_corridor",
+      "verified_value": {
+        "operator": "Rapid Metro Gurugram (RMGL / HMRTC / DMRC O&M)",
+        "interchange_with_dmrc": "Sikanderpur (Yellow Line ↔ Rapid Metro via ~90m pedestrian walkway)",
+        "sample_sequence_to_cyber_city": ["Sikanderpur", "DLF Phase 2", "Belvedere Towers", "Cyber City"],
+        "stops_after_sikanderpur": 3,
+        "flat_fare_inr": 20,
+        "ticketing_note": "Accepts DMRC Smart Card, NCMC, and QR tickets at Sikanderpur Rapid Metro gates.",
+        "operating_hours": "~06:00 – ~22:00 (06:00–06:10 to 22:00–22:10)",
+        "headway_peak": "4–5 minutes",
+        "headway_off_peak": "8–10 minutes",
+        "estimated_ride_time_min": "5–7 minutes (Sikanderpur to Cyber City)"
+      },
+      "source_name": "DMRC KB & Gurgaon Metro / Rapid Metro guides",
+      "source_url": "https://www.gurgaonmetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Flat ₹20 fare is verified in KB + operator portal; exact per-minute train schedule and ~5–7 min duration are secondary estimates."
+    },
+    "NMRC_AQUA_LINE": {
+      "entity_id": "NMRC_AQUA_LINE",
+      "data_category": "partner_corridor",
+      "verified_value": {
+        "operator": "Noida Metro Rail Corporation (NMRC)",
+        "interchange_with_dmrc": "Noida Sector 52 (DMRC Blue Line) ↔ pedestrian walkway ↔ Noida Sector 51 (NMRC Aqua Line)",
+        "ticketing_note": "Separate operator & ticketing: Delhi Metro (DMRC) Smart Cards are NOT valid on NMRC Aqua Line; buy an NMRC QR ticket or NMRC City1/SBI Smart Card (10% discount).",
+        "operating_hours": "Mon–Sat from 06:00 AM; Sunday from 08:00 AM; last departure Sector 51 towards Depot at 23:25",
+        "headway_peak": "~6 min 35 sec (Mon–Fri)",
+        "headway_off_peak": "~10 minutes",
+        "station_count_slabs_mon_sat": {
+          "1_station": 10,
+          "2_stations": 15,
+          "3_to_6_stations": 20,
+          "7_to_9_stations": 30,
+          "10_to_16_stations": 40,
+          "17_plus_stations": 50
+        },
+        "station_count_slabs_sunday_holiday": {
+          "1_station": 10,
+          "2_stations": 10,
+          "3_to_6_stations": 15,
+          "7_to_9_stations": 20,
+          "10_to_16_stations": 30,
+          "17_plus_stations": 40
+        },
+        "route_fares": {
+          "noida-sector-52-to-noida-sector-51": {
+            "note": "Pedestrian walkway transfer between stations (no Aqua Line ride required unless continuing into Sector 51 gates; minimum ₹10 single-station fare)",
+            "aqua_fare_mon_sat": 10,
+            "aqua_fare_sunday": 10
+          },
+          "noida-sector-52-to-pari-chowk": {
+            "note": "Pari Chowk is 17+ stations from Noida Sector 51 along the 21-station Aqua Line corridor",
+            "aqua_fare_mon_sat": 50,
+            "aqua_fare_sunday": 40
+          },
+          "noida-sector-52-to-knowledge-park-ii": {
+            "note": "Knowledge Park II falls in the long-corridor NMRC Aqua Line tier (₹40–₹50 Mon–Sat depending on 16 vs 17 station count threshold; verify exact pair fare at NMRC fare calculator)",
+            "aqua_fare_range_mon_sat": "40–50"
+          }
+        },
+        "station_timings": {
+          "noida-sector-51": {
+            "first_mon_sat": "06:00 (towards Depot)",
+            "first_sun": "08:00 (towards Depot)",
+            "last": "23:25 (towards Depot)"
+          },
+          "knowledge-park-ii": {
+            "first_mon_sat": "06:21 (towards Depot) / 06:13 (towards Sec 51)",
+            "first_sun": "08:21 (towards Depot) / 08:13 (towards Sec 51)",
+            "last": "23:57 (towards Depot) / 22:19 (towards Sec 51)"
+          },
+          "pari-chowk": {
+            "first_mon_sat": "06:24 (towards Depot) / 06:10 (towards Sec 51)",
+            "first_sun": "08:24 (towards Depot) / 08:10 (towards Sec 51)",
+            "last": "23:59 (towards Depot) / 22:17 (towards Sec 51)"
+          }
+        }
+      },
+      "source_name": "Noida Metro Rail Corporation Official Portal",
+      "source_url": "https://www.nmrcnoida.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "notes_and_limitations": "NMRC station-count slabs and Sector 51 / Knowledge Park II / Pari Chowk timetables retrieved directly from official nmrcnoida.com summaries. Separate NMRC ticket required in addition to DMRC fare up to Noida Sector 52."
+    }
+  },
+  "corridor_distances": [
+    {
+      "entity_id": "pink_ring_majlis_park_maujpur_full_corridor",
+      "data_category": "corridor_distance",
+      "verified_value": {
+        "from_slug": "maujpur-babarpur",
+        "to_slug": "majlis-park",
+        "stations_in_stretch": [
+          "Maujpur - Babarpur",
+          "Yamuna Vihar",
+          "Bhajanpura",
+          "Khajuri Khas",
+          "Nanaksar Sonia Vihar",
+          "Jagatpur - Wazirabad",
+          "Soorghat (bypassed / under construction)",
+          "Jharoda Majra",
+          "Burari",
+          "Majlis Park"
+        ],
+        "corridor_length_km": 12.3,
+        "hop_by_hop_available": false,
+        "symmetric": true
+      },
+      "source_name": "DMRC Phase-IV Official Announcement & data/delhi-metro-kb.json",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "validity_or_effective_date": "Opened 2026-03-08 (Soorghat bypassed pending concourse completion)",
+      "notes_and_limitations": "Official end-to-end length is 12.3 km. Enables exact route total ONLY for routes traversing the complete Maujpur-Babarpur ↔ Majlis Park stretch cleanly without splitting midway."
+    },
+    {
+      "entity_id": "magenta_north_deepali_chowk_majlis_park",
+      "data_category": "corridor_distance",
+      "verified_value": {
+        "from_slug": "deepali-chowk",
+        "to_slug": "majlis-park",
+        "corridor_length_km": 9.9,
+        "hop_by_hop_available": false
+      },
+      "source_name": "DMRC Phase-IV Official Announcement & data/delhi-metro-kb.json",
+      "source_url": "https://www.delhimetrorail.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_official",
+      "validity_or_effective_date": "Opened 2026-03-08",
+      "notes_and_limitations": "Official 7-station corridor length is 9.9 km, but individual hop distances (e.g. Haiderpur Badli Mor ↔ Bhalaswa ↔ Majlis Park) are unverified; haiderpur-badli-mor-to-majlis-park.html intentionally retains tariff-range mode."
+    },
+    {
+      "entity_id": "green_branch_ashok_park_kirti_nagar",
+      "data_category": "corridor_distance",
+      "verified_value": {
+        "segment": "Ashok Park Main ↔ Satguru Ram Singh Marg ↔ Kirti Nagar",
+        "approx_ashok_to_satguru_km": "1.0–1.1",
+        "approx_satguru_to_kirti_km": "~1.0",
+        "full_branch_approx_km": "2.0–2.3"
+      },
+      "source_name": "Secondary Metro Calculators (delhimetroroute.com, yometro.com, metrox.in)",
+      "source_url": "https://www.delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "requires_reverification",
+      "notes_and_limitations": "Exact official DMRC engineering km for Ashok Park Main ↔ Satguru Ram Singh Marg is not verified cleanly (legacy delhi.json omits this edge); inderlok-to-kirti-nagar.html & kanhaiya-nagar-to-karol-bagh.html safely retain tariff-range mode."
+    }
+  ],
+  "station_exits": {
+    "akshardham": {
+      "entity_id": "akshardham",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["East Approach Road", "Swaminarayan Akshardham Temple path"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Station Parking", "Pick-up & Drop-off Area"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Foot Overbridge (FOB)", "Commercial Road Approach"] }
+      ],
+      "source_name": "Metrox / Ghar / MagicBricks transit directories",
+      "source_url": "https://metrox.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary transit gate summary; verify signage inside Akshardham concourse before exiting."
+    },
+    "saket": {
+      "entity_id": "saket",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Select Citywalk Mall", "Max Hospital", "Press Enclave Road"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Said-ul-Ajaib Village", "Gramin Sewa Terminal"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Subway Approach", "DDA Park"] }
+      ],
+      "source_name": "Wikipedia & AurumPropTech",
+      "source_url": "https://en.wikipedia.org/wiki/Saket_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary transit & encyclopedia exit listing; confirm concourse directional boards on arrival."
+    },
+    "dwarka-sector-21": {
+      "entity_id": "dwarka-sector-21",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["NH-8", "Bijwasan Village Road"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Pick-up / Drop-off Zone", "Bus & Feeder Services"] }
+      ],
+      "source_name": "DelhiMetroRail.co.in & MetroGuides",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Blue Line ↔ Airport Express Line interchange transfers occur internally via concourse."
+    },
+    "janakpuri-west": {
+      "entity_id": "janakpuri-west",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Vikaspuri Side", "West Gate Mall"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Shivaji Marg", "Najafgarh Road", "Janakpuri District Centre"] }
+      ],
+      "source_name": "DelhiGPT & Transit Directories",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary exit listing; additional concourse gates may open near Magenta interchange escalators."
+    },
+    "karol-bagh": {
+      "entity_id": "karol-bagh",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Ajmal Khan Road", "Karol Bagh Market"] },
+        { "gate_no": 2, "label": "Gates 2–6 & 8", "landmarks": ["Pusa Road", "Commercial & Coaching Hub"] },
+        { "gate_no": 7, "label": "Gate 7", "landmarks": ["Rajendra Nagar (Block-C)"] }
+      ],
+      "source_name": "DelhiGPT Station Gate Directory",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary transit summary of Pusa Road / Ajmal Khan Road gates."
+    },
+    "indira-gandhi-international-airport": {
+      "entity_id": "indira-gandhi-international-airport",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Concourse Direct Terminal Access", "landmarks": ["IGI Terminal 3 Arrivals & Departures", "Multi-Level Car Parking", "Terminal 2 Transit Walkway"] }
+      ],
+      "source_name": "Wikipedia / Airport Transit Guide",
+      "source_url": "https://en.wikipedia.org/wiki/IGI_Airport_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Station opens directly inside Airport T3 integrated concourse."
+    },
+    "noida-sector-18": {
+      "entity_id": "noida-sector-18",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Atta Market", "Sector 18 Main Road", "Auto / E-Rickshaw Stand"] }
+      ],
+      "source_name": "Metrox & Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Noida_Sector_18_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Additional exits connect toward GIP Mall & DLF Mall of India side; only verified numbered gate (Gate 1) listed explicitly."
+    },
+    "rajouri-garden": {
+      "entity_id": "rajouri-garden",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["MTNL Office", "Main Market / City Square Mall"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Rajouri Garden Metro Police Station", "Ring Road / Najafgarh Road Approach"] }
+      ],
+      "source_name": "Wikipedia & AurumPropTech",
+      "source_url": "https://en.wikipedia.org/wiki/Rajouri_Garden_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Blue Line & Pink Line concourses linked by moving-walkway skybridge."
+    },
+    "noida-sector-15": {
+      "entity_id": "noida-sector-15",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["HHEC Building", "Indian Oil Building", "Sector 15 Market"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Residential Blocks", "Local Clinics"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Bus Stops", "Corporate Corridor"] },
+        { "gate_no": 4, "label": "Gate 4", "landmarks": ["Alka Cinema Side", "Parking & Drop-off"] }
+      ],
+      "source_name": "DelhiMetroRail.co.in & IndianMetroGuide",
+      "source_url": "https://indianmetroguide.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Compiled from secondary transit gate directories (Alka Cinema landmark also referenced on DMRC station listing)."
+    },
+    "iffco-chowk": {
+      "entity_id": "iffco-chowk",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Bus Stand", "M.G. Road"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["IFFCO Tower", "Commuter Parking"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Umkal Hospital (~200m)", "NH-48 Commercial Approach"] }
+      ],
+      "source_name": "Wikipedia & DelhiGPT",
+      "source_url": "https://en.wikipedia.org/wiki/IFFCO_Chowk_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate layout."
+    },
+    "rithala": {
+      "entity_id": "rithala",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Sector-5 Rohini", "JIMS", "Delhi Metro Rail Police Station"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Sector-24 Rohini", "Station Parking"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Sector-11 Rohini", "Delhi Jal Board Office", "Unity Mall"] }
+      ],
+      "source_name": "DelhiGPT & Metrox (with DMRC Unity Mall snippet)",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary gate listing."
+    },
+    "malviya-nagar": {
+      "entity_id": "malviya-nagar",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Geetanjali Enclave", "Shivalik Enclave", "Aurobindo College", "Police Station"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Select Citywalk Mall", "Max Hospital", "Saket Court", "Parking"] },
+        { "gate_no": 4, "label": "Gate 4", "landmarks": ["PVR Anupam Saket", "Aurobindo Marg Commercial Corridor"] }
+      ],
+      "source_name": "DelhiGPT & AurumPropTech",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Gate 2 is noted permanently closed / non-operational in secondary sources."
+    },
+    "laxmi-nagar": {
+      "entity_id": "laxmi-nagar",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Laxmi Nagar Market", "CGHS Dispensary", "Vikas Marg"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Vikas Marg Bus Stops", "Local Coaching Hubs"] }
+      ],
+      "source_name": "DelhiGPT & Transit Directories",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary gate listing."
+    },
+    "qutab-minar": {
+      "entity_id": "qutab-minar",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Anuvrat Marg", "Dada Badi Mandir", "Main Parking & Auto Stand"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Anuvrat Marg", "Sanjay Van / Picnic Hut Approach"] }
+      ],
+      "source_name": "Wikipedia & DelhiGPT",
+      "source_url": "https://en.wikipedia.org/wiki/Qutab_Minar_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Qutab Minar monument itself is ~10–15 min away via auto/cab from station exits."
+    },
+    "shaheed-sthal-new-bus-adda": {
+      "entity_id": "shaheed-sthal-new-bus-adda",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Patel Nagar", "Hapur Mor", "Meerut Mor", "Shaheed Park", "PWD Guest House"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["New Bus Adda", "Red Mall", "Mahamaya Stadium", "Metro Parking", "DRDO Complex"] }
+      ],
+      "source_name": "Transit Gate Directory",
+      "source_url": "https://yometro.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary gate listing."
+    },
+    "sikanderpur": {
+      "entity_id": "sikanderpur",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["DLF Phase 2 & 3", "Sikanderpur Market"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Metro Parking", "Local Bus Interchange"] }
+      ],
+      "source_name": "IndianMetroGuide & DelhiGPT (with DMRC Sikanderpur snippet)",
+      "source_url": "https://indianmetroguide.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Connects internally via ~90m walkway to Rapid Metro Gurugram."
+    },
+    "chhatarpur": {
+      "entity_id": "chhatarpur",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["M.G. Road", "Chhatarpur Temple Side", "MMI Parking"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Andheria Mor Direction", "Station Parking"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["M.G. Road", "Feeder Transport"] }
+      ],
+      "source_name": "DelhiGPT & FloorTap (with DMRC MMI Parking reference)",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary gate listing."
+    },
+    "sultanpur": {
+      "entity_id": "sultanpur",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Sultanpur / M.G. Road", "Local Market", "Parking"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["M.G. Road", "Sultanpur Farmhouses Side"] }
+      ],
+      "source_name": "DelhiGPT & MetroGuides",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "guru-dronacharya": {
+      "entity_id": "guru-dronacharya",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Global Business Park", "Corporate Offices"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Garden Estate Colony (DLF Phase 3)"] }
+      ],
+      "source_name": "BusinessesMetro Directory",
+      "source_url": "https://businessesmetro.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "jhandewalan": {
+      "entity_id": "jhandewalan",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Jhandewalan Devi Mandir", "Jhulelal Mandir"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Videocon Tower", "Rani Jhansi Road"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Baba Lal Mandir", "Motia Khan"] },
+        { "gate_no": 4, "label": "Gate 4", "landmarks": ["Meghdoot Bhawan (Postal Dept.)", "Shree Baba Dayal Mandir"] }
+      ],
+      "source_name": "DelhiGPT & Transit Directories",
+      "source_url": "https://delhigpt.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "noida-sector-16": {
+      "entity_id": "noida-sector-16",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Rajnigandha Chowk", "Main Road / Sector 16 Market"] },
+        { "gate_no": 2, "label": "Gates 2–4", "landmarks": ["World Trade Tower (WTT)", "Noida Post Office", "Commercial Corridor"] }
+      ],
+      "source_name": "DelhiMetroRoute Directory",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "4-gate station; Gate 1 documented directly and Gates 2–4 grouped under shared corporate corridor."
+    },
+    "nirman-vihar": {
+      "entity_id": "nirman-vihar",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["V3S Mall", "Bharat Public School"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Bharat Colony", "Mandawali Side"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Nirman Vihar Colony (Blocks A–D)"] }
+      ],
+      "source_name": "BusinessesMetro Directory",
+      "source_url": "https://businessesmetro.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "rajendra-place": {
+      "entity_id": "rajendra-place",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Rajendra Bhawan", "Commercial Office Complex"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["BLK-Max Super Speciality Hospital"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Old Rajinder Nagar"] },
+        { "gate_no": 4, "label": "Gate 4", "landmarks": ["Krishi Kunj", "Pusa Institute", "Ambedkar Park"] }
+      ],
+      "source_name": "MarketsMetro Directory",
+      "source_url": "https://marketsmetro.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "jor-bagh": {
+      "entity_id": "jor-bagh",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Jor Bagh Residential Colony", "Lodi Road"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Rajiv Gandhi Bhawan", "Safdarjung Airport", "Aurobindo Marg"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Airports Authority of India (AAI)", "Safdarjung's Tomb Side"] }
+      ],
+      "source_name": "Wikipedia & DelhiGPT",
+      "source_url": "https://en.wikipedia.org/wiki/Jor_Bagh_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Secondary verified gate listing."
+    },
+    "ramakrishna-ashram-marg": {
+      "entity_id": "ramakrishna-ashram-marg",
+      "data_category": "station_exits",
+      "verified_value": [
+        { "gate_no": 1, "label": "Gate 1", "landmarks": ["Ramakrishna Mission", "Auto Stand", "Lift Access"] },
+        { "gate_no": 2, "label": "Gate 2", "landmarks": ["Bharat Nagar", "Ramakrishna Ashram Guest House"] },
+        { "gate_no": 3, "label": "Gate 3", "landmarks": ["Gole Market", "Paharganj Commercial Strip"] },
+        { "gate_no": 4, "label": "Gate 4", "landmarks": ["Lady Hardinge Medical College"] },
+        { "gate_no": 5, "label": "Gate 5", "landmarks": ["Park & Ride Parking", "Customer Care"] }
+      ],
+      "source_name": "Wikipedia & AurumPropTech",
+      "source_url": "https://en.wikipedia.org/wiki/Ramakrishna_Ashram_Marg_metro_station",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Signage may shift slightly around Phase-IV Magenta Line interchange works."
+    }
+  },
+  "station_timings": {
+    "chandni-chowk": {
+      "entity_id": "chandni-chowk",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line", "towards": "Millennium City Centre Gurugram (Platform 1)", "first_train": "~05:40", "last_train": "~23:26" },
+        { "line": "Yellow Line", "towards": "Samaypur Badli (Platform 2)", "first_train": "~05:57", "last_train": "~23:55" }
+      ],
+      "source_name": "MetroYatra Schedule Directory",
+      "source_url": "https://metroyatra.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative weekday station departures; confirm on DMRC Momentum app before late-night travel. Sunday mornings start later."
+    },
+    "noida-sector-18": {
+      "entity_id": "noida-sector-18",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Noida Electronic City", "first_train": "~05:53", "last_train": "~00:14 (post-midnight)" },
+        { "line": "Blue Line", "towards": "Dwarka Sector 21", "first_train": "~06:08", "last_train": "~23:19" }
+      ],
+      "source_name": "MetroYatra Schedule Directory",
+      "source_url": "https://metroyatra.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative station-specific schedule; verify live departures via DMRC."
+    },
+    "noida-electronic-city": {
+      "entity_id": "noida-electronic-city",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Dwarka Sector 21", "first_train": "~06:00 (Mon–Sat)", "last_train": "~23:00" }
+      ],
+      "source_name": "MetroFare Schedule Directory",
+      "source_url": "https://metrofare.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Blue Line terminal station indicative schedule; Sunday first train begins later."
+    },
+    "noida-sector-62": {
+      "entity_id": "noida-sector-62",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Noida Electronic City", "first_train": "~06:00", "last_train": "~23:00–23:30" },
+        { "line": "Blue Line", "towards": "Dwarka Sector 21 / Vaishali", "first_train": "~06:00", "last_train": "~22:50–23:00" }
+      ],
+      "source_name": "MetroFare Schedule Directory",
+      "source_url": "https://metrofare.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative schedule window; exact last train depends on terminal destination."
+    },
+    "janakpuri-west": {
+      "entity_id": "janakpuri-west",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Noida Electronic City / Vaishali", "first_train": "~05:50", "last_train": "~23:17" },
+        { "line": "Blue Line", "towards": "Dwarka Sector 21", "first_train": "~06:00", "last_train": "~00:16 (post-midnight)" },
+        { "line": "Magenta Line", "towards": "Botanical Garden", "first_train": "~06:00", "last_train": "~23:00" },
+        { "line": "Magenta Line", "towards": "Krishna Park Extension", "first_train": "~06:00", "last_train": "~22:30" }
+      ],
+      "source_name": "MetroYatra & Metrox Directories",
+      "source_url": "https://metroyatra.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Station-specific indicative platform departures; confirm live last-train timing on DMRC app."
+    },
+    "rajouri-garden": {
+      "entity_id": "rajouri-garden",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Noida Electronic City / Dwarka Sector 21", "first_train": "~06:00–06:05", "last_train": "~23:27 (Noida) / ~00:06 (Dwarka Sec 21)" },
+        { "line": "Pink Line", "towards": "Maujpur-Babarpur / Loop", "first_train": "~06:08", "last_train": "~23:19–00:19" }
+      ],
+      "source_name": "MetroYatra Schedule Directory",
+      "source_url": "https://metroyatra.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative station timetable; varies by destination terminal and day of week."
+    },
+    "dwarka-mor": {
+      "entity_id": "dwarka-mor",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Noida Electronic City / Vaishali", "first_train": "~05:02–05:49", "last_train": "~22:42–23:19" }
+      ],
+      "source_name": "DelhiMetroRail.info & HeyMetro",
+      "source_url": "https://delhimetrorail.info/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative eastbound departure range; westbound Dwarka Sector 21 last train passes later."
+    },
+    "karol-bagh": {
+      "entity_id": "karol-bagh",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Dwarka Sector 21", "first_train": "~05:30–05:38", "last_train": "~23:30" },
+        { "line": "Blue Line", "towards": "Noida Electronic City / Vaishali", "first_train": "~05:45–06:00", "last_train": "~23:18–23:30" }
+      ],
+      "source_name": "MetroTrainTimings & DelhiMetroRoute",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative directional ranges; verify on DMRC Momentum app."
+    },
+    "dwarka-sector-21": {
+      "entity_id": "dwarka-sector-21",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line", "towards": "Vaishali / Noida Electronic City", "first_train": "~04:43–05:00", "last_train": "~23:45–23:59" },
+        { "line": "Orange Line", "towards": "New Delhi", "first_train": "04:45", "last_train": "23:15" }
+      ],
+      "source_name": "AurumPropTech (Blue Line) & DMRC Airport Express Schedule (Orange Line)",
+      "source_url": "https://www.aurumproptech.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Orange Line 04:45/23:15 matches official Airport Express schedule (newdelhiairport.in / DMRC); Blue Line indicative terminal window is secondary."
+    },
+    "saket": {
+      "entity_id": "saket",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line", "towards": "Samaypur Badli", "first_train": "~05:28", "last_train": "~23:10–23:25" },
+        { "line": "Yellow Line", "towards": "Millennium City Centre Gurugram", "first_train": "~05:28+", "last_train": "~23:45–23:57" }
+      ],
+      "source_name": "Metrox & AurumPropTech",
+      "source_url": "https://metrox.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative station window; subject to Sunday shifts."
+    },
+    "botanical-garden": {
+      "entity_id": "botanical-garden",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line / Magenta Line", "towards": "Dwarka Sector 21 / Noida Electronic City / Janakpuri West", "first_train": "~05:45–06:00", "last_train": "~23:00–23:31" }
+      ],
+      "source_name": "MetroFare & DelhiMetroRail.co.in",
+      "source_url": "https://metrofare.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative hub operating window; confirm platform-specific Magenta vs Blue departure via DMRC."
+    },
+    "mandi-house": {
+      "entity_id": "mandi-house",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Blue Line / Violet Line", "towards": "Dwarka Sector 21 / Vaishali / Noida / Kashmere Gate / Ballabhgarh", "first_train": "~05:50–06:00", "last_train": "~23:25–23:58" }
+      ],
+      "source_name": "DelhiMetroRail.co.in",
+      "source_url": "https://delhimetrorail.co.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative Blue/Violet interchange window."
+    },
+    "hauz-khas": {
+      "entity_id": "hauz-khas",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line / Magenta Line", "towards": "Badli / Gurugram / Janakpuri West / Botanical Garden", "first_train": "~05:30–05:45", "last_train": "~23:30–23:45" }
+      ],
+      "source_name": "MetroSaathi & DelhiMetroRail.co.in",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative interchange window; exact departure depends on Yellow vs Magenta direction."
+    },
+    "lajpat-nagar": {
+      "entity_id": "lajpat-nagar",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Violet Line / Pink Line", "towards": "Kashmere Gate / Ballabhgarh / Majlis Park / Shiv Vihar", "first_train": "~05:30–05:37", "last_train": "~23:30–23:45" }
+      ],
+      "source_name": "DelhiMetroRoute & AurumPropTech",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative Violet/Pink interchange window."
+    },
+    "central-secretariat": {
+      "entity_id": "central-secretariat",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line", "towards": "Samaypur Badli / Gurugram", "first_train": "~05:15–05:30", "last_train": "~23:30–23:45" },
+        { "line": "Violet Line", "towards": "Kashmere Gate / Raja Nahar Singh", "first_train": "~05:30", "last_train": "~23:30–23:45" }
+      ],
+      "source_name": "DelhiMetroRoute Directory",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative Yellow/Violet interchange window."
+    },
+    "dilli-haat-ina": {
+      "entity_id": "dilli-haat-ina",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line", "towards": "Samaypur Badli / Gurugram", "first_train": "~05:45–05:55", "last_train": "~23:15–23:45" },
+        { "line": "Pink Line", "towards": "Pink Line Ring / Shiv Vihar", "first_train": "~06:00–06:10", "last_train": "~23:15–23:45" }
+      ],
+      "source_name": "Metrox & IndianMetroGuide",
+      "source_url": "https://metrox.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative interchange window."
+    },
+    "iffco-chowk": {
+      "entity_id": "iffco-chowk",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Yellow Line", "towards": "Samaypur Badli", "first_train": "~05:15–05:54", "last_train": "~23:03–23:45" }
+      ],
+      "source_name": "DelhiMetroRoute & MetroFare",
+      "source_url": "https://delhimetroroute.com/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative northbound window; southbound terminates 1 stop further at Millennium City Centre Gurugram."
+    },
+    "netaji-subhash-place": {
+      "entity_id": "netaji-subhash-place",
+      "data_category": "station_timings",
+      "verified_value": [
+        { "line": "Red Line / Pink Line", "towards": "Rithala / Shaheed Sthal / Majlis Park / Shiv Vihar", "first_train": "~05:30–06:00", "last_train": "~23:00–23:49" }
+      ],
+      "source_name": "Metrox & MetroFare",
+      "source_url": "https://metrox.in/",
+      "retrieval_date": "2026-12-12",
+      "verification_status": "verified_secondary",
+      "notes_and_limitations": "Indicative Red/Pink interchange window; station gates typically ~05:40–00:20."
+    }
+  }
+}
