@@ -1,0 +1,200 @@
+[
+  {
+    "page": "home",
+    "url": "/index.html",
+    "viewport": 375,
+    "file": "home--375.png",
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "scrollHeight": 3291,
+    "smallTargets": 11
+  },
+  {
+    "page": "home",
+    "url": "/index.html",
+    "viewport": 768,
+    "file": "home--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 2065,
+    "smallTargets": 11
+  },
+  {
+    "page": "home",
+    "url": "/index.html",
+    "viewport": 1280,
+    "file": "home--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 1607,
+    "smallTargets": 11
+  },
+  {
+    "page": "delhi-station",
+    "url": "/delhi-metro/stations/rajiv-chowk.html",
+    "viewport": 375,
+    "file": "delhi-station--375.png",
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "scrollHeight": 4212,
+    "smallTargets": 27
+  },
+  {
+    "page": "delhi-station",
+    "url": "/delhi-metro/stations/rajiv-chowk.html",
+    "viewport": 768,
+    "file": "delhi-station--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 3209,
+    "smallTargets": 23
+  },
+  {
+    "page": "delhi-station",
+    "url": "/delhi-metro/stations/rajiv-chowk.html",
+    "viewport": 1280,
+    "file": "delhi-station--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 3209,
+    "smallTargets": 23
+  },
+  {
+    "page": "delhi-route",
+    "url": "/delhi-metro/routes/adarsh-nagar-to-aiims.html",
+    "viewport": 375,
+    "file": "delhi-route--375.png",
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "scrollHeight": 10695,
+    "smallTargets": 23
+  },
+  {
+    "page": "delhi-route",
+    "url": "/delhi-metro/routes/adarsh-nagar-to-aiims.html",
+    "viewport": 768,
+    "file": "delhi-route--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 8053,
+    "smallTargets": 25
+  },
+  {
+    "page": "delhi-route",
+    "url": "/delhi-metro/routes/adarsh-nagar-to-aiims.html",
+    "viewport": 1280,
+    "file": "delhi-route--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 6661,
+    "smallTargets": 25
+  },
+  {
+    "page": "rrts-route",
+    "url": "/routes/anand-vihar-to-duhai.html",
+    "viewport": 375,
+    "file": "rrts-route--375.png",
+    "scrollWidth": 415,
+    "innerWidth": 375,
+    "horizontalOverflow": true,
+    "scrollHeight": 6854,
+    "smallTargets": 26
+  },
+  {
+    "page": "rrts-route",
+    "url": "/routes/anand-vihar-to-duhai.html",
+    "viewport": 768,
+    "file": "rrts-route--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 4990,
+    "smallTargets": 27
+  },
+  {
+    "page": "rrts-route",
+    "url": "/routes/anand-vihar-to-duhai.html",
+    "viewport": 1280,
+    "file": "rrts-route--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 4969,
+    "smallTargets": 27
+  },
+  {
+    "page": "bengaluru-route",
+    "url": "/bengaluru-metro/routes/baiyappanahalli-to-indiranagar.html",
+    "viewport": 375,
+    "file": "bengaluru-route--375.png",
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "scrollHeight": 6487,
+    "smallTargets": 8
+  },
+  {
+    "page": "bengaluru-route",
+    "url": "/bengaluru-metro/routes/baiyappanahalli-to-indiranagar.html",
+    "viewport": 768,
+    "file": "bengaluru-route--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 4916,
+    "smallTargets": 13
+  },
+  {
+    "page": "bengaluru-route",
+    "url": "/bengaluru-metro/routes/baiyappanahalli-to-indiranagar.html",
+    "viewport": 1280,
+    "file": "bengaluru-route--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 4523,
+    "smallTargets": 13
+  },
+  {
+    "page": "blog-post",
+    "url": "/blog/agra-metro-guide-2026-route-opening-status-fares-and-timings.html",
+    "viewport": 375,
+    "file": "blog-post--375.png",
+    "scrollWidth": 405,
+    "innerWidth": 375,
+    "horizontalOverflow": true,
+    "scrollHeight": 12249,
+    "smallTargets": 37
+  },
+  {
+    "page": "blog-post",
+    "url": "/blog/agra-metro-guide-2026-route-opening-status-fares-and-timings.html",
+    "viewport": 768,
+    "file": "blog-post--768.png",
+    "scrollWidth": 768,
+    "innerWidth": 768,
+    "horizontalOverflow": false,
+    "scrollHeight": 8194,
+    "smallTargets": 42
+  },
+  {
+    "page": "blog-post",
+    "url": "/blog/agra-metro-guide-2026-route-opening-status-fares-and-timings.html",
+    "viewport": 1280,
+    "file": "blog-post--1280.png",
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "scrollHeight": 7945,
+    "smallTargets": 32
+  }
+]
