@@ -33,253 +33,35 @@
       }
     }
   </script>
-  <style>
-    :root {
-      --bg: #f5f7fb;
-      --text: #1f2937;
-      --muted: #4b5563;
-      --card: #ffffff;
-      --border: #e5e7eb;
-      --rrts: #0b63ce;
-      --dmrc: #cf1f2f;
-      --bmrcl: #6f2dbd;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    .site-header {
-      background: #fff;
-      border-bottom: 1px solid var(--border);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
-    }
-    .site-header-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-    }
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1.1rem;
-    }
-    .logo-icon {
-      width: 34px;
-      height: 34px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 10px;
-      background: #eef2ff;
-      color: #1a2a6c;
-      font-size: 1.05rem;
-    }
-    .wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 40px 20px 56px;
-      width: 100%;
-      flex: 1;
-    }
-    h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.9rem, 2.2vw, 2.5rem);
-      text-align: center;
-    }
-    .sub {
-      margin: 0 auto 28px;
-      max-width: 760px;
-      text-align: center;
-      color: var(--muted);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-bottom: 36px;
-    }
-    .card {
-      display: block;
-      background: var(--card);
-      text-decoration: none;
-      color: inherit;
-      border: 1px solid var(--border);
-      border-top-width: 6px;
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .card:hover, .card:focus-visible {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 24px rgba(15, 23, 42, 0.14);
-      outline: none;
-    }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 1.2rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-    }
-    .rrts { border-top-color: var(--rrts); }
-    .dmrc { border-top-color: var(--dmrc); }
-    .bmrcl { border-top-color: var(--bmrcl); }
-    .about {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-    }
-    .about h2 {
-      margin: 0 0 10px;
-      font-size: 1.4rem;
-    }
-    .about p {
-      margin: 0;
-      color: #374151;
-    }
-    .about p + p {
-      margin-top: 12px;
-    }
-    .sec-eye {
-      font-size: .72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .11em;
-      color: var(--muted);
-      margin-bottom: 5px;
-    }
-    .sec-head {
-      margin: 0 0 14px;
-      font-size: 1.45rem;
-      color: var(--text);
-    }
-    .sys-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 14px;
-      margin-bottom: 34px;
-    }
-    .sys-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--accent, var(--rrts));
-      border-radius: 14px;
-      padding: 18px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-    }
-    .sys-card .sys-name { margin: 0 0 4px; font-size: 1rem; }
-    .sys-op { color: var(--muted); font-size: .84rem; margin-bottom: 8px; }
-    .sys-stats { display: flex; gap: 18px; }
-    .sys-stats .sv { font-weight: 700; color: var(--text); }
-    .sys-stats .sl { color: var(--muted); font-size: .72rem; text-transform: uppercase; }
-    .timings-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-bottom: 36px;
-    }
-    .timing-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-    }
-    .timing-card-title { font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
-    .timing-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--border); }
-    .timing-row:last-child { border-bottom: 0; }
-    .timing-label { color: var(--muted); font-size: .84rem; }
-    .timing-val { font-weight: 700; font-size: .9rem; }
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-bottom: 34px;
-    }
-    .news-card {
-      display: block;
-      text-decoration: none;
-      color: inherit;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-    .news-card:hover { transform: translateY(-2px); box-shadow: 0 14px 24px rgba(15, 23, 42, 0.14); }
-    .news-date { font-size: .78rem; color: var(--muted); margin-bottom: 6px; }
-    .news-title { margin: 0 0 8px; font-size: 1rem; }
-    .news-summary { margin: 0; color: var(--muted); font-size: .88rem; }
-    footer {
-      background: #fff;
-      border-top: 1px solid var(--border);
-      margin-top: 16px;
-    }
-    .site-footer-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 22px 20px 26px;
-      display: grid;
-      gap: 10px;
-    }
-    .foot-logo {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--text);
-    }
-    .foot-desc {
-      margin: 0;
-      color: var(--muted);
-      font-size: .84rem;
-    }
-    .foot-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-      font-size: 0.86rem;
-    }
-    .foot-links a {
-      color: #1a2a6c;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .foot-links a:hover {
-      text-decoration: underline;
-    }
-    .foot-copy {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.78rem;
-    }
-  </style>
-  <link rel="stylesheet" href="/assets/css/main.css"/>
+    <link rel="stylesheet" href="/assets/css/main.css"/>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header-inner">
-      <a href="/" class="logo" aria-label="MetroGuideIndia Home">
-        <span class="logo-icon" aria-hidden="true">🚇</span>
-        <span>MetroGuideIndia</span>
-      </a>
-    </div>
-  </header>
+  <header class="mgi-header">
+  <div class="mgi-header-inner">
+    <a href="/" class="logo" aria-label="MetroGuideIndia Home">
+      <span class="logo-icon" aria-hidden="true"><svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span>
+      <span>MetroGuideIndia</span>
+    </a>
+    <nav class="mgi-nav-links" aria-label="Primary navigation">
+      <a class="mgi-nav-link" href="/namo-bharat/">Namo Bharat</a>
+      <a class="mgi-nav-link" href="/delhi-metro/">Delhi Metro</a>
+      <a class="mgi-nav-link" href="/bengaluru-metro/">Bengaluru Metro</a>
+      <a class="mgi-nav-link" href="/stations">Stations</a>
+      <a class="mgi-nav-link" href="/blog">Blog</a>
+    </nav>
+    <button class="mgi-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mgi-mobile-nav">
+      <svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#menu"></use></svg>
+    </button>
+  </div>
+  <nav class="mgi-mobile-drawer" id="mgi-mobile-nav" aria-label="Mobile navigation">
+    <a href="/" aria-current="page">Home</a>
+    <a href="/namo-bharat/">Namo Bharat RRTS</a>
+    <a href="/delhi-metro/">Delhi Metro (DMRC)</a>
+    <a href="/bengaluru-metro/">Bengaluru Metro (BMRCL)</a>
+    <a href="/stations">All Stations</a>
+    <a href="/blog">Transit Blog</a>
+  </nav>
+</header>
   <main class="wrap">
     <h1>Select Your Metro City</h1>
     <p class="sub">Welcome to MetroGuideIndia. Choose a transit network below to check routes, station details, and fare information in one place.</p>
@@ -303,7 +85,7 @@
       <div class="sec-eye">Coverage</div>
       <h2 class="sec-head">Transit Systems</h2>
       <div class="sys-grid" aria-label="Transit systems coverage cards">
-        <div class="sys-card" style="--accent:#0b63ce">
+        <div class="sys-card mgi-card--corridor line--rrts">
           <h3 class="sys-name">Namo Bharat RRTS</h3>
           <div class="sys-op">Delhi–Meerut Corridor · NCRTC</div>
           <div class="sys-stats">
@@ -311,7 +93,7 @@
             <div><div class="sv">25</div><div class="sl">Stations</div></div>
           </div>
         </div>
-        <div class="sys-card" style="--accent:#cf1f2f">
+        <div class="sys-card mgi-card--corridor line--delhi-pink">
           <h3 class="sys-name">Delhi Metro</h3>
           <div class="sys-op">Blue, Yellow, Red, Magenta &amp; more · DMRC</div>
           <div class="sys-stats">
@@ -319,7 +101,7 @@
             <div><div class="sv">250+</div><div class="sl">Stations</div></div>
           </div>
         </div>
-        <div class="sys-card" style="--accent:#6f2dbd">
+        <div class="sys-card mgi-card--corridor line--blr-purple">
           <h3 class="sys-name">Bengaluru Metro</h3>
           <div class="sys-op">Purple &amp; Green Lines · BMRCL</div>
           <div class="sys-stats">
@@ -335,19 +117,19 @@
       <h2 class="sec-head">First &amp; Last Train Timings</h2>
       <div class="timings-grid" aria-label="First and last train timings">
         <div class="timing-card">
-          <div class="timing-card-title"><span>🚄</span><span>Namo Bharat RRTS</span></div>
+          <div class="timing-card-title"><span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span><span>Namo Bharat RRTS</span></div>
           <div class="timing-row"><span class="timing-label">First Train</span><span class="timing-val">06:00 AM</span></div>
           <div class="timing-row"><span class="timing-label">Last Train</span><span class="timing-val">10:30 PM</span></div>
           <div class="timing-row"><span class="timing-label">Frequency</span><span class="timing-val">~10 min</span></div>
         </div>
         <div class="timing-card">
-          <div class="timing-card-title"><span>🚇</span><span>Delhi Metro</span></div>
+          <div class="timing-card-title"><span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span><span>Delhi Metro</span></div>
           <div class="timing-row"><span class="timing-label">First Train</span><span class="timing-val">05:45 AM</span></div>
           <div class="timing-row"><span class="timing-label">Last Train</span><span class="timing-val">11:00 PM</span></div>
           <div class="timing-row"><span class="timing-label">Frequency</span><span class="timing-val">~4–8 min</span></div>
         </div>
         <div class="timing-card">
-          <div class="timing-card-title"><span>🚈</span><span>Bengaluru Metro</span></div>
+          <div class="timing-card-title"><span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span><span>Bengaluru Metro</span></div>
           <div class="timing-row"><span class="timing-label">First Train</span><span class="timing-val">05:00 AM</span></div>
           <div class="timing-row"><span class="timing-label">Last Train</span><span class="timing-val">11:00 PM</span></div>
           <div class="timing-row"><span class="timing-label">Frequency</span><span class="timing-val">~5–10 min</span></div>
@@ -370,9 +152,9 @@
   
 
 </main>
-  <footer>
+  <footer class="mgi-footer">
     <div class="site-footer-inner">
-      <div class="foot-logo">🚄 MetroGuideIndia</div>
+      <div class="foot-logo"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> MetroGuideIndia</div>
       <p class="foot-desc">MetroGuideIndia route planner for Namo Bharat, Delhi Metro, and Bengaluru Metro.</p>
       <nav class="foot-links" aria-label="Footer links">
         <a href="/">Home</a><span>·</span>
@@ -392,5 +174,17 @@
 
 <script src="/js/blogBridge.js"></script>
 <script>BlogBridge.loadNewsCards('homepage-blog-feed', 4);</script>
+<script>
+(function () {
+  var btn = document.querySelector('.mgi-menu-btn');
+  var drawer = document.getElementById('mgi-mobile-nav');
+  if (btn && drawer) {
+    btn.addEventListener('click', function () {
+      var open = drawer.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  }
+})();
+</script>
 </body>
 </html>
