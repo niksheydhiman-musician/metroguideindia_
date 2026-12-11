@@ -63,7 +63,7 @@
 
   var css = '#mgi-commute-calculator{font-family:"DM Sans",system-ui,sans-serif;color:#1A1A1A;background:#fff;border:1px solid #EDE9E3;border-radius:16px;padding:18px;max-width:900px;margin:24px auto;box-sizing:border-box}' +
     '#mgi-commute-calculator *{box-sizing:border-box}' +
-    '.mcc-title{font-family:"Syne",sans-serif;font-weight:700;font-size:1.2rem;color:#C0392B;margin:0 0 4px}' +
+    '.mcc-title{font-family:"Inter","Inter Fallback",sans-serif;font-weight:700;font-size:1.2rem;color:#C0392B;margin:0 0 4px}' +
     '.mcc-sub{font-size:.8rem;color:#6b6b6b;margin:0 0 16px}' +
     '.mcc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}' +
     '.mcc-ctl{background:#FDF0EC;border-radius:12px;padding:12px}' +
@@ -78,7 +78,7 @@
     '.mcc-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}' +
     '.mcc-card{border:1px solid #EDE9E3;border-radius:12px;padding:14px;border-top:3px solid #C0392B}' +
     '.mcc-card h4{margin:0 0 6px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:#6b6b6b}' +
-    '.mcc-big{font-family:"Syne",sans-serif;font-size:1.6rem;font-weight:700;color:#C0392B;margin:2px 0 8px}' +
+    '.mcc-big{font-family:"Inter","Inter Fallback",sans-serif;font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:normal;color:#C0392B;margin:2px 0 8px}' +
     '.mcc-line{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;padding:2px 0}' +
     '.mcc-save{color:#1a7f37;font-weight:700}' +
     '.mcc-note{font-size:.72rem;color:#6b6b6b;margin-top:12px}' +

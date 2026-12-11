@@ -1,7 +1,25 @@
 /* ==========================================================================
    MetroGuideIndia Design System — Phase 1 Unified Transit UI
-   Warm neutral palette · System font stack · Flat utility styling
+   Warm neutral palette · Self-hosted Inter display font · Flat utility styling
    ========================================================================== */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/assets/fonts/inter-var.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF, U+2013, U+2014, U+2018-201D, U+2022, U+2026, U+20B9, U+2190-2193, U+21C4;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Segoe UI');
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
 
 :root {
   /* Warm neutral surfaces & inks */
@@ -100,6 +118,7 @@
 
   /* Typography scale */
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: 'Inter', 'Inter Fallback', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --fs-2xs: 0.7rem;      /* 11.2px */
@@ -301,7 +320,7 @@ a:hover {
    ========================================================================== */
 h1, h2, h3, h4 {
   margin: 0 0 var(--space-3);
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: -0.015em;
@@ -351,7 +370,7 @@ p {
 /* ==========================================================================
    Containers & Layout Utilities
    ========================================================================== */
-.wrap, .mgi-wrap {
+.wrap {
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
@@ -359,12 +378,77 @@ p {
   min-width: 0;
 }
 
-.mgi-wrap--wide, .post-wrap {
+.mgi-wrap {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) var(--space-10);
+  min-width: 0;
+}
+
+.mgi-wrap--wide, .post-wrap, .blog-nec-rc .container {
   width: 100%;
   max-width: var(--container-wide);
   margin: 0 auto;
   padding: var(--space-6) var(--space-4) var(--space-12);
   min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .wrap, .mgi-wrap--wide, .post-wrap, .blog-nec-rc .container, .mgi-header-inner, footer .wrap, .site-footer-inner {
+    padding-left: var(--space-5);
+    padding-right: var(--space-5);
+  }
+}
+
+/* Scoped mobile gutter safeguard for elements that sit directly under <main> outside .wrap */
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > section,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-guide-banner,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-sections,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-faq-wrap,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-road-vs-metro,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-route-sequence-box,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-gate-block,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-exit-card,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-peak-section,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-pill-list,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-landmarks,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .route-seo-box,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-note,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-crowd-grid,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-helpline-box,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-section,
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > div:not(.wrap):not(.mgi-wrap):not(.post-wrap):not(.mgi-wrap--wide),
+main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > p,
+body > .mgi-guide-banner {
+  width: min(calc(var(--container-max) - var(--space-8)), calc(100% - var(--space-8))) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  min-width: 0;
+  box-sizing: border-box;
+}
+@media (min-width: 768px) {
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > section,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-guide-banner,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-sections,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-faq-wrap,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-road-vs-metro,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-route-sequence-box,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-gate-block,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-exit-card,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-peak-section,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-pill-list,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-landmarks,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .route-seo-box,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-note,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-crowd-grid,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-helpline-box,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > .mgi-section,
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > div:not(.wrap):not(.mgi-wrap):not(.post-wrap):not(.mgi-wrap--wide),
+  main:not(.mgi-wrap):not(.wrap):not(.post-wrap) > p,
+  body > .mgi-guide-banner {
+    width: min(calc(var(--container-max) - var(--space-10)), calc(100% - var(--space-10))) !important;
+  }
 }
 
 .mgi-section {
@@ -416,6 +500,7 @@ nav.nav {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
+  font-family: var(--font-display);
   font-size: var(--fs-md);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -598,7 +683,7 @@ nav.nav {
   padding: 0 var(--space-5);
   border-radius: var(--radius-md);
   border: 1px solid transparent;
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   font-size: var(--fs-sm);
   font-weight: 700;
   line-height: 1.2;
@@ -892,8 +977,10 @@ a.blog-related-card:hover,
   gap: var(--space-6);
 }
 .sys-stats .sv {
+  font-family: var(--font-display);
   font-size: var(--fs-lg);
-  font-weight: 800;
+  font-weight: 700;
+  letter-spacing: normal;
   color: var(--mgi-text);
 }
 .sys-stats .sl {
@@ -927,8 +1014,10 @@ a.blog-related-card:hover,
   color: var(--mgi-muted);
 }
 .timing-val {
+  font-family: var(--font-display);
   font-size: var(--fs-sm);
   font-weight: 700;
+  letter-spacing: normal;
   color: var(--mgi-text);
 }
 
@@ -992,19 +1081,27 @@ a.blog-related-card:hover,
 .rc-val,
 .mgi-metric-val,
 .rc-summary > div > b {
+  font-family: var(--font-display);
   font-size: var(--fs-lg);
-  font-weight: 800;
+  font-weight: 700;
+  letter-spacing: normal;
+  font-variant-numeric: tabular-nums;
   color: var(--mgi-text);
   line-height: 1.25;
   overflow-wrap: anywhere;
 }
-.rc-val span {
+.rc-val span,
+.mgi-metric-val span {
+  font-family: var(--font-sans);
   font-size: var(--fs-xs);
-  font-weight: 600;
+  font-weight: 400;
+  letter-spacing: normal;
   color: var(--mgi-muted);
 }
 .rc-summary > div > small {
+  font-family: var(--font-sans);
   font-size: var(--fs-xs);
+  font-weight: 400;
   color: var(--mgi-muted);
 }
 
@@ -2167,8 +2264,9 @@ footer .wrap {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
+  font-family: var(--font-display);
   font-size: var(--fs-base);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--mgi-text);
 }
 
@@ -2280,7 +2378,7 @@ footer .wrap {
   max-width: 100% !important;
 }
 #mgi-commute-calculator .mcc-title {
-  font-family: var(--font-sans) !important;
+  font-family: var(--font-display) !important;
   font-size: var(--fs-lg) !important;
   color: var(--mgi-text) !important;
 }
@@ -2305,7 +2403,9 @@ footer .wrap {
   border-color: var(--mgi-accent) !important;
 }
 #mgi-commute-calculator .mcc-big {
-  font-family: var(--font-sans) !important;
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
   font-variant-numeric: tabular-nums;
   color: var(--mgi-accent) !important;
 }
