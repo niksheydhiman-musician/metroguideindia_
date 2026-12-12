@@ -12,10 +12,10 @@
     "operationalNetworkLengthKm": 103.6,
     "gauge": "Standard Gauge (1435 mm)",
     "electrification": "750 V DC Third Rail",
-    "minFare": 11,
-    "benchmarkMaxFare": 95,
-    "fareRange": "₹11 to ₹95",
-    "qrDiscountPolicy": "Smart Card and WhatsApp QR: 5% off at peak; 10% off during 05:00–08:00, 11:00–16:30 and 20:00–23:00, and all day Sunday.",
+    "minFare": 10,
+    "benchmarkMaxFare": 90,
+    "fareRange": "₹10 to ₹90",
+    "qrDiscountPolicy": "Smart Card / NCMC: 5% off during peak hours; 10% off during Mon–Sat non-peak hours (start–08:00, 12:00–16:00, 21:00–close) and all day Sundays & National Holidays (rounded to nearest rupee). QR/WhatsApp tickets cost the base token fare.",
     "pinkLineOpened": "2026-11-14",
     "pinkLineDescription": "Pink Line (Kalena Agrahara to SG Palya/Tavarekere): 6 operational stations, 7.5 km. Stations: Kalena Agrahara → Hulimavu → Bilekahalli-IIMB (IIM Bangalore) → NS Palya-JP Nagar 4th Phase → Jayadeva Hospital (Yellow Line interchange) → SG Palya (Tavarekere). Opened 14 November 2026.",
     "whitefieldToChallaghattaTrip": {
@@ -26,10 +26,10 @@
       "stationsCount": 37,
       "interchangesCount": 0,
       "travelTimeMinutes": 75,
-      "tokenFare": 85,
+      "tokenFare": 90,
       "fareRule": "Distance-based token fare with a ₹95 network maximum (2026 update); Smart Card and WhatsApp QR discounts depend on travel time.",
-      "smartCardPeakFare": 81,
-      "smartCardOffPeakFare": 77
+      "smartCardPeakFare": 86,
+      "smartCardOffPeakFare": 81
     },
     "currency": "INR (₹)",
     "lastUpdated": "November 2026",
@@ -169,7 +169,8 @@
     "electronic-city-phase-2": "huskur-road",
     "narayana-hrudayalaya": "biocon-hebbagodi",
     "delta-electronics": "delta-electronics-bommasandra",
-    "narayana-health-city": "delta-electronics-bommasandra"
+    "narayana-health-city": "delta-electronics-bommasandra",
+    "pattandur-agrahara": "pattanduru-agrahara"
   },
   "station_mapping": {
     "mahadevapura": "singayyanapalya-mahadevapura",
@@ -299,7 +300,8 @@
     "electronic-city-phase-2": "huskur-road",
     "narayana-hrudayalaya": "biocon-hebbagodi",
     "delta-electronics": "delta-electronics-bommasandra",
-    "narayana-health-city": "delta-electronics-bommasandra"
+    "narayana-health-city": "delta-electronics-bommasandra",
+    "pattandur-agrahara": "pattanduru-agrahara"
   },
   "interstationDistances": {
     "PURPLE": [
@@ -329,7 +331,7 @@
         "fromStationName": "Pattanduru Agrahara",
         "toStationId": "sri-sathya-sai-hospital",
         "toStationName": "Sri Sathya Sai Hospital",
-        "distanceKm": 1.0
+        "distanceKm": 1
       },
       {
         "fromStationId": "sri-sathya-sai-hospital",
@@ -681,7 +683,7 @@
         "fromStationName": "Chickpete",
         "toStationId": "krishna-rajendra-market-kr-market",
         "toStationName": "Krishna Rajendra Market (KR Market)",
-        "distanceKm": 1.0
+        "distanceKm": 1
       },
       {
         "fromStationId": "krishna-rajendra-market-kr-market",
@@ -911,7 +913,7 @@
         "fromStationName": "Pattanduru Agrahara",
         "toStationId": "sri-sathya-sai-hospital",
         "toStationName": "Sri Sathya Sai Hospital",
-        "distanceKm": 1.0
+        "distanceKm": 1
       },
       {
         "fromStationId": "sri-sathya-sai-hospital",
@@ -1263,7 +1265,7 @@
         "fromStationName": "Chickpete",
         "toStationId": "krishna-rajendra-market-kr-market",
         "toStationName": "Krishna Rajendra Market (KR Market)",
-        "distanceKm": 1.0
+        "distanceKm": 1
       },
       {
         "fromStationId": "krishna-rajendra-market-kr-market",
@@ -1706,145 +1708,89 @@
     }
   ],
   "fareRules": {
-    "minFare": 11,
-    "benchmarkMaxFare": 95,
-    "qrDiscountPolicy": "Smart Card and WhatsApp QR: 5% off at peak; 10% off during 05:00–08:00, 11:00–16:30 and 20:00–23:00, and all day Sunday.",
+    "minFare": 10,
+    "benchmarkMaxFare": 90,
+    "qrDiscountPolicy": "Smart Card / NCMC: 5% off during peak hours; 10% off during Mon–Sat non-peak hours (start–08:00, 12:00–16:00, 21:00–close) and all day Sundays & National Holidays (rounded to nearest rupee). QR/WhatsApp tickets cost the base token fare.",
     "distanceSlabs": [
       {
         "slabIndex": 1,
         "distanceKm": "0 to 2 km",
         "maxDistanceKm": 2,
-        "tokenFare": 11,
-        "smartCardQrPeakFare": 10,
-        "smartCardQrOffPeakFare": 10
+        "tokenFare": 10,
+        "smartCardPeakFare": 10,
+        "smartCardOffPeakFare": 9
       },
       {
         "slabIndex": 2,
         "distanceKm": "2 to 4 km",
         "maxDistanceKm": 4,
-        "tokenFare": 21,
-        "smartCardQrPeakFare": 20,
-        "smartCardQrOffPeakFare": 19
+        "tokenFare": 20,
+        "smartCardPeakFare": 19,
+        "smartCardOffPeakFare": 18
       },
       {
         "slabIndex": 3,
         "distanceKm": "4 to 6 km",
         "maxDistanceKm": 6,
-        "tokenFare": 32,
-        "smartCardQrPeakFare": 30,
-        "smartCardQrOffPeakFare": 29
+        "tokenFare": 30,
+        "smartCardPeakFare": 29,
+        "smartCardOffPeakFare": 27
       },
       {
         "slabIndex": 4,
         "distanceKm": "6 to 8 km",
         "maxDistanceKm": 8,
-        "tokenFare": 42,
-        "smartCardQrPeakFare": 40,
-        "smartCardQrOffPeakFare": 38
+        "tokenFare": 40,
+        "smartCardPeakFare": 38,
+        "smartCardOffPeakFare": 36
       },
       {
         "slabIndex": 5,
         "distanceKm": "8 to 10 km",
         "maxDistanceKm": 10,
-        "tokenFare": 53,
-        "smartCardQrPeakFare": 50,
-        "smartCardQrOffPeakFare": 27.0
+        "tokenFare": 50,
+        "smartCardPeakFare": 48,
+        "smartCardOffPeakFare": 45
       },
       {
         "slabIndex": 6,
-        "distanceKm": "10 to 12 km",
-        "maxDistanceKm": 12,
-        "tokenFare": 35,
-        "smartCardQrPeakFare": 33.25,
-        "smartCardQrOffPeakFare": 31.5
+        "distanceKm": "10 to 15 km",
+        "maxDistanceKm": 15,
+        "tokenFare": 60,
+        "smartCardPeakFare": 57,
+        "smartCardOffPeakFare": 54
       },
       {
         "slabIndex": 7,
-        "distanceKm": "12 to 15 km",
-        "maxDistanceKm": 15,
-        "tokenFare": 40,
-        "smartCardQrPeakFare": 38.0,
-        "smartCardQrOffPeakFare": 36.0
+        "distanceKm": "15 to 20 km",
+        "maxDistanceKm": 20,
+        "tokenFare": 70,
+        "smartCardPeakFare": 67,
+        "smartCardOffPeakFare": 63
       },
       {
         "slabIndex": 8,
-        "distanceKm": "15 to 18 km",
-        "maxDistanceKm": 18,
-        "tokenFare": 45,
-        "smartCardQrPeakFare": 42.75,
-        "smartCardQrOffPeakFare": 40.5
+        "distanceKm": "20 to 25 km",
+        "maxDistanceKm": 25,
+        "tokenFare": 80,
+        "smartCardPeakFare": 76,
+        "smartCardOffPeakFare": 72
       },
       {
         "slabIndex": 9,
-        "distanceKm": "18 to 21 km",
-        "maxDistanceKm": 21,
-        "tokenFare": 50,
-        "smartCardQrPeakFare": 47.5,
-        "smartCardQrOffPeakFare": 45.0
+        "distanceKm": "25 to 30 km",
+        "maxDistanceKm": 30,
+        "tokenFare": 90,
+        "smartCardPeakFare": 86,
+        "smartCardOffPeakFare": 81
       },
       {
         "slabIndex": 10,
-        "distanceKm": "21 to 24 km",
-        "maxDistanceKm": 24,
-        "tokenFare": 55,
-        "smartCardQrPeakFare": 52.25,
-        "smartCardQrOffPeakFare": 49.5
-      },
-      {
-        "slabIndex": 11,
-        "distanceKm": "24 to 27 km",
-        "maxDistanceKm": 27,
-        "tokenFare": 60,
-        "smartCardQrPeakFare": 57.0,
-        "smartCardQrOffPeakFare": 54.0
-      },
-      {
-        "slabIndex": 12,
-        "distanceKm": "27 to 30 km",
-        "maxDistanceKm": 30,
-        "tokenFare": 65,
-        "smartCardQrPeakFare": 61.75,
-        "smartCardQrOffPeakFare": 58.5
-      },
-      {
-        "slabIndex": 13,
-        "distanceKm": "30 to 33 km",
-        "maxDistanceKm": 33,
-        "tokenFare": 70,
-        "smartCardQrPeakFare": 66.5,
-        "smartCardQrOffPeakFare": 63.0
-      },
-      {
-        "slabIndex": 14,
-        "distanceKm": "33 to 37 km",
-        "maxDistanceKm": 37,
-        "tokenFare": 75,
-        "smartCardQrPeakFare": 71.25,
-        "smartCardQrOffPeakFare": 67.5
-      },
-      {
-        "slabIndex": 15,
-        "distanceKm": "37 to 42 km",
-        "maxDistanceKm": 42,
-        "tokenFare": 80,
-        "smartCardQrPeakFare": 76.0,
-        "smartCardQrOffPeakFare": 72.0
-      },
-      {
-        "slabIndex": 16,
-        "distanceKm": "42 to 46 km",
-        "maxDistanceKm": 46,
-        "tokenFare": 85,
-        "smartCardQrPeakFare": 80.75,
-        "smartCardQrOffPeakFare": 76.5
-      },
-      {
-        "slabIndex": 17,
-        "distanceKm": "Above 46 km",
+        "distanceKm": "Above 30 km",
         "maxDistanceKm": null,
         "tokenFare": 90,
-        "smartCardQrPeakFare": 85.5,
-        "smartCardQrOffPeakFare": 81.0
+        "smartCardPeakFare": 86,
+        "smartCardOffPeakFare": 81
       }
     ],
     "keyRouteFareBenchmarks": [
@@ -1870,7 +1816,7 @@
         "distanceKm": 18.8,
         "tokenFare": 50,
         "smartCardQrPeakFare": 47.5,
-        "smartCardQrOffPeakFare": 45.0
+        "smartCardQrOffPeakFare": 45
       },
       {
         "route": "Whitefield ⇄ Electronic City",
@@ -1878,7 +1824,7 @@
         "distanceKm": 48.25,
         "tokenFare": 90,
         "smartCardQrPeakFare": 85.5,
-        "smartCardQrOffPeakFare": 81.0
+        "smartCardQrOffPeakFare": 81
       },
       {
         "route": "Madavara (BIEC) ⇄ Delta Electronics Bommasandra",
@@ -1896,12 +1842,15 @@
       "offPeak": {
         "percentage": 10,
         "hours": [
-          "05:00–08:00",
-          "11:00–16:30",
-          "20:00–23:00"
+          "Start–08:00",
+          "12:00–16:00",
+          "21:00–Close"
         ],
         "allDay": [
-          "Sunday"
+          "Sunday",
+          "26 January",
+          "15 August",
+          "2 October"
         ]
       }
     }
@@ -1957,15 +1906,15 @@
       "lineSequence": {
         "PURPLE": 1
       },
-      "interstationDistanceKm": 0.0,
-      "interstation_distance_km": 0.0,
-      "distanceFromPreviousKm": 0.0,
+      "interstationDistanceKm": 0,
+      "interstation_distance_km": 0,
+      "distanceFromPreviousKm": 0,
       "distanceToNextKm": 1.2,
       "distanceFromTerminalKm": {
-        "PURPLE": 0.0
+        "PURPLE": 0
       },
       "distance_from_terminal_km": {
-        "PURPLE": 0.0
+        "PURPLE": 0
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -2264,7 +2213,7 @@
       "interstationDistanceKm": 1.3,
       "interstation_distance_km": 1.3,
       "distanceFromPreviousKm": 1.3,
-      "distanceToNextKm": 1.0,
+      "distanceToNextKm": 1,
       "distanceFromTerminalKm": {
         "PURPLE": 3.6
       },
@@ -2362,9 +2311,9 @@
       "lineSequence": {
         "PURPLE": 5
       },
-      "interstationDistanceKm": 1.0,
-      "interstation_distance_km": 1.0,
-      "distanceFromPreviousKm": 1.0,
+      "interstationDistanceKm": 1,
+      "interstation_distance_km": 1,
+      "distanceFromPreviousKm": 1,
       "distanceToNextKm": 1.2,
       "distanceFromTerminalKm": {
         "PURPLE": 4.6
@@ -5621,7 +5570,7 @@
       "interstationDistanceKm": 1.5,
       "interstation_distance_km": 1.5,
       "distanceFromPreviousKm": 1.5,
-      "distanceToNextKm": 0.0,
+      "distanceToNextKm": 0,
       "distanceFromTerminalKm": {
         "PURPLE": 43.95
       },
@@ -5719,15 +5668,15 @@
       "lineSequence": {
         "GREEN": 1
       },
-      "interstationDistanceKm": 0.0,
-      "interstation_distance_km": 0.0,
-      "distanceFromPreviousKm": 0.0,
+      "interstationDistanceKm": 0,
+      "interstation_distance_km": 0,
+      "distanceFromPreviousKm": 0,
       "distanceToNextKm": 1.3,
       "distanceFromTerminalKm": {
-        "GREEN": 0.0
+        "GREEN": 0
       },
       "distance_from_terminal_km": {
-        "GREEN": 0.0
+        "GREEN": 0
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -6421,10 +6370,10 @@
       "distanceFromPreviousKm": 1.1,
       "distanceToNextKm": 1.2,
       "distanceFromTerminalKm": {
-        "GREEN": 8.0
+        "GREEN": 8
       },
       "distance_from_terminal_km": {
-        "GREEN": 8.0
+        "GREEN": 8
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -6927,10 +6876,10 @@
       "distanceFromPreviousKm": 1.2,
       "distanceToNextKm": 1.1,
       "distanceFromTerminalKm": {
-        "GREEN": 14.0
+        "GREEN": 14
       },
       "distance_from_terminal_km": {
-        "GREEN": 14.0
+        "GREEN": 14
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -7326,7 +7275,7 @@
       "interstationDistanceKm": 1.2,
       "interstation_distance_km": 1.2,
       "distanceFromPreviousKm": 1.2,
-      "distanceToNextKm": 1.0,
+      "distanceToNextKm": 1,
       "distanceFromTerminalKm": {
         "GREEN": 19.9
       },
@@ -7425,9 +7374,9 @@
       "lineSequence": {
         "GREEN": 19
       },
-      "interstationDistanceKm": 1.0,
-      "interstation_distance_km": 1.0,
-      "distanceFromPreviousKm": 1.0,
+      "interstationDistanceKm": 1,
+      "interstation_distance_km": 1,
+      "distanceFromPreviousKm": 1,
       "distanceToNextKm": 1.3,
       "distanceFromTerminalKm": {
         "GREEN": 20.9
@@ -7941,11 +7890,11 @@
       "distanceToNextKm": 1.3,
       "distanceFromTerminalKm": {
         "GREEN": 26.8,
-        "YELLOW": 0.0
+        "YELLOW": 0
       },
       "distance_from_terminal_km": {
         "GREEN": 26.8,
-        "YELLOW": 0.0
+        "YELLOW": 0
       },
       "layout": "Elevated",
       "isInterchange": true,
@@ -8775,7 +8724,7 @@
       "interstationDistanceKm": 1.1,
       "interstation_distance_km": 1.1,
       "distanceFromPreviousKm": 1.1,
-      "distanceToNextKm": 0.0,
+      "distanceToNextKm": 0,
       "distanceFromTerminalKm": {
         "GREEN": 36.3
       },
@@ -9081,10 +9030,10 @@
       "distanceFromPreviousKm": 1.2,
       "distanceToNextKm": 1.4,
       "distanceFromTerminalKm": {
-        "YELLOW": 4.0
+        "YELLOW": 4
       },
       "distance_from_terminal_km": {
-        "YELLOW": 4.0
+        "YELLOW": 4
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -10094,10 +10043,10 @@
       "distanceFromPreviousKm": 1.2,
       "distanceToNextKm": 1.3,
       "distanceFromTerminalKm": {
-        "YELLOW": 16.0
+        "YELLOW": 16
       },
       "distance_from_terminal_km": {
-        "YELLOW": 16.0
+        "YELLOW": 16
       },
       "layout": "Elevated",
       "isInterchange": false,
@@ -10297,7 +10246,7 @@
       "interstationDistanceKm": 1.5,
       "interstation_distance_km": 1.5,
       "distanceFromPreviousKm": 1.5,
-      "distanceToNextKm": 0.0,
+      "distanceToNextKm": 0,
       "distanceFromTerminalKm": {
         "YELLOW": 18.8
       },

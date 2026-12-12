@@ -6,6 +6,20 @@
 (function () {
   'use strict';
 
+  if (document.body.classList.contains('blr-page')) {
+    document.documentElement.dataset.system = 'bengaluru-metro';
+    var loadBlrScripts = function () {
+      if (!document.querySelector('script[src*="/assets/js/scripts.js"]')) {
+        var s = document.createElement('script');
+        s.src = '/assets/js/scripts.js';
+        s.defer = true;
+        document.body.appendChild(s);
+      }
+    };
+    if (document.readyState === 'complete') loadBlrScripts();
+    else window.addEventListener('load', loadBlrScripts, { once: true });
+  }
+
   // 1. Mobile Navigation Drawer
   var menuBtn = document.querySelector('.mgi-menu-btn');
   var mobileDrawer = document.getElementById('mgi-mobile-nav');
@@ -46,7 +60,24 @@
     var baseOffpeak = parseInt(savingsSection.getAttribute('data-offpeak-fare') || '0', 10);
     var baseSunday = parseInt(savingsSection.getAttribute('data-sunday-fare') || '0', 10);
 
+    var blrTokenEl = document.getElementById('calc-token-fare');
+    var blrPeakEl = document.getElementById('calc-peak-fare');
+    var blrPeakSaveEl = document.getElementById('calc-peak-save');
+    var blrOffpeakEl = document.getElementById('calc-offpeak-fare');
+    var blrOffpeakSaveEl = document.getElementById('calc-offpeak-save');
+
     function updateSavingsDisplay(trips) {
+      if (fareMode === 'bengaluru' && baseToken > 0) {
+        var bToken = baseToken * trips;
+        var bPeak = baseSmart * trips;
+        var bOff = baseOffpeak * trips;
+        if (blrTokenEl) blrTokenEl.textContent = '₹' + bToken.toLocaleString('en-IN');
+        if (blrPeakEl) blrPeakEl.textContent = '₹' + bPeak.toLocaleString('en-IN');
+        if (blrPeakSaveEl) blrPeakSaveEl.textContent = 'You save ₹' + (bToken - bPeak).toLocaleString('en-IN') + ' vs token';
+        if (blrOffpeakEl) blrOffpeakEl.textContent = '₹' + bOff.toLocaleString('en-IN');
+        if (blrOffpeakSaveEl) blrOffpeakSaveEl.textContent = 'You save ₹' + (bToken - bOff).toLocaleString('en-IN') + ' vs token';
+        return;
+      }
       if (fareMode !== 'standard' || baseToken <= 0 || baseSmart <= 0) return;
       var totalSmart = baseSmart * trips;
       var totalToken = baseToken * trips;
@@ -208,8 +239,29 @@
       border: '#bae6fd', shadow: 'rgba(2, 132, 199, 0.22)',
       pill: 'linear-gradient(145deg, #0369a1 0%, #0284c7 100%)', contrast: '#ffffff',
       ring: 'rgba(2, 132, 199, 0.32)'
+    },
+    'purple line': {
+      accent: '#7B1FA2', titleColor: '#5E147D', bg: '#FAF5FC', activeBg: '#F3E5F5',
+      border: '#CE93D8', shadow: 'rgba(123, 31, 162, 0.22)',
+      pill: 'linear-gradient(145deg, #5E147D 0%, #7B1FA2 100%)', contrast: '#ffffff',
+      ring: 'rgba(123, 31, 162, 0.34)'
     }
   };
+
+  if (document.body.classList.contains('blr-page')) {
+    LINE_THEMES['green line'] = {
+      accent: '#2E7D32', titleColor: '#1F5B22', bg: '#F6FBF7', activeBg: '#E8F5E9',
+      border: '#A5D6A7', shadow: 'rgba(46, 125, 50, 0.22)',
+      pill: 'linear-gradient(145deg, #1F5B22 0%, #2E7D32 100%)', contrast: '#ffffff',
+      ring: 'rgba(46, 125, 50, 0.34)'
+    };
+    LINE_THEMES['yellow line'] = {
+      accent: '#F57F17', titleColor: '#6E4800', bg: '#FFFDF5', activeBg: '#FFFDE7',
+      border: '#FBC02D', shadow: 'rgba(245, 127, 23, 0.22)',
+      pill: 'linear-gradient(145deg, #C65F00 0%, #F57F17 100%)', contrast: '#ffffff',
+      ring: 'rgba(245, 127, 23, 0.34)'
+    };
+  }
 
   function getLineTheme(lineName) {
     var key = (lineName || 'yellow line').toLowerCase().trim();
@@ -252,11 +304,11 @@
   var lastScrollTime = 0;
   var autoFlowPhase = 0;
   var lastFrameTime = performance.now();
-  var cachedRailHeight = Math.max(10, trackContainer.offsetHeight - 44);
+  var cachedRailHeight = 100;
   var lastActiveIndex = -1;
-  var lastRenderedPct = '';
-  var lastRenderedTop = '';
-  var isVisible = true;
+  var lastRenderedScale = '';
+  var lastRenderedY = '';
+  var isVisible = !('IntersectionObserver' in window);
   var rafId = null;
 
   function evaluateScrollMode() {
@@ -289,19 +341,21 @@
     targetScrollProgress = Math.max(0, Math.min(1, raw));
   }
 
+  trackProgress.style.height = '100%';
+  trackProgress.style.transformOrigin = 'top center';
+
   function renderMetroPosition(progress) {
     var clamped = Math.max(0, Math.min(1, progress));
-    var railTop = 22;
-    var currentY = (railTop + clamped * cachedRailHeight).toFixed(1) + 'px';
-    var pct = (clamped * 100).toFixed(2) + '%';
+    var offsetY = (clamped * cachedRailHeight).toFixed(1) + 'px';
+    var scaleStr = 'scaleY(' + clamped.toFixed(4) + ')';
 
-    if (currentY !== lastRenderedTop) {
-      trainRunner.style.top = currentY;
-      lastRenderedTop = currentY;
+    if (offsetY !== lastRenderedY) {
+      trainRunner.style.transform = 'translate3d(-50%, calc(-50% + ' + offsetY + '), 0)';
+      lastRenderedY = offsetY;
     }
-    if (pct !== lastRenderedPct) {
-      trackProgress.style.height = pct;
-      lastRenderedPct = pct;
+    if (scaleStr !== lastRenderedScale) {
+      trackProgress.style.transform = scaleStr;
+      lastRenderedScale = scaleStr;
     }
 
     var activeIndex = Math.round(clamped * (stationRows.length - 1));
@@ -323,7 +377,6 @@
     lastFrameTime = now;
 
     if (prefersReducedMotion) {
-      updateScrollTarget();
       renderMetroPosition(targetScrollProgress);
       return;
     }
@@ -331,8 +384,13 @@
     var recentlyScrolled = (now - lastScrollTime) < 1800;
 
     if (isScrollDriven) {
-      updateScrollTarget();
-      currentProgress += (targetScrollProgress - currentProgress) * Math.min(1, dt * 10);
+      var delta = targetScrollProgress - currentProgress;
+      if (Math.abs(delta) < 0.001) {
+        currentProgress = targetScrollProgress;
+        renderMetroPosition(currentProgress);
+        return;
+      }
+      currentProgress += delta * Math.min(1, dt * 10);
     } else {
       autoFlowPhase += dt * 0.20;
       if (autoFlowPhase > 1.18) autoFlowPhase = 0;
@@ -354,7 +412,6 @@
 
   function ensureRunning() {
     if (prefersReducedMotion) {
-      updateScrollTarget();
       renderMetroPosition(targetScrollProgress);
       return;
     }
@@ -369,6 +426,8 @@
       entries.forEach(function (entry) {
         isVisible = entry.isIntersecting;
         if (isVisible) {
+          evaluateScrollMode();
+          updateScrollTarget();
           ensureRunning();
         } else if (rafId !== null) {
           cancelAnimationFrame(rafId);
@@ -383,16 +442,47 @@
     lastScrollTime = performance.now();
     updateScrollTarget();
     if (prefersReducedMotion) renderMetroPosition(targetScrollProgress);
+    else ensureRunning();
   }, { passive: true });
 
   window.addEventListener('resize', function () {
     evaluateScrollMode();
     updateScrollTarget();
     if (prefersReducedMotion) renderMetroPosition(targetScrollProgress);
+    else ensureRunning();
   }, { passive: true });
 
-  evaluateScrollMode();
-  updateScrollTarget();
-  renderMetroPosition(0);
-  ensureRunning();
+  requestAnimationFrame(function () {
+    evaluateScrollMode();
+    updateScrollTarget();
+    renderMetroPosition(0);
+    if (isVisible) ensureRunning();
+  });
+
+  // Keyboard navigation & details collapse recalibration
+  stationRows.forEach(function (row, idx) {
+    row.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowDown' && idx + 1 < stationRows.length) {
+        ev.preventDefault();
+        stationRows[idx + 1].focus();
+      } else if (ev.key === 'ArrowUp' && idx > 0) {
+        ev.preventDefault();
+        stationRows[idx - 1].focus();
+      } else if (ev.key === 'Enter' || ev.key === ' ') {
+        ev.preventDefault();
+        var p = stationRows.length > 1 ? idx / (stationRows.length - 1) : 0;
+        currentProgress = p;
+        renderMetroPosition(p);
+      }
+    });
+  });
+
+  var collapseDetails = trackContainer.querySelectorAll('.blr-stops-collapse');
+  collapseDetails.forEach(function (dtl) {
+    dtl.addEventListener('toggle', function () {
+      evaluateScrollMode();
+      updateScrollTarget();
+      renderMetroPosition(currentProgress);
+    });
+  });
 })();

@@ -1,0 +1,443 @@
+{
+  "timestamp": "2026-12-12T19:20:41.294Z",
+  "mode": "stageA",
+  "checkedFiles": 6,
+  "staticFailCount": 0,
+  "dupTitleCount": 0,
+  "dupDescCount": 0,
+  "symmetryIssues": [],
+  "scopeUnexpectedFiles": [],
+  "browserErrorCount": 0,
+  "browserErrors": [],
+  "staticResults": [
+    {
+      "file": "chickpet-to-south-end-circle.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "indiranagar-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-board-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.19,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "whitefield-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.43,
+      "internalLinkCount": 40,
+      "baselineLinkCount": 10,
+      "errors": []
+    }
+  ],
+  "browserReport": {
+    "noJs": [
+      {
+        "file": "chickpet-to-south-end-circle.html",
+        "h1": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "indiranagar-to-majestic.html",
+        "h1": true,
+        "rows": 8,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-board-to-electronic-city.html",
+        "h1": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-banashankari.html",
+        "h1": true,
+        "rows": 18,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-electronic-city.html",
+        "h1": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "whitefield-to-challaghatta.html",
+        "h1": true,
+        "rows": 37,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      }
+    ],
+    "responsiveAndInteractive": [
+      {
+        "file": "chickpet-to-south-end-circle.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹30",
+            "peak": "₹29",
+            "offpeak": "₹27"
+          },
+          "2": {
+            "token": "₹60",
+            "peak": "₹58",
+            "offpeak": "₹54"
+          },
+          "12": {
+            "token": "₹360",
+            "peak": "₹348",
+            "offpeak": "₹324"
+          },
+          "48": {
+            "token": "₹1,440",
+            "peak": "₹1,392",
+            "offpeak": "₹1,296"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": {
+          "initialFrom": "Chickpete",
+          "swappedFrom": "South End Circle",
+          "swappedTo": "Chickpete",
+          "autocompleteListVisible": true
+        }
+      },
+      {
+        "file": "indiranagar-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹40",
+            "peak": "₹38",
+            "offpeak": "₹36"
+          },
+          "2": {
+            "token": "₹80",
+            "peak": "₹76",
+            "offpeak": "₹72"
+          },
+          "12": {
+            "token": "₹480",
+            "peak": "₹456",
+            "offpeak": "₹432"
+          },
+          "48": {
+            "token": "₹1,920",
+            "peak": "₹1,824",
+            "offpeak": "₹1,728"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "silk-board-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹50",
+            "peak": "₹48",
+            "offpeak": "₹45"
+          },
+          "2": {
+            "token": "₹100",
+            "peak": "₹96",
+            "offpeak": "₹90"
+          },
+          "12": {
+            "token": "₹600",
+            "peak": "₹576",
+            "offpeak": "₹540"
+          },
+          "48": {
+            "token": "₹2,400",
+            "peak": "₹2,304",
+            "offpeak": "₹2,160"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "baiyappanahalli-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹70",
+            "peak": "₹67",
+            "offpeak": "₹63"
+          },
+          "2": {
+            "token": "₹140",
+            "peak": "₹134",
+            "offpeak": "₹126"
+          },
+          "12": {
+            "token": "₹840",
+            "peak": "₹804",
+            "offpeak": "₹756"
+          },
+          "48": {
+            "token": "₹3,360",
+            "peak": "₹3,216",
+            "offpeak": "₹3,024"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": {
+          "firstColor": "#7B1FA2",
+          "endColor": "#2E7D32"
+        },
+        "plannerCheck": null
+      },
+      {
+        "file": "chickpet-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹80",
+            "peak": "₹76",
+            "offpeak": "₹72"
+          },
+          "2": {
+            "token": "₹160",
+            "peak": "₹152",
+            "offpeak": "₹144"
+          },
+          "12": {
+            "token": "₹960",
+            "peak": "₹912",
+            "offpeak": "₹864"
+          },
+          "48": {
+            "token": "₹3,840",
+            "peak": "₹3,648",
+            "offpeak": "₹3,456"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": {
+          "firstColor": "#2E7D32",
+          "endColor": "#F57F17"
+        },
+        "plannerCheck": null
+      },
+      {
+        "file": "whitefield-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹90",
+            "peak": "₹86",
+            "offpeak": "₹81"
+          },
+          "2": {
+            "token": "₹180",
+            "peak": "₹172",
+            "offpeak": "₹162"
+          },
+          "12": {
+            "token": "₹1,080",
+            "peak": "₹1,032",
+            "offpeak": "₹972"
+          },
+          "48": {
+            "token": "₹4,320",
+            "peak": "₹4,128",
+            "offpeak": "₹3,888"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": {
+          "collapsedRowsCount": 33,
+          "expandedOnClick": true
+        },
+        "interchangeTheme": null,
+        "plannerCheck": null
+      }
+    ],
+    "errors": []
+  }
+}

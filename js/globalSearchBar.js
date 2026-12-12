@@ -177,9 +177,16 @@
       dstSearch.value = srcName;
     });
 
+    function resolveTypedStation(textVal) {
+      const q = String(textVal || '').toLowerCase().trim();
+      if (!q) return '';
+      const exact = stationList.find((s) => s.name.toLowerCase() === q || s.id.toLowerCase() === q);
+      return exact ? exact.id : '';
+    }
+
     function submitRoute() {
-      const fromId = srcHidden.value;
-      const toId = dstHidden.value;
+      const fromId = srcHidden.value || resolveTypedStation(srcSearch.value);
+      const toId = dstHidden.value || resolveTypedStation(dstSearch.value);
 
       if (!fromId || !toId) {
         alert('Please select both a source and destination station.');
