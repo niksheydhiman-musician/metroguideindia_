@@ -443,7 +443,8 @@
           "https://www.magicbricks.com/news/big-upgrade-for-delhi-jangpura-rrts-station-work-resumes-with-focus-on-fast-and-reliable-services-check-details-rbmb/148069.html"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -737,7 +738,14 @@
           "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "platforms.timings": {
+          "verified": true,
+          "source_url": "https://namobharat.ncrtc.in/web/station-facilities?stationId=12",
+          "retrieved_date": "2026-12-12"
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -949,7 +957,8 @@
           "https://en.wikipedia.org/wiki/New_Ashok_Nagar_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -1194,7 +1203,8 @@
           "https://en.wikipedia.org/wiki/Anand_Vihar_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -1403,7 +1413,8 @@
           "https://en.wikipedia.org/wiki/Sahibabad_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -1618,7 +1629,7 @@
         ],
         "railway_station": {
           "name": "Ghaziabad Junction",
-          "distance_km": 3.0,
+          "distance_km": 3,
           "via": "Road / Auto"
         },
         "airport_link": false,
@@ -1661,7 +1672,8 @@
           "https://en.wikipedia.org/wiki/Ghaziabad_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -1715,7 +1727,7 @@
           ],
           "previous_station": "Ghaziabad",
           "next_station": "Duhai",
-          "distance_from_previous_km": 4.0,
+          "distance_from_previous_km": 4,
           "opened_on": "2023-10-20"
         }
       ],
@@ -1840,7 +1852,8 @@
           "https://en.wikipedia.org/wiki/Guldhar_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2060,7 +2073,8 @@
           "https://en.wikipedia.org/wiki/Duhai_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2253,7 +2267,8 @@
           "https://en.wikipedia.org/wiki/Duhai_Depot_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2431,7 +2446,8 @@
           "https://en.wikipedia.org/wiki/Murad_Nagar_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2485,7 +2501,7 @@
           ],
           "previous_station": "Muradnagar",
           "next_station": "Modi Nagar North",
-          "distance_from_previous_km": 7.0,
+          "distance_from_previous_km": 7,
           "opened_on": "2024-03-06"
         }
       ],
@@ -2609,7 +2625,8 @@
           "https://en.wikipedia.org/wiki/Modinagar_South_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2663,7 +2680,7 @@
           ],
           "previous_station": "Modi Nagar South",
           "next_station": "Meerut South",
-          "distance_from_previous_km": 4.0,
+          "distance_from_previous_km": 4,
           "opened_on": "2024-03-06"
         }
       ],
@@ -2774,7 +2791,8 @@
           "https://en.wikipedia.org/wiki/Modinagar_North_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -2836,7 +2854,7 @@
           ],
           "previous_station": "Modi Nagar North",
           "next_station": "Shatabdi Nagar",
-          "distance_from_previous_km": 8.0,
+          "distance_from_previous_km": 8,
           "opened_on": "2024-08-18"
         }
       ],
@@ -2966,7 +2984,8 @@
           "https://en.wikipedia.org/wiki/Meerut_South_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -3020,7 +3039,7 @@
           ],
           "previous_station": "Meerut South",
           "next_station": "Begumpul",
-          "distance_from_previous_km": 6.0,
+          "distance_from_previous_km": 6,
           "opened_on": "2026-02-22"
         }
       ],
@@ -3149,7 +3168,8 @@
           "https://en.wikipedia.org/wiki/Shatabdi_Nagar_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -3203,7 +3223,7 @@
           ],
           "previous_station": "Shatabdi Nagar",
           "next_station": "Modipuram",
-          "distance_from_previous_km": 7.0,
+          "distance_from_previous_km": 7,
           "opened_on": "2026-02-22"
         }
       ],
@@ -3372,7 +3392,8 @@
           "https://en.wikipedia.org/wiki/Begumpul_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
     },
     {
       "schema_version": "1.0",
@@ -3426,7 +3447,7 @@
           ],
           "previous_station": "Begumpul",
           "next_station": null,
-          "distance_from_previous_km": 8.0,
+          "distance_from_previous_km": 8,
           "opened_on": "2026-02-22"
         }
       ],
@@ -3556,7 +3577,161 @@
           "https://en.wikipedia.org/wiki/Modipuram_RRTS_station"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {}
+    }
+  ],
+  "field_verification": {
+    "timings.superfast_trains": {
+      "verified": true,
+      "source_url": "https://ncrtc.in/ncrtc-introduces-limited-stop-superfast-namo-bharat-train-services/",
+      "retrieved_date": "2026-12-12",
+      "note": "NCRTC official announcement (Nov 2026): 8 limited-stop Superfast Namo Bharat services daily halting at Sarai Kale Khan, Anand Vihar, Ghaziabad, Begumpul, and Modipuram in 50 min."
+    },
+    "corridor": {
+      "verified": true,
+      "source_url": "https://ncrtc.in/honble-pm-inaugurated-balance-sections-of-namo-bharat-corridor-meerut-metro/",
+      "retrieved_date": "2026-12-12",
+      "note": "Full 82.15 km corridor and Meerut Metro inaugurated 2026-02-22."
+    },
+    "fares.standard_matrix.sarai_kale_khan_modipuram": {
+      "value": 210,
+      "verified": true,
+      "source_url": "https://ncrtc.in/",
+      "retrieved_date": "2026-12-12",
+      "note": "Official NCRTC portal states ₹210 standard end-to-end fare for the 82 km Sarai Kale Khan to Modipuram trip."
+    }
+  },
+  "meerut_metro_stations": [
+    {
+      "station_id": "partapur_meerut_metro",
+      "name": "Partapur",
+      "system": "Meerut Metro",
+      "lat": 28.92199723,
+      "lng": 77.65028625,
+      "address": "NH34;NH334, Partapur, Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.92199723&lon=77.65028625",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "rithani_meerut_metro",
+      "name": "Rithani",
+      "system": "Meerut Metro",
+      "lat": 28.93278127,
+      "lng": 77.66139091,
+      "address": "NH34;NH334, Partapur, Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.93278127&lon=77.66139091",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "brahampuri_meerut_metro",
+      "name": "Brahampuri",
+      "system": "Meerut Metro",
+      "lat": 28.96550263,
+      "lng": 77.68608896,
+      "address": "Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.96550263&lon=77.68608896",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "meerut_central_meerut_metro",
+      "name": "Meerut Central",
+      "system": "Meerut Metro",
+      "lat": 28.97329199,
+      "lng": 77.69059562,
+      "address": "Baghpat Road, Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.97329199&lon=77.69059562",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "bhaisali_bus_adda_meerut_metro",
+      "name": "Bhaisali Bus Adda",
+      "system": "Meerut Metro",
+      "lat": 28.9877311,
+      "lng": 77.69945647,
+      "address": "Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.9877311&lon=77.69945647",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "mes_colony_meerut_metro",
+      "name": "MES Colony",
+      "system": "Meerut Metro",
+      "lat": 29.01445572,
+      "lng": 77.7044356,
+      "address": "Meerut, Uttar Pradesh, 250001",
+      "pincode": "250001",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=29.01445572&lon=77.7044356",
+      "gates": [],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "daurli_meerut_metro",
+      "name": "Daurli",
+      "system": "Meerut Metro",
+      "lat": 29.04101509,
+      "lng": 77.70695927,
+      "address": "Modipuram, Meerut, Uttar Pradesh, 250110",
+      "pincode": "250110",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=29.04101509&lon=77.70695927",
+      "gates": [
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "step_free": true,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/13504507891",
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "retrieved_date": "2026-12-12"
+    },
+    {
+      "station_id": "meerut_north_meerut_metro",
+      "name": "Meerut North",
+      "system": "Meerut Metro",
+      "lat": 29.05359485,
+      "lng": 77.70811067,
+      "address": "Modipuram, Meerut, Uttar Pradesh, 250110",
+      "pincode": "250110",
+      "address_verified": true,
+      "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=29.05359485&lon=77.70811067",
+      "gates": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "step_free": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/13504441563",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "step_free": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/13798168781",
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "retrieved_date": "2026-12-12"
     }
   ]
 }
