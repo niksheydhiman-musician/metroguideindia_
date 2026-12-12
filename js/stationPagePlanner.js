@@ -127,13 +127,81 @@
     if (!result) {
       result = document.createElement('section');
       result.id = 'route-result';
+      result.className = 'st-planner-result';
       result.setAttribute('aria-live', 'polite');
-      result.style.display = 'none';
-      result.style.marginTop = '24px';
-      result.style.marginBottom = '24px';
+      result.hidden = true;
       anchorEl.insertAdjacentElement('afterend', result);
     }
     return result;
+  }
+
+  function showPlannerError(container, message) {
+    let errEl = container.querySelector('.station-planner-error');
+    if (!errEl) {
+      errEl = document.createElement('div');
+      errEl.className = 'mgi-alert mgi-alert--danger station-planner-error st-planner-error';
+      errEl.setAttribute('role', 'alert');
+      container.appendChild(errEl);
+    }
+    errEl.textContent = message;
+    errEl.hidden = false;
+  }
+
+  function clearPlannerError(container) {
+    const errEl = container.querySelector('.station-planner-error');
+    if (errEl) {
+      errEl.textContent = '';
+      errEl.hidden = true;
+    }
+  }
+
+  function lineBadgeClass(lineId) {
+    const id = String(lineId || '').toLowerCase();
+    if (id.includes('blue')) return 'line--delhi-blue';
+    if (id.includes('yellow')) return 'line--delhi-yellow';
+    if (id.includes('red')) return 'line--delhi-red';
+    if (id.includes('green')) return 'line--delhi-green';
+    if (id.includes('violet')) return 'line--delhi-violet';
+    if (id.includes('pink')) return 'line--delhi-pink';
+    if (id.includes('magenta')) return 'line--delhi-magenta';
+    if (id.includes('grey') || id.includes('gray')) return 'line--delhi-grey';
+    if (id.includes('airport')) return 'line--delhi-orange';
+    return 'line--delhi-blue';
+  }
+
+  function buildCompactSummaryCard(path, payload, distance, fare, time, interchanges) {
+    const linesById = new Map((payload.lines || []).map((l) => [l.line_id, l]));
+    const usedLineIds = [];
+    path.forEach((step) => {
+      if (step.line_id && step.line_id !== 'interchange' && !usedLineIds.includes(step.line_id)) {
+        usedLineIds.push(step.line_id);
+      }
+    });
+    const badgesHtml = usedLineIds.map((lid) => {
+      const line = linesById.get(lid);
+      const label = line ? line.line_name : lid;
+      return `<span class="mgi-line-badge ${lineBadgeClass(lid)}">${escapeHtml(label)}</span>`;
+    }).join('');
+    const stopsCount = path.filter((s) => s.line_id !== 'interchange').length;
+    const isOpenAttr = (typeof window !== 'undefined' && window.innerWidth <= 640) ? '' : ' open';
+    const ixLabel = interchanges === 0 ? 'Direct (no interchange)' : `${interchanges} interchange${interchanges > 1 ? 's' : ''}`;
+    const smartCard = Math.round(fare * 0.9);
+    const fareText = payload.cityKey === 'delhi' ? `₹${fare} / ₹${smartCard} Smart Card` : `₹${fare}`;
+
+    return [
+      `<div class="mgi-card st-planner-summary">`,
+      `  <details class="st-planner-details"${isOpenAttr}>`,
+      `    <summary><span>Route Summary (${stopsCount} Stops · ${fareText} · ~${time} min)</span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg></summary>`,
+      `    <div class="mgi-pill-list">${badgesHtml}</div>`,
+      `    <div class="mgi-metric-grid">`,
+      `      <div class="mgi-metric-card"><div class="mgi-metric-lbl">Fare</div><div class="mgi-metric-val">${escapeHtml(fareText)}</div></div>`,
+      `      <div class="mgi-metric-card"><div class="mgi-metric-lbl">Est. Time &amp; Distance</div><div class="mgi-metric-val">~${time} min · ${distance} km</div></div>`,
+      `      <div class="mgi-metric-card"><div class="mgi-metric-lbl">Stops</div><div class="mgi-metric-val">${stopsCount} Stops</div></div>`,
+      `      <div class="mgi-metric-card"><div class="mgi-metric-lbl">Interchange</div><div class="mgi-metric-val">${escapeHtml(ixLabel)}</div></div>`,
+      `    </div>`,
+      `  </details>`,
+      `</div>`
+    ].join('');
   }
 
   async function renderInlineFallback(anchorEl, context, fromStation, toStation) {
@@ -161,6 +229,8 @@
     const resultEl = ensureInlineResultContainer(anchorEl);
 
     routeUI.renderRoute('route-result', path, payload.stations || [], payload.interchanges || [], distance, fare, time, payload.lines || [], context.cityKey);
+    resultEl.insertAdjacentHTML('afterbegin', buildCompactSummaryCard(path, payload, distance, fare, time, interchanges));
+    resultEl.hidden = false;
     setTimeout(() => resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
     return true;
   }
@@ -179,18 +249,29 @@
 
   function plannerTemplate() {
     return [
-      '<div class="sc" style="max-width:780px;margin:0 auto">',
+      '<div class="sc">',
       '  <div class="fd">',
-      '    <label class="fl">From (Origin)</label>',
-      '    <input type="text" class="ac-input station-planner-from" readonly aria-label="Origin station">',
+      '    <label class="fl" for="station-planner-from">From</label>',
+      '    <div class="ac-wrap">',
+      '      <input id="station-planner-from" type="text" class="ac-input station-planner-from" list="station-planner-options" placeholder="Search origin station…" autocomplete="off" spellcheck="false" aria-label="Origin station">',
+      '      <ul class="ac-list station-planner-from-list" hidden></ul>',
+      '    </div>',
       '  </div>',
-      '  <div class="fd ac-wrap">',
-      '    <label class="fl">To (Destination)</label>',
-      '    <input type="text" class="ac-input station-planner-to" list="station-planner-options" placeholder="Search destination station…" autocomplete="off" spellcheck="false" aria-label="Destination station">',
-      '    <ul class="ac-list station-planner-list" hidden></ul>',
+      '  <div class="swap-row">',
+      '    <button class="swap station-planner-swap" type="button" title="Swap stations" aria-label="Swap origin and destination stations">',
+      '      <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#swap"></use></svg>',
+      '    </button>',
       '  </div>',
-      '  <button class="btn-find station-planner-btn" type="button"><span class="btn-label">Plan Journey</span></button>',
-      '</div>'
+      '  <div class="fd">',
+      '    <label class="fl" for="station-planner-to">To</label>',
+      '    <div class="ac-wrap">',
+      '      <input id="station-planner-to" type="text" class="ac-input station-planner-to" list="station-planner-options" placeholder="Search destination station…" autocomplete="off" spellcheck="false" aria-label="Destination station">',
+      '      <ul class="ac-list station-planner-list" hidden></ul>',
+      '    </div>',
+      '  </div>',
+      '  <button class="btn-find station-planner-btn" type="button"><span class="btn-label">Find Route</span></button>',
+      '</div>',
+      '<div class="mgi-alert mgi-alert--danger station-planner-error st-planner-error" role="alert" hidden></div>'
     ].join('');
   }
 
@@ -216,35 +297,8 @@
     return map.get(key) || null;
   }
 
-  function bindPlanner(container, context) {
-    const fromInput = container.querySelector('.station-planner-from');
-    const toInput = container.querySelector('.station-planner-to');
-    const listEl = container.querySelector('.station-planner-list');
-    const btn = container.querySelector('.station-planner-btn');
-    const placement = container.getAttribute('data-planner-placement') || 'unknown';
-
-    if (!fromInput || !toInput || !btn) return;
-
-    fromInput.value = context.currentStationName;
-    if (context.currentStation) {
-      fromInput.dataset.stationId = context.currentStation.station_id;
-      fromInput.value = context.currentStation.station_name;
-    }
-
-    let touched = false;
-    const markTouched = () => {
-      if (touched) return;
-      touched = true;
-      trackInteraction('focus_destination', {
-        stationName: context.currentStationName,
-        placement,
-        cityKey: context.cityKey
-      });
-    };
-
-    toInput.addEventListener('focus', markTouched, { passive: true });
-    toInput.addEventListener('input', markTouched, { passive: true });
-
+  function bindAutocompleteInput(inputEl, listEl, context, onPick) {
+    if (!inputEl) return;
     let activeIdx = -1;
 
     const hideList = () => {
@@ -254,11 +308,12 @@
       activeIdx = -1;
     };
 
-    const pickDestination = (station) => {
+    const pickStation = (station) => {
       if (!station) return;
-      toInput.value = station.station_name;
-      toInput.dataset.stationId = station.station_id;
+      inputEl.value = station.station_name;
+      inputEl.dataset.stationId = station.station_id;
       hideList();
+      if (typeof onPick === 'function') onPick(station);
     };
 
     const renderList = (query) => {
@@ -279,23 +334,23 @@
       activeIdx = -1;
     };
 
-    toInput.addEventListener('input', () => {
-      toInput.dataset.stationId = '';
-      renderList(toInput.value);
+    inputEl.addEventListener('input', () => {
+      inputEl.dataset.stationId = '';
+      renderList(inputEl.value);
     });
-    toInput.addEventListener('focus', () => renderList(toInput.value));
-    toInput.addEventListener('blur', () => setTimeout(hideList, AUTOCOMPLETE_BLUR_DELAY));
+    inputEl.addEventListener('focus', () => renderList(inputEl.value));
+    inputEl.addEventListener('blur', () => setTimeout(hideList, AUTOCOMPLETE_BLUR_DELAY));
 
     if (listEl) {
       listEl.addEventListener('mousedown', (event) => {
         const item = event.target.closest('li[data-id]');
         if (!item) return;
         const station = context.stationById.get(item.getAttribute('data-id'));
-        pickDestination(station || null);
+        pickStation(station || null);
       });
     }
 
-    toInput.addEventListener('keydown', (event) => {
+    inputEl.addEventListener('keydown', (event) => {
       if (!listEl || listEl.hidden) return;
       const items = Array.from(listEl.querySelectorAll('li[data-id]'));
       if (!items.length) return;
@@ -313,30 +368,89 @@
       }
       if (event.key === 'Enter' && activeIdx >= 0) {
         event.preventDefault();
+        inputEl.dataset.justPicked = '1';
         const station = context.stationById.get(items[activeIdx].getAttribute('data-id'));
-        pickDestination(station || null);
+        pickStation(station || null);
+      } else if (event.key === 'Escape') {
+        hideList();
       }
     });
+  }
+
+  function bindPlanner(container, context) {
+    const fromInput = container.querySelector('.station-planner-from');
+    const fromList = container.querySelector('.station-planner-from-list');
+    const toInput = container.querySelector('.station-planner-to');
+    const listEl = container.querySelector('.station-planner-list');
+    const swapBtn = container.querySelector('.station-planner-swap');
+    const btn = container.querySelector('.station-planner-btn');
+    const placement = container.getAttribute('data-planner-placement') || 'unknown';
+
+    if (!fromInput || !toInput || !btn) return;
+
+    fromInput.value = context.currentStationName;
+    if (context.currentStation) {
+      fromInput.dataset.stationId = context.currentStation.station_id;
+      fromInput.value = context.currentStation.station_name;
+    }
+
+    let touched = false;
+    const markTouched = () => {
+      clearPlannerError(container);
+      if (touched) return;
+      touched = true;
+      trackInteraction('focus_destination', {
+        stationName: context.currentStationName,
+        placement,
+        cityKey: context.cityKey
+      });
+    };
+
+    fromInput.addEventListener('input', () => clearPlannerError(container), { passive: true });
+    toInput.addEventListener('focus', markTouched, { passive: true });
+    toInput.addEventListener('input', markTouched, { passive: true });
+
+    bindAutocompleteInput(fromInput, fromList, context, () => clearPlannerError(container));
+    bindAutocompleteInput(toInput, listEl, context, () => clearPlannerError(container));
+
+    if (swapBtn) {
+      swapBtn.addEventListener('click', () => {
+        clearPlannerError(container);
+        const prevFromVal = fromInput.value;
+        const prevFromId = fromInput.dataset.stationId || '';
+        fromInput.value = toInput.value;
+        fromInput.dataset.stationId = toInput.dataset.stationId || '';
+        toInput.value = prevFromVal;
+        toInput.dataset.stationId = prevFromId;
+        trackInteraction('swap_stations', {
+          stationName: context.currentStationName,
+          placement,
+          cityKey: context.cityKey
+        });
+      });
+    }
 
     const handleSubmit = async (event) => {
       if (event && typeof event.preventDefault === 'function') {
         event.preventDefault();
       }
+      clearPlannerError(container);
 
-      const fromStation = context.currentStation || resolveStationByName(context.stationMap, fromInput.value);
+      const selectedFrom = context.stationById.get(fromInput.dataset.stationId || '');
+      const fromStation = selectedFrom || resolveStationByName(context.stationMap, fromInput.value);
       const selectedTo = context.stationById.get(toInput.dataset.stationId || '');
       const toStation = selectedTo || resolveStationByName(context.stationMap, toInput.value);
 
       if (!fromStation) {
-        alert('Could not detect the origin station on this page. Please use the main route planner.');
+        showPlannerError(container, 'Please select a valid origin station from the suggestions.');
         return;
       }
       if (!toStation) {
-        alert('Please select a valid destination station from the suggestions.');
+        showPlannerError(container, 'Please select a valid destination station from the suggestions.');
         return;
       }
-      if (fromStation.station_id === toStation.station_id) {
-        alert('Origin and destination cannot be the same station.');
+      if (fromStation.station_id === toStation.station_id || normalizeName(fromStation.station_name) === normalizeName(toStation.station_name)) {
+        showPlannerError(container, 'Origin and destination cannot be the same station.');
         return;
       }
 
@@ -358,7 +472,7 @@
         }
         const renderedInline = await renderInlineFallback(container, context, fromStation, toStation);
         if (!renderedInline) {
-          alert('Detailed route page is not available yet for this pair. Please use the main route planner.');
+          showPlannerError(container, 'No route found between these stations. Please try another pair.');
         }
       } finally {
         btn.disabled = false;
@@ -371,7 +485,20 @@
       parentForm.addEventListener('submit', handleSubmit);
     }
     toInput.addEventListener('keydown', (event) => {
-      if (event.key === 'Enter') {
+      if (toInput.dataset.justPicked === '1') {
+        delete toInput.dataset.justPicked;
+        return;
+      }
+      if (event.key === 'Enter' && !event.defaultPrevented && (!listEl || listEl.hidden)) {
+        handleSubmit(event);
+      }
+    });
+    fromInput.addEventListener('keydown', (event) => {
+      if (fromInput.dataset.justPicked === '1') {
+        delete fromInput.dataset.justPicked;
+        return;
+      }
+      if (event.key === 'Enter' && !event.defaultPrevented && (!fromList || fromList.hidden)) {
         handleSubmit(event);
       }
     });
@@ -388,9 +515,12 @@
     });
 
     const helper = window.MetroGuidePlanner || {};
-    const currentStationName = typeof helper.resolveCurrentOrigin === 'function'
+    const explicitStationName = (plannerRoots[0].getAttribute('data-station-name') || '').trim();
+    const rawH1 = ((document.querySelector('h1.rp-title, h1') || {}).textContent || '').trim();
+    const fallbackH1 = rawH1.replace(/\s+Metro\s+Station$/i, '').trim();
+    const currentStationName = explicitStationName || (typeof helper.resolveCurrentOrigin === 'function'
       ? helper.resolveCurrentOrigin(document)
-      : ((document.querySelector('h1.rp-title, h1') || {}).textContent || '').trim();
+      : fallbackH1);
     if (!currentStationName) return;
 
     if (typeof helper.ensureCurrentOrigin === 'function') {
@@ -418,7 +548,7 @@
       .join('');
 
     const cityKey = detectCityKey();
-    const currentStation = resolveStationByName(stationMap, currentStationName);
+    const currentStation = resolveStationByName(stationMap, currentStationName) || resolveStationByName(stationMap, fallbackH1);
 
     const context = {
       cityKey,

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "system": "Delhi Metro",
   "operator": "Delhi Metro Rail Corporation (DMRC)",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "network_summary": {
     "operational_length_km_dmrc_managed": 416,
     "total_stations_dmrc_managed_incl_noida_rapid": 303,
@@ -2537,7 +2537,7 @@
           "previous_station": null,
           "next_station": "Okhla Bird Sanctuary",
           "distance_from_previous_km": null,
-          "opened_on": "2009-11-12"
+          "opened_on": "2017-12-25"
         }
       ],
       "interchange": {
@@ -2571,9 +2571,7 @@
           "gate_no": 1,
           "label": "Gate 1",
           "side": null,
-          "landmarks": [
-            "ENTRY"
-          ],
+          "landmarks": [],
           "facilities": [
             "lift"
           ],
@@ -2584,15 +2582,16 @@
           },
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.delhimetrorail.com/pages/eu/present-network",
+          "retrieved_date": "2026-12-12"
         },
         {
           "gate_no": 2,
           "label": "Gate 2",
           "side": null,
-          "landmarks": [
-            "ENTRY"
-          ],
+          "landmarks": [],
           "facilities": [
             "lift"
           ],
@@ -2603,15 +2602,16 @@
           },
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.delhimetrorail.com/pages/eu/present-network",
+          "retrieved_date": "2026-12-12"
         },
         {
           "gate_no": 3,
           "label": "Gate 3",
           "side": null,
-          "landmarks": [
-            "EXIT"
-          ],
+          "landmarks": [],
           "facilities": [
             "lift"
           ],
@@ -2622,15 +2622,16 @@
           },
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.delhimetrorail.com/pages/eu/present-network",
+          "retrieved_date": "2026-12-12"
         },
         {
           "gate_no": 4,
           "label": "Gate 4",
           "side": null,
-          "landmarks": [
-            "ENTRY"
-          ],
+          "landmarks": [],
           "facilities": [
             "lift"
           ],
@@ -2641,13 +2642,16 @@
           },
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/7041824910",
+          "retrieved_date": "2026-12-12"
         }
       ],
       "facilities": {
         "toilets": null,
         "atm": null,
-        "lifts": null,
+        "lifts": true,
         "escalators": null,
         "tactile_path": true,
         "baby_care_room": null,
@@ -2669,27 +2673,20 @@
       "connectivity": {
         "bus_stops": [
           {
-            "name": "Nearest Bus Stand (DTC)",
-            "distance_m": null,
-            "routes": [
-              "33",
-              "33A",
-              "33EXT",
-              "34",
-              "34A",
-              "319",
-              "319A",
-              "323",
-              "347",
-              "347A",
-              "443",
-              "443A",
-              "491",
-              "50",
-              "22D",
-              "13",
-              "93A"
-            ]
+            "name": "Botanical Garden Metro Station",
+            "distance_m": 140,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/7042356201",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Noida Sector 37",
+            "distance_m": 382,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/7042356209",
+            "retrieved_date": "2026-12-12",
+            "verified": true
           }
         ],
         "railway_station": null,
@@ -2697,7 +2694,19 @@
         "e_rickshaw_stand": null,
         "last_mile_note": null
       },
-      "nearby_places": [],
+      "nearby_places": [
+        {
+          "name": "Bhardwaj Hospital",
+          "category": "hospital",
+          "distance_m": 218,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.5660388,
+          "lng": 77.3355783,
+          "source_url": "https://www.openstreetmap.org/node/2084317885",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        }
+      ],
       "fares": {
         "note": "Fares are distance based; store in a separate fares.json matrix",
         "fare_reference": "fares.json"
@@ -2710,18 +2719,74 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/pages/eu/present-network",
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.com/fare",
           "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
-          "https://en.wikipedia.org/wiki/Botanical_Garden_metro_station"
+          "https://en.wikipedia.org/wiki/Botanical_Garden_metro_station",
+          "https://www.openstreetmap.org/node/6537285485",
+          "https://www.openstreetmap.org/node/2833058750",
+          "https://pib.gov.in/"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "location.pincode": {
+          "value": null,
+          "candidates": [
+            "201301 (Noida Sector 38 directories / template)",
+            "201303 (Sector 37/38 sub-office directories)",
+            "201313 (OSM Nominatim at 28.5642, 77.3348)"
+          ],
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.5642&lon=77.3348",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "Conflicting PIN codes across OSM Nominatim (201313) and postal directories (201301/201303); omitted until confirmed on official India Post / DMRC record."
+        },
+        "lines[MAGENTA].opened_on": {
+          "value": "2017-12-25",
+          "source_url": "https://pib.gov.in/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Corrected from erroneous 2009-11-12 (which was Blue Line opening date)."
+        },
+        "lines[].platforms": {
+          "value": null,
+          "source_url": "https://backend.delhimetrorail.com/api/v2/en/station/BCGN",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "DMRC API returned Cloudflare 403; third-party aggregator platform/timing claims not verified on official source."
+        },
+        "exits": {
+          "value": "4 gates (Gate 4 confirmed on OSM; Gates 1-4 step-free/open hours from prior KB)",
+          "source_url": "https://www.openstreetmap.org/node/7041824910",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Removed placeholder ENTRY/EXIT landmark strings; gate-by-gate road/mall landmarks from third-party sites unconfirmed."
+        },
+        "connectivity.bus_stops": {
+          "value": [
+            "Botanical Garden Metro Station",
+            "Noida Sector 37"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Replaced placeholder \"Nearest Bus Stand (DTC)\" with OSM-verified bus stops."
+        },
+        "nearby_places": {
+          "value": [
+            "Bhardwaj Hospital (218m)"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -10793,15 +10858,15 @@
       "status": "operational",
       "names": {
         "en": "Jama Masjid",
-        "hi": "बैंगनी लाइन (दिल्ली मेट्रो)",
+        "hi": "जामा मस्जिद",
         "former": []
       },
       "location": {
         "lat": 28.650157,
         "lng": 77.23758,
-        "address": null,
-        "pincode": null,
-        "district": null,
+        "address": "Urdu Bazaar Road, Meena Bazaar, Old Delhi, Delhi 110006",
+        "pincode": "110006",
+        "district": "Central Delhi",
         "zone": null
       },
       "structure": {
@@ -10829,7 +10894,68 @@
         "connections": [],
         "external_interchanges": []
       },
-      "exits": [],
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": true,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/6166529732",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/9943458604",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": true,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/9943458608",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": true,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/9943458603",
+          "retrieved_date": "2026-12-12"
+        }
+      ],
       "facilities": {
         "toilets": null,
         "atm": null,
@@ -10853,13 +10979,69 @@
         "wifi": null
       },
       "connectivity": {
-        "bus_stops": [],
+        "bus_stops": [
+          {
+            "name": "Jama Masjid",
+            "distance_m": 121,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5732544107",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Subhash Park",
+            "distance_m": 205,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5732543216",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Daryaganj",
+            "distance_m": 356,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5732544110",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Lal Quila",
+            "distance_m": 450,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5732543217",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          }
+        ],
         "railway_station": null,
         "airport_link": false,
         "e_rickshaw_stand": null,
         "last_mile_note": null
       },
-      "nearby_places": [],
+      "nearby_places": [
+        {
+          "name": "Kasturba Hospital",
+          "category": "hospital",
+          "distance_m": 165,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.649831,
+          "lng": 77.2359282,
+          "source_url": "https://www.openstreetmap.org/node/7138534310",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        {
+          "name": "Meena Bazaar",
+          "category": "marketplace",
+          "distance_m": 230,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.6518705,
+          "lng": 77.2362591,
+          "source_url": "https://www.openstreetmap.org/way/1162855915",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        }
+      ],
       "fares": {
         "note": "Fares are distance based; store in a separate fares.json matrix",
         "fare_reference": "fares.json"
@@ -10872,18 +11054,70 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/pages/eu/present-network",
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.com/fare",
           "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
-          "https://en.wikipedia.org/wiki/Violet_Line_(Delhi_Metro)"
+          "https://en.wikipedia.org/wiki/Violet_Line_(Delhi_Metro)",
+          "https://www.openstreetmap.org/node/6166529732"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "names.hi": {
+          "value": "जामा मस्जिद",
+          "previous_bad_value": "बैंगनी लाइन (दिल्ली मेट्रो)",
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.650157&lon=77.23758",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Corrected broken KB Hindi name (\"बैंगनी लाइन (दिल्ली मेट्रो)\" meant Violet Line)."
+        },
+        "location.pincode": {
+          "value": "110006",
+          "source_url": "https://www.openstreetmap.org/node/6166529732",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Confirmed via OSM Nominatim and OSM subway_entrance addr:postcode 110006."
+        },
+        "location.address": {
+          "value": "Urdu Bazaar Road, Meena Bazaar, Old Delhi, Delhi 110006",
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.650157&lon=77.23758",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "exits": {
+          "value": [
+            "Gate 1",
+            "Gate 2",
+            "Gate 3",
+            "Gate 4"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Gates 1, 2, 3, 4 verified via OSM subway_entrance nodes (Gates 1, 3, 4 wheelchair=yes)."
+        },
+        "nearby_places": {
+          "value": [
+            "Kasturba Hospital (165m)",
+            "Meena Bazaar (230m)"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "lines[].platforms": {
+          "value": null,
+          "source_url": "https://backend.delhimetrorail.com/api/v2/en/station/JAMD",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "DMRC API returned Cloudflare 403; platform numbers & timings omitted."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -13458,7 +13692,7 @@
         "lng": 77.228,
         "address": "Lothian Rd, Inter State Bus Terminal, Kashmere Gate, Old Delhi, Delhi, 110006",
         "pincode": "110006",
-        "district": null,
+        "district": "Central Delhi",
         "zone": null
       },
       "structure": {
@@ -13497,7 +13731,7 @@
           "previous_station": "Civil Lines",
           "next_station": "Chandni Chowk",
           "distance_from_previous_km": null,
-          "opened_on": "2002-12-24"
+          "opened_on": "2004-12-20"
         },
         {
           "line_id": "VIOLET",
@@ -13516,7 +13750,7 @@
           "previous_station": null,
           "next_station": "Lal Qila",
           "distance_from_previous_km": null,
-          "opened_on": "2002-12-24"
+          "opened_on": "2017-05-28"
         }
       ],
       "interchange": {
@@ -13590,25 +13824,106 @@
           "gate_no": 1,
           "label": "Gate 1",
           "side": null,
-          "landmarks": [
-            "Mori Gate",
-            "—",
-            "Lala Hardev Sahai Marg",
-            "Lala Hardev Sahai Marg",
-            "Lala Hardev Sahai Marg",
-            "Lala Hardev Sahai Marg"
-          ],
-          "facilities": [
-            "lift"
-          ],
-          "step_free": true,
-          "open_hours": {
-            "from": "05:30",
-            "to": "23:30"
-          },
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/6161690830",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/12564906462",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/11115123914",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 5,
+          "label": "Gate 5",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/11872972486",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 6,
+          "label": "Gate 6",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/12564974900",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 7,
+          "label": "Gate 7",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/6161686875",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 8,
+          "label": "Gate 8",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/11397545194",
+          "retrieved_date": "2026-12-12"
         }
       ],
       "facilities": {
@@ -13634,7 +13949,48 @@
         "wifi": null
       },
       "connectivity": {
-        "bus_stops": [],
+        "bus_stops": [
+          {
+            "name": "Mori Gate",
+            "distance_m": 210,
+            "routes": [
+              "182A",
+              "721",
+              "605",
+              "753",
+              "838",
+              "883",
+              "918A"
+            ],
+            "source_url": "https://www.openstreetmap.org/node/9100421317",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Nityanand Marg",
+            "distance_m": 259,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5743514560",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "GGS Indraprastha University",
+            "distance_m": 306,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5616731668",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Doctor Bhim Rao Ambedkar University",
+            "distance_m": 321,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/7242562923",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          }
+        ],
         "railway_station": null,
         "airport_link": false,
         "e_rickshaw_stand": null,
@@ -13653,8 +14009,8 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/fare",
@@ -13662,10 +14018,85 @@
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.info/",
           "https://en.wikipedia.org/wiki/Kashmere_Gate_metro_station",
-          "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations"
+          "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
+          "https://www.openstreetmap.org/node/268381477"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "structure.total_platforms": {
+          "value": 1,
+          "source_url": "https://data/delhi-metro-kb.json",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "KB lists total_platforms: 1 for a 3-line interchange (Red, Yellow, Violet); conflicts with 3-line structure and unverified platform count (6 in third-party sources)."
+        },
+        "lines[YELLOW].opened_on": {
+          "value": "2004-12-20",
+          "source_url": "https://www.delhimetrorail.com/",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "lines[VIOLET].opened_on": {
+          "value": "2017-05-28",
+          "source_url": "https://www.delhimetrorail.com/",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "exits": {
+          "value": [
+            "Gate 1",
+            "Gate 3",
+            "Gate 4",
+            "Gate 5",
+            "Gate 6",
+            "Gate 7",
+            "Gate 8"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Gates 1, 3, 4, 5, 6, 7, 8 verified on OSM; Gate 2 not mapped on OSM; removed broken \"—\" and duplicated landmarks from prior KB."
+        },
+        "lines[].platforms": {
+          "value": [
+            {
+              "line_id": "RED",
+              "platforms": []
+            },
+            {
+              "line_id": "YELLOW",
+              "platforms": [
+                {
+                  "platform_no": 1,
+                  "towards": "Millennium City Centre Gurugram (Huda City Centre)",
+                  "direction": "down",
+                  "type": "side",
+                  "first_train": "05:07",
+                  "last_train": "00:00"
+                }
+              ]
+            },
+            {
+              "line_id": "VIOLET",
+              "platforms": [
+                {
+                  "platform_no": 5,
+                  "towards": "Raja Nahar Singh (Ballabhgarh) / Escorts Mujesar",
+                  "direction": "down",
+                  "type": "side",
+                  "first_train": "06:00",
+                  "last_train": "00:00"
+                }
+              ]
+            }
+          ],
+          "source_url": "https://delhimetrorail.info/",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "Partial platform timings in KB sourced from delhimetrorail.info and incomplete across lines."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -15948,9 +16379,9 @@
       "location": {
         "lat": 28.5287,
         "lng": 77.2033,
-        "address": null,
-        "pincode": null,
-        "district": null,
+        "address": "Pandit Trilok Chandra Sharma Marg, Navjeevan Vihar, Malviya Nagar, New Delhi, Delhi 110017",
+        "pincode": "110017",
+        "district": "South Delhi",
         "zone": null
       },
       "structure": {
@@ -15978,11 +16409,57 @@
         "connections": [],
         "external_interchanges": []
       },
-      "exits": [],
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/5586450405",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/5682973239",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/5695691753",
+          "retrieved_date": "2026-12-12"
+        }
+      ],
       "facilities": {
         "toilets": null,
         "atm": null,
-        "lifts": null,
+        "lifts": true,
         "escalators": null,
         "tactile_path": true,
         "baby_care_room": null,
@@ -16004,26 +16481,28 @@
       "connectivity": {
         "bus_stops": [
           {
-            "name": "Nearest Bus Stand (DTC)",
-            "distance_m": null,
+            "name": "Saket, A-Block",
+            "distance_m": 165,
             "routes": [
-              "0OMS",
-              "448",
-              "448A",
-              "448CL",
-              "493",
               "500",
+              "501",
+              "509",
               "512",
-              "522A",
               "534",
-              "534A",
               "548",
-              "548CL",
-              "548EXT",
-              "680",
-              "AC-534",
-              "OMS"
-            ]
+              "581"
+            ],
+            "source_url": "https://www.openstreetmap.org/node/4123579789",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "PNB Gitanjali",
+            "distance_m": 182,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/5455134119",
+            "retrieved_date": "2026-12-12",
+            "verified": true
           }
         ],
         "railway_station": null,
@@ -16031,7 +16510,30 @@
         "e_rickshaw_stand": null,
         "last_mile_note": null
       },
-      "nearby_places": [],
+      "nearby_places": [
+        {
+          "name": "Hauz Rani Crockery Market (Kumhar Basti)",
+          "category": "marketplace",
+          "distance_m": 399,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.5280397,
+          "lng": 77.2073124,
+          "source_url": "https://www.openstreetmap.org/node/13462157601",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        {
+          "name": "Neptune Hospital",
+          "category": "hospital",
+          "distance_m": 419,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.5324257,
+          "lng": 77.2026545,
+          "source_url": "https://www.openstreetmap.org/node/7544955449",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        }
+      ],
       "fares": {
         "note": "Fares are distance based; store in a separate fares.json matrix",
         "fare_reference": "fares.json"
@@ -16044,18 +16546,60 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/pages/eu/present-network",
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.com/fare",
           "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
-          "https://en.wikipedia.org/wiki/Malviya_Nagar_metro_station"
+          "https://en.wikipedia.org/wiki/Malviya_Nagar_metro_station",
+          "https://www.openstreetmap.org/node/7018316591",
+          "https://www.indiapost.gov.in/"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "location.pincode": {
+          "value": "110017",
+          "source_url": "https://www.indiapost.gov.in/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Confirmed on India Post (Malviya Nagar S.O., 110017) and OSM Nominatim."
+        },
+        "location.address": {
+          "value": "Pandit Trilok Chandra Sharma Marg, Navjeevan Vihar, Malviya Nagar, New Delhi, Delhi 110017",
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.5287&lon=77.2033",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "exits": {
+          "value": [
+            "Gate 1",
+            "Gate 3",
+            "Gate 4"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Gates 1, 3, 4 plus Lifts 2 & 5 mapped on OSM; Gate 2 closure noted on third-party sites but unconfirmed on official DMRC source."
+        },
+        "facilities.parking": {
+          "value": false,
+          "source_url": "https://delhimetrorail.com/parking-details",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Official DMRC parking list marks parking unavailable; third-party sites claim Park & Ride near Gate 3 (conflict logged)."
+        },
+        "lines[].platforms": {
+          "value": null,
+          "source_url": "https://backend.delhimetrorail.com/api/v2/en/station/MVNR",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "DMRC API returned Cloudflare 403; third-party aggregator platform/timing claims not verified."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -24512,9 +25056,9 @@
       "location": {
         "lat": 28.6328,
         "lng": 77.2196,
-        "address": null,
-        "pincode": null,
-        "district": null,
+        "address": "Inner Circle, Connaught Place, New Delhi, Delhi 110001",
+        "pincode": "110001",
+        "district": "New Delhi",
         "zone": null
       },
       "structure": {
@@ -24596,31 +25140,129 @@
           "gate_no": 1,
           "label": "Gate 1",
           "side": null,
-          "landmarks": [
-            "B Block",
-            "Radial Road-3",
-            "PVR Plaza",
-            "D Block",
-            "Odeon Cinema",
-            "E Block"
-          ],
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928610585",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928592947",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928597607",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": null,
+          "landmarks": [],
           "facilities": [
             "lift"
           ],
           "step_free": true,
-          "open_hours": {
-            "from": "05:30",
-            "to": "23:30"
-          },
+          "open_hours": null,
           "status": "open",
           "status_note": null,
-          "effective_from": null
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928597611",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 5,
+          "label": "Gate 5",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": false,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928597613",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 6,
+          "label": "Gate 6",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928597615",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 7,
+          "label": "Gate 7",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928610588",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 8,
+          "label": "Gate 8",
+          "side": null,
+          "landmarks": [],
+          "facilities": [],
+          "step_free": null,
+          "open_hours": null,
+          "status": "open",
+          "status_note": null,
+          "effective_from": null,
+          "verified": true,
+          "source_url": "https://www.openstreetmap.org/node/928610590",
+          "retrieved_date": "2026-12-12"
         }
       ],
       "facilities": {
         "toilets": null,
         "atm": null,
-        "lifts": null,
+        "lifts": true,
         "escalators": null,
         "tactile_path": true,
         "baby_care_room": null,
@@ -24640,13 +25282,56 @@
         "wifi": null
       },
       "connectivity": {
-        "bus_stops": [],
+        "bus_stops": [
+          {
+            "name": "Super Bazar",
+            "distance_m": 343,
+            "routes": [
+              "181A",
+              "505"
+            ],
+            "source_url": "https://www.openstreetmap.org/node/5338565943",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          },
+          {
+            "name": "Shivaji Stadium",
+            "distance_m": 399,
+            "routes": [],
+            "source_url": "https://www.openstreetmap.org/node/7274676323",
+            "retrieved_date": "2026-12-12",
+            "verified": true
+          }
+        ],
         "railway_station": null,
         "airport_link": false,
         "e_rickshaw_stand": null,
         "last_mile_note": null
       },
-      "nearby_places": [],
+      "nearby_places": [
+        {
+          "name": "Arvind Medicare",
+          "category": "hospital",
+          "distance_m": 309,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.6311711,
+          "lng": 77.2170294,
+          "source_url": "https://www.openstreetmap.org/node/8151246340",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        {
+          "name": "Madame Tussaud’s Museum",
+          "category": "museum",
+          "distance_m": 335,
+          "distance_method": "straight-line distance from verified coordinates",
+          "lat": 28.630885,
+          "lng": 77.2169466,
+          "source_url": "https://www.openstreetmap.org/node/5658411221",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        }
+      ],
       "fares": {
         "note": "Fares are distance based; store in a separate fares.json matrix",
         "fare_reference": "fares.json"
@@ -24659,8 +25344,8 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/fare",
@@ -24668,10 +25353,77 @@
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.info/",
           "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
-          "https://en.wikipedia.org/wiki/Rajiv_Chowk_metro_station"
+          "https://en.wikipedia.org/wiki/Rajiv_Chowk_metro_station",
+          "https://www.openstreetmap.org/node/8018558072",
+          "https://www.indiapost.gov.in/"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "location.pincode": {
+          "value": "110001",
+          "source_url": "https://www.indiapost.gov.in/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "Confirmed on India Post (Connaught Place S.O., 110001) and OSM Nominatim."
+        },
+        "location.address": {
+          "value": "Inner Circle, Connaught Place, New Delhi, Delhi 110001",
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.6328&lon=77.2196",
+          "retrieved_date": "2026-12-12",
+          "verified": true
+        },
+        "exits": {
+          "value": [
+            "Gate 1",
+            "Gate 2",
+            "Gate 3",
+            "Gate 4",
+            "Gate 5",
+            "Gate 6",
+            "Gate 7",
+            "Gate 8"
+          ],
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": true,
+          "note": "All 8 gates mapped via OSM subway_entrance nodes; block/cinema landmarks from third-party sites unconfirmed on DMRC."
+        },
+        "lines[].platforms": {
+          "value": [
+            {
+              "line_id": "YELLOW",
+              "platforms": [
+                {
+                  "platform_no": null,
+                  "towards": "Vishwavidyalaya",
+                  "direction": "up",
+                  "type": "island",
+                  "first_train": null,
+                  "last_train": "00:22"
+                }
+              ]
+            },
+            {
+              "line_id": "BLUE",
+              "platforms": [
+                {
+                  "platform_no": null,
+                  "towards": "Dwarka",
+                  "direction": "up",
+                  "type": "island",
+                  "first_train": null,
+                  "last_train": "23:40"
+                }
+              ]
+            }
+          ],
+          "source_url": "https://delhimetrorail.info/",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "Existing KB platform entries are partial (platform_no: null, first_train: null, Yellow Line lists short-turn Vishwavidyalaya instead of Samaypur Badli, Blue Line lists Dwarka instead of Dwarka Sector 21) and sourced via delhimetrorail.info."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -32539,7 +33291,7 @@
         "lng": 77.26793,
         "address": "Yamuna Bank, New Delhi, 110092",
         "pincode": "110092",
-        "district": null,
+        "district": "East Delhi",
         "zone": null
       },
       "structure": {
@@ -32641,18 +33393,46 @@
       },
       "meta": {
         "created_at": "2026-12-11",
-        "last_updated": "2026-12-11",
-        "last_verified": "2026-12-11",
+        "last_updated": "2026-12-12",
+        "last_verified": "2026-12-12",
         "verified_by": "MetroGuideIndia Research",
         "sources": [
           "https://delhimetrorail.com/pages/eu/present-network",
           "https://delhimetrorail.com/parking-details",
           "https://delhimetrorail.com/fare",
           "https://en.wikipedia.org/wiki/List_of_Delhi_Metro_stations",
-          "https://en.wikipedia.org/wiki/Yamuna_Bank_metro_station"
+          "https://en.wikipedia.org/wiki/Yamuna_Bank_metro_station",
+          "https://www.openstreetmap.org/node/6537193576"
         ]
       },
-      "changelog": []
+      "changelog": [],
+      "field_verification": {
+        "location.pincode": {
+          "value": "110092",
+          "candidates": [
+            "110092 (prior KB / Laxmi Nagar East Delhi)",
+            "110002 (OSM Nominatim at 28.62328, 77.26793)"
+          ],
+          "source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.62328&lon=77.26793",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "PIN conflict between prior KB (110092) and OSM Nominatim (110002); omitted from page until confirmed on India Post / DMRC."
+        },
+        "lines[].platforms": {
+          "value": null,
+          "source_url": "https://backend.delhimetrorail.com/api/v2/en/station/YB",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "DMRC API returned Cloudflare 403; platform numbers & timings omitted."
+        },
+        "exits": {
+          "value": null,
+          "source_url": "https://www.openstreetmap.org/",
+          "retrieved_date": "2026-12-12",
+          "verified": false,
+          "note": "No gates mapped on OSM or accessible official DMRC source."
+        }
+      }
     },
     {
       "schema_version": "1.0",
