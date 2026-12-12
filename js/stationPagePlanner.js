@@ -42,18 +42,32 @@
       .replace(/^-|-$/g, '');
   }
 
-  function stationToSlug(station) {
+  const RRTS_ROUTE_SLUG_ALIASES = {
+    'bhaisali-bus-adda': 'bhaisali',
+    'modi-nagar-north': 'modinagar-north',
+    'modi-nagar-south': 'modinagar-south',
+    'murad-nagar': 'muradnagar',
+    'brahampuri': 'brahmpuri'
+  };
+
+  function stationToSlug(station, cityKey) {
     const isStationObject = station && typeof station === 'object';
     const nameSlug = stationNameToSlug(isStationObject ? station.station_name : '');
-    if (nameSlug) return nameSlug;
-    const stationId = isStationObject ? station.station_id : station;
-    return String(stationId || '')
-      .replace(/_rrts$/, '')
-      .replace(/_meerut_metro$/, '')
-      .replace(/_/g, '-')
-      .replace(/-+/g, '-')
-      .replace(/^-|-$/g, '')
-      .toLowerCase();
+    let slug = nameSlug;
+    if (!slug) {
+      const stationId = isStationObject ? station.station_id : station;
+      slug = String(stationId || '')
+        .replace(/_rrts$/, '')
+        .replace(/_meerut_metro$/, '')
+        .replace(/_/g, '-')
+        .replace(/-+/g, '-')
+        .replace(/^-|-$/g, '')
+        .toLowerCase();
+    }
+    if (cityKey === 'rrts' && RRTS_ROUTE_SLUG_ALIASES[slug]) {
+      return RRTS_ROUTE_SLUG_ALIASES[slug];
+    }
+    return slug;
   }
 
   function normalizePath(path) {
@@ -157,6 +171,8 @@
 
   function lineBadgeClass(lineId) {
     const id = String(lineId || '').toLowerCase();
+    if (id.includes('meerut')) return 'line--meerut-green';
+    if (id.includes('rrts')) return 'line--rrts';
     if (id.includes('blue')) return 'line--delhi-blue';
     if (id.includes('yellow')) return 'line--delhi-yellow';
     if (id.includes('red')) return 'line--delhi-red';
@@ -300,6 +316,7 @@
   function bindAutocompleteInput(inputEl, listEl, context, onPick) {
     if (!inputEl) return;
     let activeIdx = -1;
+    let blurTimer = null;
 
     const hideList = () => {
       if (!listEl) return;
@@ -335,11 +352,18 @@
     };
 
     inputEl.addEventListener('input', () => {
+      if (blurTimer) { clearTimeout(blurTimer); blurTimer = null; }
       inputEl.dataset.stationId = '';
       renderList(inputEl.value);
     });
-    inputEl.addEventListener('focus', () => renderList(inputEl.value));
-    inputEl.addEventListener('blur', () => setTimeout(hideList, AUTOCOMPLETE_BLUR_DELAY));
+    inputEl.addEventListener('focus', () => {
+      if (blurTimer) { clearTimeout(blurTimer); blurTimer = null; }
+      renderList(inputEl.value);
+    });
+    inputEl.addEventListener('blur', () => {
+      if (blurTimer) clearTimeout(blurTimer);
+      blurTimer = setTimeout(hideList, AUTOCOMPLETE_BLUR_DELAY);
+    });
 
     if (listEl) {
       listEl.addEventListener('mousedown', (event) => {
@@ -460,7 +484,7 @@
         cityKey: context.cityKey
       });
 
-      const routeSlug = stationToSlug(fromStation) + '-to-' + stationToSlug(toStation);
+      const routeSlug = stationToSlug(fromStation, context.cityKey) + '-to-' + stationToSlug(toStation, context.cityKey);
       const targetURL = buildStaticRouteURL(context.cityKey, routeSlug);
 
       btn.disabled = true;
@@ -540,14 +564,16 @@
       stationMap.set(key, station);
     });
 
-    const stationList = Array.from(stationById.values()).sort((a, b) => a.station_name.localeCompare(b.station_name));
+    const cityKey = detectCityKey();
+    const dedupedList = cityKey === 'rrts'
+      ? Array.from(stationMap.values())
+      : Array.from(stationById.values());
+    const stationList = dedupedList.sort((a, b) => a.station_name.localeCompare(b.station_name));
 
     const datalist = ensureDatalist(document);
     datalist.innerHTML = stationList
       .map((station) => '<option value="' + station.station_name.replace(/"/g, '&quot;') + '"></option>')
       .join('');
-
-    const cityKey = detectCityKey();
     const currentStation = resolveStationByName(stationMap, currentStationName) || resolveStationByName(stationMap, fallbackH1);
 
     const context = {

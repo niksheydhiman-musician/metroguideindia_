@@ -1,0 +1,183 @@
+{
+  "report": [
+    {
+      "file": "anand-vihar.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 11,
+      "linkCount": 78,
+      "errors": []
+    },
+    {
+      "file": "partapur.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "sarai-kale-khan.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    }
+  ],
+  "browserResults": {
+    "anand-vihar.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 37.5)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 26.6)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 26.6)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Anand Vihar",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Anand Vihar",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/anand-vihar-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "partapur.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 309.3)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 251.7)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 251.7)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Partapur",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Partapur",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/partapur-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "sarai-kale-khan.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, -16)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, -16)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, -16)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Sarai Kale Khan",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Sarai Kale Khan",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/sarai-kale-khan-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    }
+  },
+  "lhAfter": {
+    "anand-vihar.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 271.824,
+      "lcpMs": 271.824
+    },
+    "partapur.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 248.714,
+      "lcpMs": 248.714
+    },
+    "sarai-kale-khan.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 263.287,
+      "lcpMs": 263.287
+    }
+  },
+  "failures": []
+}
