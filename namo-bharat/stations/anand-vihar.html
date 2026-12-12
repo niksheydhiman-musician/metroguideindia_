@@ -1,951 +1,1876 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SV6378N2ZW"></script>
-<script src="/assets/js/scripts.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SV6378N2ZW"></script>
+  <script src="/assets/js/scripts.js"></script>
   <meta charset="UTF-8"/>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5420399473611868" crossorigin="anonymous"></script>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png"/>
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <link rel="stylesheet" href="/assets/css/main.css"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
-  <title>Anand Vihar Namo Bharat Station Routes: How to Travel from Anand Vihar to Anywhere in Delhi-NCR | MetroGuideIndia</title>
-  <meta name="description" content="Planning your journey from Anand Vihar Namo Bharat? Find the best routes from Anand Vihar to popular destinations in Delhi-NCR with direct route guides, interchanges, and travel tips."/>
-  <style>
-  .mgi-sections {
-    display: flex;
-    flex-direction: column;
-    gap: 2.5rem;
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-  }
-  .mgi-sec-head {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 1.25rem;
-  }
-  .mgi-sec-line {
-    flex: 1;
-    height: 1px;
-    background: #E8E4DF;
-  }
-  .mgi-sec-title {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: #888;
-    white-space: nowrap;
-  }
-  .mgi-card {
-    background: #fff;
-    border: 1px solid #EDE9E3;
-    border-radius: 14px;
-    transition: transform .17s ease, border-color .17s ease;
-  }
-  .mgi-card:hover {
-    transform: translateY(-2px);
-    border-color: #C84B31;
-  }
-  .mgi-icon-wrap {
-    width: 42px; height: 42px;
-    border-radius: 10px;
-    background: #FDF0EC;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0;
-  }
-  .mgi-icon-wrap i { font-size: 21px; color: #C84B31; }
-  .mgi-badge {
-    display: inline-flex; align-items: center; gap: 3px;
-    font-size: 10px; font-weight: 600;
-    padding: 2px 8px; border-radius: 999px;
-  }
-  .mgi-b-green  { background: #EAF3DE; color: #3B6D11; }
-  .mgi-b-amber  { background: #FAEEDA; color: #854F0B; }
-  .mgi-b-red    { background: #FCEBEB; color: #A32D2D; }
-  .mgi-b-blue   { background: #E6F1FB; color: #185FA5; }
-  .mgi-b-gray   { background: #F1EFE8; color: #5F5E5A; }
-  .mgi-fac-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-  }
-  @media (min-width: 480px) {
-    .mgi-fac-grid { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); }
-  }
-  .mgi-fac-card {
-    padding: 15px 8px 13px;
-    display: flex; flex-direction: column;
-    align-items: center; gap: 8px;
-  }
-  .mgi-fac-label {
-    font-size: 11.5px; font-weight: 600;
-    color: #1A1A1A; text-align: center; line-height: 1.3;
-  }
-  .mgi-exit-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    gap: 10px;
-  }
-  .mgi-exit-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
-  .mgi-exit-hd   { display: flex; align-items: center; gap: 9px; }
-  .mgi-exit-icon {
-    width: 34px; height: 34px; border-radius: 8px;
-    background: #FDF0EC;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .mgi-exit-icon i { font-size: 17px; color: #C84B31; }
-  .mgi-exit-name { font-size: 14px; font-weight: 700; color: #C84B31; }
-  .mgi-exit-sub  { font-size: 12px; color: #666; line-height: 1.55; }
-  .mgi-exit-tags { display: flex; flex-wrap: wrap; gap: 4px; }
-  .mgi-peak-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 8px;
-  }
-  .mgi-peak-card { padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; }
-  .mgi-peak-time  { font-size: 13px; font-weight: 700; color: #1A1A1A; }
-  .mgi-peak-lbl   { font-size: 11px; color: #888; }
-  .mgi-peak-bar   { height: 6px; border-radius: 999px; background: #EDE9E3; margin-top: 4px; overflow: hidden; }
-  .mgi-peak-fill  { height: 100%; border-radius: 999px; background: #C84B31; }
-  .mgi-peak-fill.amber { background: #BA7517; }
-  .mgi-peak-fill.green { background: #639922; }
-  .mgi-map-outer { padding: 0 1rem; }
-  .mgi-map-scroll { overflow-x: auto; padding-bottom: 4px; }
-  .mgi-map-track {
-    display: flex; align-items: center;
-    min-width: max-content;
-    padding: 1.5rem 0.5rem;
-  }
-  .mgi-stn { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  .mgi-stn .dot {
-    width: 18px; height: 18px; border-radius: 50%;
-    border: 3px solid #C0392B; background: #fff;
-    position: relative; z-index: 2; flex-shrink: 0;
-  }
-  .mgi-stn.current .dot { background: #C0392B; }
-  .mgi-stn .sname {
-    font-size: 10.5px; font-weight: 600;
-    color: #666; text-align: center;
-    max-width: 72px; line-height: 1.3;
-  }
-  .mgi-stn.current .sname { color: #C0392B; }
-  .mgi-conn { width: 48px; height: 3px; background: #C0392B; flex-shrink: 0; margin-top: -22px; }
-  .mgi-conn.gray { background: #D3D1C7; }
-  .mgi-you {
-    font-size: 9px; font-weight: 700;
-    background: #C0392B; color: #fff;
-    padding: 1px 6px; border-radius: 999px;
-    letter-spacing: .04em;
-  }
-  .mgi-map-legend {
-    display: flex; gap: 16px;
-    padding: 0 0 12px;
-    font-size: 11px; color: #888;
-  }
-  .mgi-map-legend span { display: flex; align-items: center; gap: 5px; }
-  .mgi-dot-red  { width: 10px; height: 10px; border-radius: 50%; background: #C0392B; display: inline-block; }
-  .mgi-dot-gray { width: 10px; height: 10px; border-radius: 50%; background: #D3D1C7; display: inline-block; }
-  .mgi-safety-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 10px;
-  }
-  .mgi-safety-card { padding: 14px 15px; display: flex; gap: 12px; align-items: flex-start; }
-  .mgi-safety-text h4 { font-size: 13px; font-weight: 700; color: #1A1A1A; margin-bottom: 3px; }
-  .mgi-safety-text p  { font-size: 12px; color: #666; line-height: 1.6; }
-  .mgi-eco-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-    gap: 10px;
-  }
-  .mgi-eco-card {
-    padding: 18px 12px 14px;
-    display: flex; flex-direction: column;
-    align-items: center; gap: 8px; text-align: center;
-  }
-  .mgi-eco-iwrap {
-    width: 42px; height: 42px; border-radius: 10px;
-    background: #EAF3DE;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .mgi-eco-iwrap i { font-size: 21px; color: #3B6D11; }
-  .mgi-eco-num  { font-size: 22px; font-weight: 700; color: #C84B31; line-height: 1; }
-  .mgi-eco-unit { font-size: 10.5px; font-weight: 600; color: #854F0B; }
-  .mgi-eco-desc { font-size: 11px; color: #666; line-height: 1.5; }
-  .mgi-faq-wrap { padding: 0 1.1rem; }
-  .mgi-faq-item { border-bottom: 1px solid #EDE9E3; }
-  .mgi-faq-item:last-child { border-bottom: none; }
-  .mgi-faq-q {
-    width: 100%; text-align: left;
-    background: none; border: none;
-    padding: 14px 4px;
-    font-size: 13.5px; font-weight: 600;
-    color: #1A1A1A; cursor: pointer;
-    display: flex; justify-content: space-between;
-    align-items: center; gap: 12px;
-    font-family: inherit;
-  }
-  .mgi-faq-q:hover { color: #C84B31; }
-  .mgi-faq-q .mgi-chev {
-    font-size: 16px; color: #888;
-    transition: transform .25s ease; flex-shrink: 0;
-  }
-  .mgi-faq-q[aria-expanded="true"] .mgi-chev {
-    transform: rotate(180deg); color: #C84B31;
-  }
-  .mgi-faq-a {
-    font-size: 12.5px; color: #555; line-height: 1.7;
-    max-height: 0; overflow: hidden;
-    transition: max-height .3s ease, padding .3s ease;
-    padding: 0 4px;
-  }
-  .mgi-faq-a.open { max-height: 220px; padding: 0 4px 14px; }
-  .mgi-park-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 10px;
-  }
-  .mgi-park-card {
-    padding: 14px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .mgi-park-card h3 {
-    margin: 0;
-    font-size: 13px;
-    color: #1A1A1A;
-  }
-  .mgi-park-sub {
-    font-size: 10.5px;
-    font-weight: 700;
-    color: #888;
-    text-transform: uppercase;
-    letter-spacing: .08em;
-    margin-top: 2px;
-  }
-  .mgi-park-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 12px;
-  }
-  .mgi-park-table td {
-    border-top: 1px dashed #EDE9E3;
-    padding: 7px 0;
-    vertical-align: top;
-    line-height: 1.45;
-    color: #555;
-  }
-  .mgi-park-table tr:first-child td { border-top: none; }
-  .mgi-park-table td:last-child {
-    text-align: right;
-    white-space: nowrap;
-    font-weight: 700;
-    color: #1A1A1A;
-    padding-left: 10px;
-  }
-  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"/>
 
-<link rel="canonical" href="https://metroguideindia.com/namo-bharat/stations/anand-vihar.html"/>
-<!-- FAQ_SCHEMA_INJECT_START -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the first train timing at Anand Vihar station?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The first train at Anand Vihar RRTS/Metro station departs at: Weekday: 06:11:00 AM | Sunday: 08:11:00 AM."
+  <!-- Concise SEO Title & Meta Description -->
+  <title>Anand Vihar Namo Bharat RRTS Station: Timings, Gates &amp; Parking | MetroGuideIndia</title>
+  <meta name="description" content="Anand Vihar Namo Bharat RRTS station guide (Delhi): first &amp; last train timings (06:11 AM – 10:54 PM), Gate 1–3 DMRC/ISBT/Railway links, platforms, parking rates &amp; direct routes."/>
+  <link rel="canonical" href="https://metroguideindia.com/namo-bharat/stations/anand-vihar.html"/>
+  <meta property="og:title" content="Anand Vihar Namo Bharat RRTS Station: Timings, Gates &amp; Parking | MetroGuideIndia"/>
+  <meta property="og:description" content="Plan your journey from Anand Vihar Namo Bharat RRTS station: train timings, platform guide, Gate 3 DMRC &amp; ISBT FOB link, parking tariffs, and popular routes."/>
+  <meta property="og:type" content="website"/>
+
+  <!-- Classy Typography: Plus Jakarta Sans + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- Structured Data: BreadcrumbList + FAQPage + TrainStation (Preserved & Enriched) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://metroguideindia.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Namo Bharat RRTS",
+        "item": "https://metroguideindia.com/namo-bharat/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Stations",
+        "item": "https://metroguideindia.com/stations"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Anand Vihar",
+        "item": "https://metroguideindia.com/namo-bharat/stations/anand-vihar.html"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the last train timing at Anand Vihar station?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The last train at Anand Vihar RRTS/Metro station departs at: 10:11:00 PM."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is parking available at Anand Vihar RRTS station?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, parking is available at Anand Vihar station. Available | Zone: Delhi | Capacity: Gate 1 Four Wheelers 20, Gate 1 Two Wheelers 105 | Tariff: Daily ₹100 (4W), ₹30 (2W); Monthly ₹1800 (4W), ₹500 (2W)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What facilities are available at Anand Vihar RRTS station?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Anand Vihar station offers the following facilities: Washrooms, Drinking Water, First Aid, Food Stalls, Divyangjan Friendly."
-      }
-    }
-  ]
-}
-</script>
-<!-- FAQ_SCHEMA_INJECT_END -->
-<!-- TRAINSTATION_SCHEMA_INJECT_START -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TrainStation",
-  "@id": "https://metroguideindia.com/namo-bharat/stations/anand-vihar.html#trainstation",
-  "name": "Anand Vihar",
-  "url": "https://metroguideindia.com/namo-bharat/stations/anand-vihar.html",
-  "description": "Anand Vihar is part of the Namo Bharat RRTS / Meerut Metro corridor. Use this page to discover direct route pages and quickly plan your trip.",
-  "containedInPlace": {
-    "@type": "City",
-    "name": "Delhi"
-  },
-  "provider": {
-    "@type": "Organization",
-    "name": "NCRTC"
-  },
-  "additionalProperty": [
-    {
-      "@type": "PropertyValue",
-      "name": "Lines",
-      "value": "Delhi–Meerut Corridor"
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "Nearby Landmarks",
-      "value": "Anand Vihar; Begumpul; Bhaisali Bus Adda; Brahampuri; Daurli; Duhai; Ghaziabad; Guldhar; MES Colony; Meerut Central; Meerut North; Meerut South; Modi Nagar North; Modi Nagar South; Modipuram; Murad Nagar; New Ashok Nagar; Partapur; Rithani; Sahibabad; Sarai Kale Khan; Shatabdi Nagar"
-    }
-  ],
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 28.64782077,
-    "longitude": 77.31670832
+    ]
   }
-}
-</script>
-<!-- TRAINSTATION_SCHEMA_INJECT_END -->
+  </script>
+  <!-- FAQ_SCHEMA_INJECT_START -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the first train timing at Anand Vihar station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The first train at Anand Vihar RRTS/Metro station departs at: Weekday: 06:11:00 AM | Sunday: 08:11:00 AM."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the last train timing at Anand Vihar station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The last train at Anand Vihar RRTS/Metro station departs at: 10:11:00 PM towards Meerut (10:54:00 PM towards Sarai Kale Khan)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get from Anand Vihar Namo Bharat to the Delhi Metro, ISBT, and Railway Station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use Gate 3, which connects via a Foot Over Bridge (FOB) directly to the DMRC Blue and Pink Line interchange and Anand Vihar ISBT. Use Gate 2 for Anand Vihar Terminal Railway Station and Gate 1 for Chaudhary Charan Singh Marg."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is parking available at Anand Vihar RRTS station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, paid parking is available at Anand Vihar station for four-wheelers (20 slots), two-wheelers (105 slots), bicycles, and helmets, with free 10-minute pick-up/drop-off."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What facilities are available at Anand Vihar RRTS station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Anand Vihar station offers Washrooms, Drinking Water, First Aid, Food Stalls, Divyangjan Friendly lifts and escalators, Premium Lounges on both platforms, and a Lost & Found control room."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- FAQ_SCHEMA_INJECT_END -->
+  <!-- TRAINSTATION_SCHEMA_INJECT_START -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TrainStation",
+    "@id": "https://metroguideindia.com/namo-bharat/stations/anand-vihar.html#trainstation",
+    "name": "Anand Vihar",
+    "url": "https://metroguideindia.com/namo-bharat/stations/anand-vihar.html",
+    "description": "Anand Vihar is a major underground multi-modal interchange station on the Delhi–Meerut Namo Bharat RRTS corridor connecting Delhi Metro (Blue & Pink Lines), Anand Vihar Terminal Railway Station, and Anand Vihar ISBT.",
+    "containedInPlace": {
+      "@type": "City",
+      "name": "Delhi"
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "NCRTC"
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "Lines",
+        "value": "Delhi–Meerut Corridor"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Nearby Landmarks",
+        "value": "Anand Vihar Terminal Railway Station; Anand Vihar ISBT; Delhi Metro Blue & Pink Line; Chaudhary Charan Singh Marg; Kaushambi Bus Depot"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 28.64782077,
+      "longitude": 77.31670832
+    }
+  }
+  </script>
+  <!-- TRAINSTATION_SCHEMA_INJECT_END -->
+
+  <style>
+    :root {
+      --red: #C84B31;
+      --rrts-red: #C0392B;
+      --meerut-green: #27764A;
+      --bg: #FAF8F5;
+      --surface: #ffffff;
+      --surface2: #FDF0EC;
+      --text: #1A1A1A;
+      --muted: #5F5E5A;
+      --border: #EDE9E3;
+      --border2: #E2DCD4;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .rp-title, .route-seo-title, .mgi-sec-title, .sec-head, .foot-logo, .mgi-eco-num {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* Sticky Header preserving warm NCRTC Brand Identity */
+    .nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #1A1A1A;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 34px;
+      height: 34px;
+      background: linear-gradient(135deg, #C84B31 0%, #C0392B 100%);
+      color: #fff;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      box-shadow: 0 4px 10px rgba(200, 75, 49, 0.22);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-chip {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #FDF0EC;
+      color: #C84B31;
+      border: 1px solid #F4D2C8;
+    }
+
+    .nav-back-btn {
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border2);
+      background: var(--surface2);
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .nav-back-btn:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 22px 20px 44px;
+    }
+
+    /* Breadcrumb Trail */
+    .breadcrumb-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .breadcrumb-nav a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .breadcrumb-nav a:hover {
+      text-decoration: underline;
+    }
+
+    .breadcrumb-sep {
+      color: #A8A29E;
+    }
+
+    /* Hero Section */
+    .station-hero {
+      margin-bottom: 24px;
+    }
+
+    .hero-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .corridor-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .corridor-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .corridor-pill--rrts {
+      background: #FCEBEB;
+      color: #A32D2D;
+      border: 1px solid #F5C6C6;
+    }
+
+    .corridor-pill--hub {
+      background: #FDF0EC;
+      color: #C84B31;
+      border: 1px solid #F4D2C8;
+    }
+
+    .corridor-pill--metro {
+      background: #E6F1FB;
+      color: #185FA5;
+      border: 1px solid #BFDBFE;
+    }
+
+    .rp-title {
+      margin: 0 0 6px;
+      font-size: clamp(1.75rem, 3.8vw, 2.35rem);
+      font-weight: 800;
+      color: #1A1A1A;
+    }
+
+    .rp-sub {
+      margin: 0 0 18px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    /* Unified Route Planner Card at Top */
+    .planner-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-top: 3.5px solid var(--rrts-red);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 4px 18px rgba(26, 26, 26, 0.04);
+    }
+
+    .sc {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto;
+      gap: 12px;
+      align-items: end;
+    }
+
+    @media (max-width: 768px) {
+      .sc {
+        grid-template-columns: 1fr;
+      }
+      .swap-row {
+        display: flex;
+        justify-content: center;
+      }
+    }
+
+    .fl {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .ac-wrap {
+      position: relative;
+    }
+
+    .ac-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid #DDD6CE;
+      background: #FAF8F5;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      color: #1A1A1A;
+    }
+
+    .ac-input:focus {
+      outline: none;
+      border-color: var(--red);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(200, 75, 49, 0.14);
+    }
+
+    .ac-list {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+      max-height: 210px;
+      overflow-y: auto;
+      z-index: 30;
+      list-style: none;
+      padding: 4px;
+      margin: 0;
+    }
+
+    .swap {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid #DDD6CE;
+      background: #FAF8F5;
+      color: var(--red);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .swap:hover {
+      background: #FDF0EC;
+      border-color: var(--red);
+    }
+
+    .btn-find {
+      padding: 11px 22px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--red);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-find:hover {
+      background: #B03E26;
+    }
+
+    /* Section Spacing & Shared Cards */
+    .mgi-sections {
+      display: flex;
+      flex-direction: column;
+      gap: 2.25rem;
+      margin-top: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .mgi-sec-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1.15rem;
+    }
+
+    .mgi-sec-line {
+      flex: 1;
+      height: 1px;
+      background: #E8E4DF;
+    }
+
+    .mgi-sec-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #78716C;
+      white-space: nowrap;
+      margin: 0;
+    }
+
+    .mgi-card {
+      background: #ffffff;
+      border: 1px solid #EDE9E3;
+      border-radius: 15px;
+      transition: transform 0.17s ease, border-color 0.17s ease;
+    }
+
+    .mgi-card:hover {
+      border-color: #DFC6BE;
+    }
+
+    .st-box {
+      padding: 22px;
+    }
+
+    .route-seo-title {
+      margin: 0 0 6px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: #1A1A1A;
+    }
+
+    .route-seo-lead {
+      margin: 0 0 16px;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    /* Station Key Facts Grid */
+    .st-facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 11px;
+      margin-bottom: 18px;
+    }
+
+    .st-fact-item {
+      background: #FAF8F5;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .st-fact-lbl {
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #888;
+    }
+
+    .st-fact-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: #1A1A1A;
+      margin-top: 2px;
+    }
+
+    /* Adjacent Stations Corridor Bar */
+    .corridor-visual-bar {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      padding: 15px 16px;
+      border-radius: 14px;
+      background: #FFF8F7;
+      border: 1px solid #F5D5D2;
+    }
+
+    @media (max-width: 640px) {
+      .corridor-visual-bar {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .neighbor-box {
+      background: #ffffff;
+      border: 1px solid var(--border2);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-decoration: none;
+      display: block;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .neighbor-box:hover {
+      transform: translateY(-2px);
+      border-color: var(--rrts-red);
+      box-shadow: 0 6px 14px rgba(192, 57, 43, 0.10);
+    }
+
+    .neighbor-dir {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .neighbor-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #8E241B;
+      margin-top: 2px;
+    }
+
+    .current-hub-pill {
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--rrts-red);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.84rem;
+      font-weight: 800;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(192, 57, 43, 0.25);
+    }
+
+    /* First & Last Train Timings + Platforms Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .timings-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      background: #ffffff;
+    }
+
+    .timings-table th {
+      padding: 11px 14px;
+      background: #FDF0EC;
+      color: #8E241B;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      text-align: left;
+      border-bottom: 1px solid #F4D2C8;
+      white-space: nowrap;
+    }
+
+    .timings-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F5F2EE;
+      color: #1A1A1A;
+      vertical-align: middle;
+    }
+
+    .timings-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .plat-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 7px;
+      font-weight: 800;
+      font-size: 0.78rem;
+      background: #FCEBEB;
+      color: #A32D2D;
+      border: 1px solid #F5C6C6;
+    }
+
+    /* Popular Routes Grid */
+    .route-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid #DDD6CE;
+      background: #ffffff;
+      color: #555;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--red);
+      color: var(--red);
+    }
+
+    .filter-chip.active {
+      background: var(--red);
+      color: #ffffff;
+      border-color: var(--red);
+    }
+
+    .route-quick-search {
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid #DDD6CE;
+      background: #FAF8F5;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      min-width: 220px;
+    }
+
+    .route-quick-search:focus {
+      outline: none;
+      border-color: var(--red);
+      background: #ffffff;
+    }
+
+    .pr-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 12px;
+    }
+
+    .pr-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 15px 16px;
+      border-radius: 13px;
+      background: #FAF8F5;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--rrts-red);
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .pr-card[data-corridor="meerut"] {
+      border-left-color: var(--meerut-green);
+    }
+
+    .pr-card:hover {
+      background: #ffffff;
+      border-color: var(--red);
+      box-shadow: 0 8px 20px rgba(26, 26, 26, 0.06);
+      transform: translateY(-2px);
+    }
+
+    .pr-card-route {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: #1A1A1A;
+      margin-bottom: 8px;
+    }
+
+    .pr-card-arrow {
+      color: var(--red);
+    }
+
+    .pr-card-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .pr-metric-pill {
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1px solid #E2DCD4;
+      color: #1A1A1A;
+    }
+
+    .pr-metric-pill--fare {
+      background: #EAF3DE;
+      border-color: #CBE4D2;
+      color: #1B5434;
+    }
+
+    .pr-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Multi-Modal Connectivity & Feeder Buses */
+    .connectivity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .conn-card {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .conn-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: #1A1A1A;
+    }
+
+    .conn-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .conn-foot {
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    /* Existing Preserved MGI Component Classes */
+    .mgi-icon-wrap {
+      width: 42px; height: 42px;
+      border-radius: 10px;
+      background: #FDF0EC;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .mgi-icon-wrap i { font-size: 21px; color: #C84B31; }
+    .mgi-badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: 10px; font-weight: 600;
+      padding: 2px 8px; border-radius: 999px;
+    }
+    .mgi-b-green  { background: #EAF3DE; color: #3B6D11; }
+    .mgi-b-amber  { background: #FAEEDA; color: #854F0B; }
+    .mgi-b-red    { background: #FCEBEB; color: #A32D2D; }
+    .mgi-b-blue   { background: #E6F1FB; color: #185FA5; }
+    .mgi-b-gray   { background: #F1EFE8; color: #5F5E5A; }
+
+    .mgi-fac-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 480px) {
+      .mgi-fac-grid { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); }
+    }
+    .mgi-fac-card {
+      padding: 15px 8px 13px;
+      display: flex; flex-direction: column;
+      align-items: center; gap: 8px;
+    }
+    .mgi-fac-label {
+      font-size: 11.5px; font-weight: 600;
+      color: #1A1A1A; text-align: center; line-height: 1.3;
+    }
+
+    .mgi-exit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .mgi-exit-card { padding: 15px 16px; display: flex; flex-direction: column; gap: 8px; }
+    .mgi-exit-hd   { display: flex; align-items: center; gap: 9px; }
+    .mgi-exit-icon {
+      width: 34px; height: 34px; border-radius: 8px;
+      background: #FDF0EC;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .mgi-exit-icon i { font-size: 17px; color: #C84B31; }
+    .mgi-exit-name { font-size: 14.5px; font-weight: 800; color: #C84B31; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .mgi-exit-sub  { font-size: 12.5px; color: #555; line-height: 1.55; }
+    .mgi-exit-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+
+    .mgi-park-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .mgi-park-card {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mgi-park-card h3 {
+      margin: 0;
+      font-size: 13.5px;
+      color: #1A1A1A;
+    }
+    .mgi-park-sub {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-top: 2px;
+    }
+    .mgi-park-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    .mgi-park-table td {
+      border-top: 1px dashed #EDE9E3;
+      padding: 7px 0;
+      vertical-align: top;
+      line-height: 1.45;
+      color: #555;
+    }
+    .mgi-park-table tr:first-child td { border-top: none; }
+    .mgi-park-table td:last-child {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 700;
+      color: #1A1A1A;
+      padding-left: 10px;
+    }
+
+    .mgi-peak-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 8px;
+    }
+    .mgi-peak-card { padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; }
+    .mgi-peak-time  { font-size: 13px; font-weight: 700; color: #1A1A1A; }
+    .mgi-peak-lbl   { font-size: 11px; color: #888; }
+    .mgi-peak-bar   { height: 6px; border-radius: 999px; background: #EDE9E3; margin-top: 4px; overflow: hidden; }
+    .mgi-peak-fill  { height: 100%; border-radius: 999px; background: #C84B31; }
+    .mgi-peak-fill.amber { background: #BA7517; }
+    .mgi-peak-fill.green { background: #639922; }
+
+    /* Interactive Corridor Map with Dual RRTS (Red) + Meerut Metro (Green) Differentiation */
+    .mgi-map-outer { padding: 0 1rem; }
+    .mgi-map-scroll { overflow-x: auto; padding-bottom: 4px; }
+    .mgi-map-track {
+      display: flex; align-items: center;
+      min-width: max-content;
+      padding: 1.5rem 0.5rem;
+    }
+    .mgi-stn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+    .mgi-stn .dot {
+      width: 18px; height: 18px; border-radius: 50%;
+      border: 3px solid #C0392B; background: #fff;
+      position: relative; z-index: 2; flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+    .mgi-stn:hover .dot { transform: scale(1.2); }
+    .mgi-stn.current .dot {
+      background: #C0392B;
+      box-shadow: 0 0 0 4px rgba(192, 57, 43, 0.24);
+    }
+    .mgi-stn.meerut-metro .dot { border-color: #27764A; }
+    .mgi-stn .sname {
+      font-size: 10.5px; font-weight: 600;
+      color: #666; text-align: center;
+      max-width: 74px; line-height: 1.3;
+    }
+    .mgi-stn:hover .sname { color: #C0392B; }
+    .mgi-stn.current .sname { color: #C0392B; font-weight: 800; }
+    .mgi-conn { width: 48px; height: 3px; background: #C0392B; flex-shrink: 0; margin-top: -22px; }
+    .mgi-conn.green { background: #27764A; }
+    .mgi-you {
+      font-size: 9px; font-weight: 700;
+      background: #C0392B; color: #fff;
+      padding: 1px 6px; border-radius: 999px;
+      letter-spacing: .04em;
+    }
+    .mgi-map-legend {
+      display: flex; flex-wrap: wrap; gap: 16px;
+      padding: 0 0 12px;
+      font-size: 11px; color: #888;
+    }
+    .mgi-map-legend span { display: flex; align-items: center; gap: 5px; }
+    .mgi-dot-red   { width: 10px; height: 10px; border-radius: 50%; background: #C0392B; display: inline-block; }
+    .mgi-dot-green { width: 10px; height: 10px; border-radius: 50%; background: #27764A; display: inline-block; }
+
+    .mgi-safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .mgi-safety-card { padding: 14px 15px; display: flex; gap: 12px; align-items: flex-start; }
+    .mgi-safety-text h4 { font-size: 13px; font-weight: 700; color: #1A1A1A; margin: 0 0 3px; }
+    .mgi-safety-text p  { font-size: 12px; color: #666; line-height: 1.6; margin: 0; }
+
+    .mgi-eco-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+    }
+    .mgi-eco-card {
+      padding: 18px 12px 14px;
+      display: flex; flex-direction: column;
+      align-items: center; gap: 8px; text-align: center;
+    }
+    .mgi-eco-iwrap {
+      width: 42px; height: 42px; border-radius: 10px;
+      background: #EAF3DE;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .mgi-eco-iwrap i { font-size: 21px; color: #3B6D11; }
+    .mgi-eco-num  { font-size: 22px; font-weight: 700; color: #C84B31; line-height: 1; }
+    .mgi-eco-unit { font-size: 10.5px; font-weight: 600; color: #854F0B; }
+    .mgi-eco-desc { font-size: 11px; color: #666; line-height: 1.5; }
+
+    .mgi-faq-wrap { padding: 0 1.1rem; }
+    .mgi-faq-item { border-bottom: 1px solid #EDE9E3; }
+    .mgi-faq-item:last-child { border-bottom: none; }
+    .mgi-faq-q {
+      width: 100%; text-align: left;
+      background: none; border: none;
+      padding: 14px 4px;
+      font-size: 13.5px; font-weight: 600;
+      color: #1A1A1A; cursor: pointer;
+      display: flex; justify-content: space-between;
+      align-items: center; gap: 12px;
+      font-family: inherit;
+    }
+    .mgi-faq-q:hover { color: #C84B31; }
+    .mgi-faq-q .mgi-chev {
+      font-size: 16px; color: #888;
+      transition: transform .25s ease; flex-shrink: 0;
+    }
+    .mgi-faq-q[aria-expanded="true"] .mgi-chev {
+      transform: rotate(180deg); color: #C84B31;
+    }
+    .mgi-faq-a {
+      font-size: 12.5px; color: #555; line-height: 1.7;
+      max-height: 0; overflow: hidden;
+      transition: max-height .3s ease, padding .3s ease;
+      padding: 0 4px;
+    }
+    .mgi-faq-a.open { max-height: 240px; padding: 0 4px 14px; }
+
+    /* Footer */
+    footer {
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .foot-logo {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #1A1A1A;
+      margin-bottom: 6px;
+    }
+
+    .foot-desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+
+    .foot-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 12px;
+      font-size: 0.84rem;
+      margin-bottom: 12px;
+    }
+
+    .foot-links a {
+      color: var(--red);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .foot-links a:hover {
+      text-decoration: underline;
+    }
+
+    .foot-copy {
+      font-size: 0.8rem;
+      color: #888;
+    }
+  </style>
 </head>
 <body>
+
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/" class="logo"><div class="logo-icon">🚇</div>MetroGuideIndia</a>
+    <a href="/" class="logo"><div class="logo-icon">🚄</div>MetroGuideIndia</a>
     <div class="nav-right">
-      <a href="/namo-bharat/" style="font-size:.8rem;color:var(--muted);padding:6px 10px;border-radius:8px;border:1px solid var(--border2);background:var(--surface2)">← Namo Bharat</a>
+      <span class="nav-chip">RRTS</span>
+      <a href="/namo-bharat/" class="nav-back-btn">← Namo Bharat</a>
     </div>
   </div>
 </nav>
 
 <main>
-<div class="wrap" style="padding-top:28px;padding-bottom:48px">
-  <a href="/namo-bharat/" class="back-link" style="margin-bottom:22px">← Namo Bharat</a>
-  <h1 class="rp-title" style="margin-top:12px">Anand Vihar</h1>
-  <section class="station-search-box-top" style="margin:14px 0 18px">
-    <div class="station-route-planner" data-station-planner data-planner-placement="top"></div>
-  </section>
-  <p class="rp-sub">Namo Bharat RRTS · Station Guide</p>
+  <div class="wrap">
+    <!-- Visible Breadcrumb Trail -->
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="/namo-bharat/">Namo Bharat RRTS</a>
+      <span class="breadcrumb-sep">/</span>
+      <a href="/stations">Stations</a>
+      <span class="breadcrumb-sep">/</span>
+      <span aria-current="page">Anand Vihar</span>
+    </nav>
 
-  <div class="route-seo-box" style="margin-bottom:28px">
-    <div class="route-seo-title">About Anand Vihar Station</div>
-    <p class="route-seo-lead">Anand Vihar is part of the Namo Bharat RRTS / Meerut Metro corridor. Use this page to discover direct route pages and quickly plan your trip.</p>
-    <div class="route-seo-lines">
-      <div><strong>System:</strong> Namo Bharat RRTS.</div>
-      <div><strong>Station:</strong> Anand Vihar.</div>
-      <div><strong>Route Planner:</strong> Use the <a href="/namo-bharat/" style="color:#0f766e">Namo Bharat Route Planner</a> to plan your journey.</div>
+    <!-- 1. Hero & Top Route Planner -->
+    <div class="station-hero">
+      <div class="hero-top-row">
+        <div class="corridor-badges">
+          <span class="corridor-pill corridor-pill--rrts">● Namo Bharat RRTS</span>
+          <span class="corridor-pill corridor-pill--hub">🔄 Multi-Modal Transit Hub</span>
+          <span class="corridor-pill corridor-pill--metro">DMRC Blue/Pink · ISBT · Railways</span>
+        </div>
+        <span style="font-size:0.78rem;color:var(--muted);font-weight:600">Station Code: A02 · Delhi</span>
+      </div>
+
+      <h1 class="rp-title">Anand Vihar</h1>
+      <p class="rp-sub">Namo Bharat RRTS · Underground Interchange Station · East Delhi</p>
+
+      <!-- Route Planner Box right at the top -->
+      <section class="station-search-box-top planner-card" aria-label="Plan a Route from Anand Vihar">
+        <div class="station-route-planner" data-station-planner data-planner-placement="top" data-station-name="Anand Vihar">
+          <div class="sc">
+            <div class="fd">
+              <label class="fl" for="global-src-search">From</label>
+              <div class="ac-wrap">
+                <input type="text" id="global-src-search" class="ac-input" value="Anand Vihar" placeholder="Search origin station…" autocomplete="off" spellcheck="false" aria-label="Source station">
+                <input type="hidden" id="global-src">
+                <ul class="ac-list" id="global-src-list" hidden></ul>
+              </div>
+            </div>
+
+            <div class="swap-row">
+              <button class="swap" id="global-swap-btn" title="Swap stations" aria-label="Swap stations" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 16l-4-4 4-4M17 8l4 4-4 4M3 12h18"/></svg>
+              </button>
+            </div>
+
+            <div class="fd">
+              <label class="fl" for="global-dst-search">To</label>
+              <div class="ac-wrap">
+                <input type="text" id="global-dst-search" class="ac-input" placeholder="Search destination station…" autocomplete="off" spellcheck="false" aria-label="Destination station">
+                <input type="hidden" id="global-dst">
+                <ul class="ac-list" id="global-dst-list" hidden></ul>
+              </div>
+            </div>
+
+            <button class="btn-find" id="global-find-btn" type="button"><span class="btn-label">Find Route</span></button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 2. Station Overview, Key Facts & Adjacent Stations -->
+    <section class="mgi-card st-box" aria-label="About Anand Vihar Station">
+      <div class="route-seo-title">About Anand Vihar Station</div>
+      <p class="route-seo-lead">
+        Anand Vihar is an underground multi-modal interchange station on the <strong>Delhi–Meerut Namo Bharat RRTS corridor</strong>, directly linking Delhi Metro (Blue &amp; Pink Lines), Anand Vihar Terminal Railway Station, and Anand Vihar ISBT.
+      </p>
+
+      <div class="st-facts-grid">
+        <div class="st-fact-item">
+          <div class="st-fact-lbl">Station Structure</div>
+          <div class="st-fact-val">Underground (2 Platforms)</div>
+        </div>
+        <div class="st-fact-item">
+          <div class="st-fact-lbl">Entry / Exit Gates</div>
+          <div class="st-fact-val">3 Gates (All Open)</div>
+        </div>
+        <div class="st-fact-item">
+          <div class="st-fact-lbl">Corridor Distance</div>
+          <div class="st-fact-val">11 km from Sarai Kale Khan</div>
+        </div>
+        <div class="st-fact-item">
+          <div class="st-fact-lbl">DMRC &amp; ISBT Link</div>
+          <div class="st-fact-val">Direct FOB via Gate 3</div>
+        </div>
+        <div class="st-fact-item">
+          <div class="st-fact-lbl">Station Helpline</div>
+          <div class="st-fact-val"><a href="tel:9289928746" style="color:var(--red);text-decoration:none">9289928746</a></div>
+        </div>
+      </div>
+
+      <!-- Adjacent Stations Corridor Bar -->
+      <div class="corridor-visual-bar" aria-label="Adjacent Namo Bharat Stations">
+        <a href="/namo-bharat/stations/new-ashok-nagar.html" class="neighbor-box">
+          <div class="neighbor-dir">← Previous Station (Towards Delhi)</div>
+          <div class="neighbor-name">New Ashok Nagar</div>
+        </a>
+        <div class="current-hub-pill">📍 Anand Vihar (A02)</div>
+        <a href="/namo-bharat/stations/sahibabad.html" class="neighbor-box">
+          <div class="neighbor-dir">Next Station (Towards Meerut) →</div>
+          <div class="neighbor-name">Sahibabad</div>
+        </a>
+      </div>
+    </section>
+
+    <div class="mgi-sections">
+
+      <!-- 3. First & Last Train Timings + Platform Directions -->
+      <section aria-label="First and Last Train Timings and Platforms">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">First &amp; Last Train Timings &amp; Platforms</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-card st-box">
+          <div class="table-wrap">
+            <table class="timings-table">
+              <thead>
+                <tr>
+                  <th>Platform</th>
+                  <th>Direction / Terminus</th>
+                  <th>First Train (Mon–Sat)</th>
+                  <th>First Train (Sunday)</th>
+                  <th>Last Train (Daily)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="plat-badge">Platform 1</span></td>
+                  <td><strong>Towards Modipuram (Meerut)</strong><br><span style="font-size:11.5px;color:var(--muted)">Premium Lounge at Meerut end</span></td>
+                  <td><strong>06:11 AM</strong></td>
+                  <td><strong>08:11 AM</strong></td>
+                  <td><strong>10:11 PM</strong></td>
+                </tr>
+                <tr>
+                  <td><span class="plat-badge">Platform 2</span></td>
+                  <td><strong>Towards Sarai Kale Khan (Delhi)</strong><br><span style="font-size:11.5px;color:var(--muted)">Premium Lounge at Meerut end</span></td>
+                  <td><strong>06:13 AM</strong></td>
+                  <td><strong>08:23 AM</strong></td>
+                  <td><strong>10:54 PM</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:10px 0 0;font-size:12px;color:var(--muted)">
+            Regular Namo Bharat trains run every ~10 minutes. Peak-hour Superfast trains (8:00 AM, 8:30 AM, 6:00 PM &amp; 6:30 PM from termini) also halt at Anand Vihar, Ghaziabad, and Begumpul. Confirm live schedules on the Namo Bharat Connect app or <a href="https://ncrtc.in" rel="noopener noreferrer" style="color:var(--red);font-weight:600">ncrtc.in</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4. Popular Routes from Anand Vihar with Fares & Travel Times -->
+      <section aria-label="Popular Routes from Anand Vihar">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Popular Routes from Anand Vihar</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-card st-box">
+          <div class="route-filter-bar">
+            <div class="filter-chips" id="route-corridor-filters">
+              <button type="button" class="filter-chip active" data-filter="all">All Routes (8)</button>
+              <button type="button" class="filter-chip" data-filter="rrts">Direct RRTS (6)</button>
+              <button type="button" class="filter-chip" data-filter="meerut">RRTS + Meerut Metro (2)</button>
+            </div>
+            <input type="search" id="popular-route-filter-input" class="route-quick-search" placeholder="Filter destinations (e.g. Meerut, Ghaziabad)…" aria-label="Filter popular routes"/>
+          </div>
+
+          <div class="pr-grid" id="popular-routes-grid">
+            <a href="/routes/anand-vihar-to-meerut-south.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Meerut South</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹130 Std</span>
+                  <span class="pr-metric-pill">~35 min</span>
+                  <span class="pr-metric-pill">44 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Direct →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-begumpul.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Begumpul</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹160 Std</span>
+                  <span class="pr-metric-pill">~36–47 min</span>
+                  <span class="pr-metric-pill">57 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Direct →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-modipuram.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Modipuram</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹180 Std</span>
+                  <span class="pr-metric-pill">~42–52 min</span>
+                  <span class="pr-metric-pill">65 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Direct Terminus →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-ghaziabad.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Ghaziabad</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹40 Std</span>
+                  <span class="pr-metric-pill">~8–10 min</span>
+                  <span class="pr-metric-pill">10 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Direct →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-sarai-kale-khan.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Sarai Kale Khan</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹40 Std</span>
+                  <span class="pr-metric-pill">~8–12 min</span>
+                  <span class="pr-metric-pill">11 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Delhi Terminus →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-brahmpuri.html" class="pr-card" data-corridor="meerut">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Brahmpuri</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹160 Std</span>
+                  <span class="pr-metric-pill">~59 min</span>
+                  <span class="pr-metric-pill">53.5 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#27764A;font-weight:700">● RRTS + Meerut Metro</span>
+                <span>Transfer at Meerut South →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-shatabdi-nagar.html" class="pr-card" data-corridor="rrts">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Shatabdi Nagar</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹150 Std</span>
+                  <span class="pr-metric-pill">~42 min</span>
+                  <span class="pr-metric-pill">50 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#C0392B;font-weight:700">● Namo Bharat RRTS</span>
+                <span>Direct →</span>
+              </div>
+            </a>
+
+            <a href="/routes/anand-vihar-to-meerut-central.html" class="pr-card" data-corridor="meerut">
+              <div>
+                <div class="pr-card-route"><span>Anand Vihar</span><span class="pr-card-arrow">→</span><span>Meerut Central</span></div>
+                <div class="pr-card-metrics">
+                  <span class="pr-metric-pill pr-metric-pill--fare">₹160 Std</span>
+                  <span class="pr-metric-pill">~62 min</span>
+                  <span class="pr-metric-pill">55 km</span>
+                </div>
+              </div>
+              <div class="pr-card-footer">
+                <span style="color:#27764A;font-weight:700">● RRTS + Meerut Metro</span>
+                <span>Transfer at Meerut South →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Multi-Modal Interchange & Feeder Bus Connectivity -->
+      <section aria-label="Multi-Modal Interchange and Bus Connectivity">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Multi-Modal Interchange &amp; Feeder Buses</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="connectivity-grid">
+          <div class="mgi-card conn-card">
+            <div>
+              <div class="conn-title">🚇 Delhi Metro (Blue &amp; Pink Lines)</div>
+              <p class="conn-desc">Direct elevated Foot Over Bridge (FOB) links the RRTS concourse to Anand Vihar ISBT Metro Station for Dwarka, Noida, Vaishali, and Majlis Park.</p>
+            </div>
+            <div class="conn-foot">Access via Gate 3 (FOB)</div>
+          </div>
+
+          <div class="mgi-card conn-card">
+            <div>
+              <div class="conn-title">🚂 Anand Vihar Terminal (ANVT)</div>
+              <p class="conn-desc">Direct pedestrian access to Indian Railways' major East Delhi terminal serving long-distance express trains to UP, Bihar, and Eastern India.</p>
+            </div>
+            <div class="conn-foot">Access via Gate 2</div>
+          </div>
+
+          <div class="mgi-card conn-card">
+            <div>
+              <div class="conn-title">🚌 Anand Vihar ISBT &amp; Kaushambi</div>
+              <p class="conn-desc">Seamless link to Delhi's interstate bus terminal and nearby Kaushambi UPSRTC depot for regional buses across Uttar Pradesh and Uttarakhand.</p>
+            </div>
+            <div class="conn-foot">Access via Gate 3</div>
+          </div>
+
+          <div class="mgi-card conn-card">
+            <div>
+              <div class="conn-title">🚐 Last-Mile Feeder Bus Routes</div>
+              <p class="conn-desc">Dedicated feeder buses run every ~20 minutes: Route <strong>D-035</strong> (to Ashok Nagar Border) and Route <strong>D-039</strong> (to New Ashok Nagar RRTS).</p>
+            </div>
+            <div class="conn-foot">Boards outside Anand Vihar ISBT</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. STATION AMENITIES -->
+      <section aria-label="Station amenities">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Station Amenities</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-fac-grid">
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-gender-bigender" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Washrooms</span>
+            <span class="mgi-badge mgi-b-green">Available</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-droplet" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Drinking Water</span>
+            <span class="mgi-badge mgi-b-green">Available</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-first-aid-kit" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">First Aid</span>
+            <span class="mgi-badge mgi-b-green">Available</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-tools-kitchen-2" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Food Stalls</span>
+            <span class="mgi-badge mgi-b-green">Available</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-wheelchair" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Divyangjan Friendly</span>
+            <span class="mgi-badge mgi-b-green">Available</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-armchair" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Premium Lounge</span>
+            <span class="mgi-badge mgi-b-blue">Both Platforms</span>
+          </div>
+          <div class="mgi-card mgi-fac-card">
+            <div class="mgi-icon-wrap"><i class="ti ti-building-community" aria-hidden="true"></i></div>
+            <span class="mgi-fac-label">Lost &amp; Found</span>
+            <span class="mgi-badge mgi-b-gray">Control Room</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. PARKING CHARGES -->
+      <section aria-label="Parking charges">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Parking Charges (Gate 1 Zone)</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-park-grid">
+          <div class="mgi-card mgi-park-card">
+            <h3>Four Wheeler Cars/SUV <span class="mgi-badge mgi-b-blue" style="margin-left:4px">20 Slots</span></h3>
+            <div class="mgi-park-sub">Day Charges</div>
+            <table class="mgi-park-table" aria-label="Four wheeler day charges">
+              <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
+              <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 50/-</td></tr>
+              <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 80/-</td></tr>
+              <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 90/-</td></tr>
+              <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 100/-</td></tr>
+            </table>
+            <div class="mgi-park-sub">Night Charges</div>
+            <table class="mgi-park-table" aria-label="Four wheeler night charges">
+              <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 200/-</td></tr>
+            </table>
+            <div class="mgi-park-sub">Monthly Charges</div>
+            <table class="mgi-park-table" aria-label="Four wheeler monthly charges">
+              <tr><td>Monthly Charges Tariff A (5:00am to 11:00pm)</td><td>₹ 2000/-</td></tr>
+              <tr><td>Monthly Charges for Tariff B: Available 24/7</td><td>₹ 3000/-</td></tr>
+            </table>
+          </div>
+          <div class="mgi-card mgi-park-card">
+            <h3>Two Wheelers <span class="mgi-badge mgi-b-blue" style="margin-left:4px">105 Slots</span></h3>
+            <div class="mgi-park-sub">Day Charges</div>
+            <table class="mgi-park-table" aria-label="Two wheeler day charges">
+              <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
+              <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 20/-</td></tr>
+              <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 30/-</td></tr>
+              <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 40/-</td></tr>
+              <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 50/-</td></tr>
+            </table>
+            <div class="mgi-park-sub">Night Charges</div>
+            <table class="mgi-park-table" aria-label="Two wheeler night charges">
+              <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 60/-</td></tr>
+            </table>
+            <div class="mgi-park-sub">Monthly Charges</div>
+            <table class="mgi-park-table" aria-label="Two wheeler monthly charges">
+              <tr><td>Monthly Charges Tariff A (5:00am to 11:00pm)</td><td>₹ 600/-</td></tr>
+              <tr><td>Monthly Charges for Tariff B: Available 24/7</td><td>₹ 1000/-</td></tr>
+            </table>
+          </div>
+          <div class="mgi-card mgi-park-card">
+            <h3>Helmet Charges</h3>
+            <table class="mgi-park-table" aria-label="Helmet charges">
+              <tr><td>Helmet charges for 0 up to 12 hours (per helmet)</td><td>₹ 5/-</td></tr>
+              <tr><td>Helmet charges beyond 12 hours up to 24 hours (per helmet)</td><td>₹ 10/-</td></tr>
+            </table>
+          </div>
+          <div class="mgi-card mgi-park-card">
+            <h3>Bicycle Charges</h3>
+            <div class="mgi-park-sub">Day Charges</div>
+            <table class="mgi-park-table" aria-label="Bicycle day charges">
+              <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
+              <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 5/-</td></tr>
+              <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 5/-</td></tr>
+              <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 10/-</td></tr>
+              <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 10/-</td></tr>
+            </table>
+            <div class="mgi-park-sub">Night Charges</div>
+            <table class="mgi-park-table" aria-label="Bicycle night charges">
+              <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 20/-</td></tr>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. EXIT GATES -->
+      <section aria-label="Exit gates">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Exit Gates — Anand Vihar Station</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-exit-grid">
+          <div class="mgi-card mgi-exit-card">
+            <div class="mgi-exit-hd">
+              <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
+              <span class="mgi-exit-name">Gate 1</span>
+            </div>
+            <span class="mgi-exit-sub">Chaudhary Charan Singh Marg &amp; Station Parking Zone</span>
+            <div class="mgi-exit-tags">
+              <span class="mgi-badge mgi-b-green">Open</span>
+              <span class="mgi-badge mgi-b-blue">Lift</span>
+              <span class="mgi-badge mgi-b-gray">Escalator</span>
+            </div>
+          </div>
+          <div class="mgi-card mgi-exit-card">
+            <div class="mgi-exit-hd">
+              <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
+              <span class="mgi-exit-name">Gate 2</span>
+            </div>
+            <span class="mgi-exit-sub">Anand Vihar Terminal Railway Station side</span>
+            <div class="mgi-exit-tags">
+              <span class="mgi-badge mgi-b-green">Open</span>
+              <span class="mgi-badge mgi-b-blue">Lift</span>
+              <span class="mgi-badge mgi-b-gray">Escalator</span>
+            </div>
+          </div>
+          <div class="mgi-card mgi-exit-card">
+            <div class="mgi-exit-hd">
+              <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
+              <span class="mgi-exit-name">Gate 3</span>
+            </div>
+            <span class="mgi-exit-sub">FOB to DMRC Blue/Pink Line &amp; Anand Vihar ISBT</span>
+            <div class="mgi-exit-tags">
+              <span class="mgi-badge mgi-b-green">Open</span>
+              <span class="mgi-badge mgi-b-blue">Interchange FOB</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. PEAK HOURS -->
+      <section aria-label="Peak traveling hours">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Peak Traveling Hours</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-peak-grid">
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">6:00 – 7:00 AM</span>
+            <span class="mgi-peak-lbl">Early morning</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:35%"></div></div>
+            <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Low crowd</span>
+          </div>
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">7:00 – 9:30 AM</span>
+            <span class="mgi-peak-lbl">Morning rush</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill" style="width:95%"></div></div>
+            <span class="mgi-badge mgi-b-red" style="width:fit-content;margin-top:4px">Very crowded</span>
+          </div>
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">9:30 AM – 4:30 PM</span>
+            <span class="mgi-peak-lbl">Off-peak midday</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:30%"></div></div>
+            <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Comfortable</span>
+          </div>
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">4:30 – 7:00 PM</span>
+            <span class="mgi-peak-lbl">Evening rush</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill" style="width:90%"></div></div>
+            <span class="mgi-badge mgi-b-red" style="width:fit-content;margin-top:4px">Very crowded</span>
+          </div>
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">7:00 – 9:00 PM</span>
+            <span class="mgi-peak-lbl">Post-rush taper</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill amber" style="width:55%"></div></div>
+            <span class="mgi-badge mgi-b-amber" style="width:fit-content;margin-top:4px">Moderate</span>
+          </div>
+          <div class="mgi-card mgi-peak-card">
+            <span class="mgi-peak-time">After 9:00 PM</span>
+            <span class="mgi-peak-lbl">Late night</span>
+            <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:18%"></div></div>
+            <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Sparse</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. INTERACTIVE CORRIDOR MAP (Linked Station Nodes + Dual RRTS/Meerut Metro Color Coding) -->
+      <section aria-label="Namo Bharat RRTS route map">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Corridor Map — Delhi–Meerut RRTS &amp; Meerut Metro</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-card mgi-map-outer">
+          <div class="mgi-map-scroll">
+            <div class="mgi-map-track" role="list">
+              <a href="/namo-bharat/stations/sarai-kale-khan.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Sarai Kale Khan</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/new-ashok-nagar.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">New Ashok Nagar</span></a>
+              <div class="mgi-conn"></div>
+
+              <!-- YOU ARE HERE -->
+              <div class="mgi-stn current" role="listitem">
+                <span class="mgi-you">YOU ARE HERE</span>
+                <div class="dot"></div>
+                <span class="sname">Anand Vihar</span>
+              </div>
+              <div class="mgi-conn"></div>
+
+              <a href="/namo-bharat/stations/sahibabad.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Sahibabad</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/ghaziabad.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Ghaziabad</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/guldhar.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Guldhar</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/duhai.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Duhai</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/murad-nagar.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Murad Nagar</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/modi-nagar-south.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Modi Nagar South</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/modi-nagar-north.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Modi Nagar North</span></a>
+              <div class="mgi-conn"></div>
+              <a href="/namo-bharat/stations/meerut-south.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Meerut South</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/partapur.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Partapur</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/rithani.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Rithani</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/shatabdi-nagar.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Shatabdi Nagar</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/brahmpuri.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Brahmpuri</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/meerut-central.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Meerut Central</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/bhaisali.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Bhaisali</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/begumpul.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Begumpul</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/mes-colony.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">MES Colony</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/daurli.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Daurli</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/meerut-north.html" class="mgi-stn meerut-metro" role="listitem"><div class="dot"></div><span class="sname">Meerut North</span></a>
+              <div class="mgi-conn green"></div>
+              <a href="/namo-bharat/stations/modipuram.html" class="mgi-stn" role="listitem"><div class="dot"></div><span class="sname">Modipuram</span></a>
+            </div>
+          </div>
+          <div class="mgi-map-legend">
+            <span><i class="mgi-dot-red"></i> Namo Bharat RRTS stops</span>
+            <span><i class="mgi-dot-green"></i> Meerut Metro local stops</span>
+            <span style="color:#C0392B;font-weight:700">● You are here: Anand Vihar</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. SAFETY TIPS -->
+      <section aria-label="Safety tips">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Safety Tips</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-safety-grid">
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#FCEBEB"><i class="ti ti-alert-triangle" aria-hidden="true" style="color:#A32D2D"></i></div>
+            <div class="mgi-safety-text"><h4>Mind the gap</h4><p>Step carefully while boarding. Stand behind the yellow line until the train fully stops.</p></div>
+          </div>
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#E6F1FB"><i class="ti ti-briefcase" aria-hidden="true" style="color:#185FA5"></i></div>
+            <div class="mgi-safety-text"><h4>Watch your belongings</h4><p>Keep bags in front of you during peak hours. Report unattended luggage immediately.</p></div>
+          </div>
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#FAEEDA"><i class="ti ti-ban" aria-hidden="true" style="color:#854F0B"></i></div>
+            <div class="mgi-safety-text"><h4>No eating or drinking</h4><p>Consuming food or beverages inside the train is prohibited and carries a fine.</p></div>
+          </div>
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#EAF3DE"><i class="ti ti-heart-handshake" aria-hidden="true" style="color:#3B6D11"></i></div>
+            <div class="mgi-safety-text"><h4>Priority seating</h4><p>Seats near doors are reserved for elderly, pregnant, and Divyangjan passengers.</p></div>
+          </div>
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#FAEEDA"><i class="ti ti-phone-call" aria-hidden="true" style="color:#854F0B"></i></div>
+            <div class="mgi-safety-text"><h4>Emergency helpline</h4><p>Use the Talk-Back button in the coach or call NCRTC helpline <a href="tel:18002090200" style="color:#854F0B;font-weight:700">1800-209-0200</a>. Station Control Room: <a href="tel:9289928746" style="color:#854F0B;font-weight:700">9289928746</a>.</p></div>
+          </div>
+          <div class="mgi-card mgi-safety-card">
+            <div class="mgi-icon-wrap" style="background:#FCEBEB"><i class="ti ti-camera-off" aria-hidden="true" style="color:#A32D2D"></i></div>
+            <div class="mgi-safety-text"><h4>No photography</h4><p>Photography inside trains, platforms, or restricted areas is strictly prohibited.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. ECO IMPACT -->
+      <section aria-label="Environmental impact">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Taking Namo Bharat means</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-eco-grid">
+          <div class="mgi-card mgi-eco-card">
+            <div class="mgi-eco-iwrap"><i class="ti ti-leaf" aria-hidden="true"></i></div>
+            <span class="mgi-eco-num">8.3</span>
+            <span class="mgi-eco-unit">kg CO₂ saved</span>
+            <span class="mgi-eco-desc">vs. driving Delhi–Meerut by private car</span>
+          </div>
+          <div class="mgi-card mgi-eco-card">
+            <div class="mgi-eco-iwrap"><i class="ti ti-flame-off" aria-hidden="true"></i></div>
+            <span class="mgi-eco-num">3.8</span>
+            <span class="mgi-eco-unit">litres fuel saved</span>
+            <span class="mgi-eco-desc">that would have burned in Delhi–Meerut traffic</span>
+          </div>
+          <div class="mgi-card mgi-eco-card">
+            <div class="mgi-eco-iwrap"><i class="ti ti-road-off" aria-hidden="true"></i></div>
+            <span class="mgi-eco-num">~350</span>
+            <span class="mgi-eco-unit">cars off the road</span>
+            <span class="mgi-eco-desc">every Namo Bharat coach removes ~350 cars per trip</span>
+          </div>
+          <div class="mgi-card mgi-eco-card">
+            <div class="mgi-eco-iwrap"><i class="ti ti-solar-panel" aria-hidden="true"></i></div>
+            <span class="mgi-eco-num">30%</span>
+            <span class="mgi-eco-unit">solar powered</span>
+            <span class="mgi-eco-desc">NCRTC's energy mix includes renewable solar generation</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. FAQ — Anand Vihar Specific -->
+      <section aria-label="Frequently asked questions">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Frequently Asked Questions</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-card mgi-faq-wrap">
+          <div class="mgi-faq-item">
+            <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>How do I get from Anand Vihar Namo Bharat to the Delhi Metro, ISBT, and Railway Station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
+            <div class="mgi-faq-a">Use <strong>Gate 3</strong>, which connects via a Foot Over Bridge (FOB) directly to the DMRC Blue and Pink Line interchange and Anand Vihar ISBT. Use <strong>Gate 2</strong> for Anand Vihar Terminal Railway Station and <strong>Gate 1</strong> for Chaudhary Charan Singh Marg.</div>
+          </div>
+          <div class="mgi-faq-item">
+            <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>What is the first and last train timing at Anand Vihar Namo Bharat station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
+            <div class="mgi-faq-a">Towards Modipuram (Platform 1), the first train departs at <strong>06:11 AM</strong> on weekdays (08:11 AM on Sundays) and the last train departs at <strong>10:11 PM</strong>. Towards Sarai Kale Khan (Platform 2), the first train is at <strong>06:13 AM</strong> (08:23 AM Sunday) and the last train is at <strong>10:54 PM</strong>.</div>
+          </div>
+          <div class="mgi-faq-item">
+            <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>Is parking available at Anand Vihar RRTS station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
+            <div class="mgi-faq-a">Yes, dedicated paid parking is available outside Gate 1 with capacity for 20 four-wheelers and 105 two-wheelers, plus bicycle and helmet storage. Pick-up and drop-off up to 10 minutes is free (₹0).</div>
+          </div>
+          <div class="mgi-faq-item">
+            <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>Which platform should I board at Anand Vihar for Meerut vs Delhi?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
+            <div class="mgi-faq-a">Board <strong>Platform 1</strong> for trains towards Ghaziabad, Meerut South, Begumpul, and Modipuram. Board <strong>Platform 2</strong> for trains towards New Ashok Nagar and Sarai Kale Khan. Premium Lounges are located at the Meerut end of both platforms.</div>
+          </div>
+          <div class="mgi-faq-item">
+            <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>What passenger facilities are available inside Anand Vihar station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
+            <div class="mgi-faq-a">Anand Vihar features Washrooms, Drinking Water, First Aid, Food Stalls, Divyangjan-friendly lifts and escalators, Premium Lounges on both platforms, and a Station Control Room (9289928746) for Lost &amp; Found assistance.</div>
+          </div>
+        </div>
+      </section>
+
     </div>
   </div>
-
-
-</div>
-
-  <div class="mgi-sections">
- 
-  <!-- 1. STATION AMENITIES -->
-  <section aria-label="Station amenities">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Station Amenities</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-fac-grid">
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-gender-bigender" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">Washrooms</span>
-        <span class="mgi-badge mgi-b-green">Available</span>
-      </div>
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-droplet" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">Drinking Water</span>
-        <span class="mgi-badge mgi-b-green">Available</span>
-      </div>
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-first-aid-kit" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">First Aid</span>
-        <span class="mgi-badge mgi-b-green">Available</span>
-      </div>
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-wheelchair" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">Divyangjan Friendly</span>
-        <span class="mgi-badge mgi-b-green">Available</span>
-      </div>
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-armchair" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">Premium Lounge</span>
-        <span class="mgi-badge mgi-b-blue">Both Platforms</span>
-      </div>
-      <div class="mgi-card mgi-fac-card">
-        <div class="mgi-icon-wrap"><i class="ti ti-building-community" aria-hidden="true"></i></div>
-        <span class="mgi-fac-label">Lost &amp; Found</span>
-        <span class="mgi-badge mgi-b-gray">Control Room</span>
-      </div>
-    </div>
-  </section>
-  
-  <!-- 2. PARKING -->
-  <section aria-label="Parking charges">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Parking Charges</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-park-grid">
-      <div class="mgi-card mgi-park-card">
-        <h3>Four Wheeler Cars/SUV</h3>
-        <div class="mgi-park-sub">Day Charges</div>
-        <table class="mgi-park-table" aria-label="Four wheeler day charges">
-          <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
-          <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 50/-</td></tr>
-          <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 80/-</td></tr>
-          <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 90/-</td></tr>
-          <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 100/-</td></tr>
-        </table>
-        <div class="mgi-park-sub">Night Charges</div>
-        <table class="mgi-park-table" aria-label="Four wheeler night charges">
-          <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 200/-</td></tr>
-        </table>
-        <div class="mgi-park-sub">Monthly Charges</div>
-        <table class="mgi-park-table" aria-label="Four wheeler monthly charges">
-          <tr><td>Monthly Charges Tariff A (5:00am to 11:00pm)</td><td>₹ 2000/-</td></tr>
-          <tr><td>Monthly Charges for Tariff B: Available 24/7</td><td>₹ 3000/-</td></tr>
-        </table>
-      </div>
-      <div class="mgi-card mgi-park-card">
-        <h3>Two Wheelers</h3>
-        <div class="mgi-park-sub">Day Charges</div>
-        <table class="mgi-park-table" aria-label="Two wheeler day charges">
-          <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
-          <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 20/-</td></tr>
-          <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 30/-</td></tr>
-          <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 40/-</td></tr>
-          <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 50/-</td></tr>
-        </table>
-        <div class="mgi-park-sub">Night Charges</div>
-        <table class="mgi-park-table" aria-label="Two wheeler night charges">
-          <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 60/-</td></tr>
-        </table>
-        <div class="mgi-park-sub">Monthly Charges</div>
-        <table class="mgi-park-table" aria-label="Two wheeler monthly charges">
-          <tr><td>Monthly Charges Tariff A (5:00am to 11:00pm)</td><td>₹ 600/-</td></tr>
-          <tr><td>Monthly Charges for Tariff B: Available 24/7</td><td>₹ 1000/-</td></tr>
-        </table>
-      </div>
-      <div class="mgi-card mgi-park-card">
-        <h3>Helmet Charges</h3>
-        <table class="mgi-park-table" aria-label="Helmet charges">
-          <tr><td>Helmet charges for 0 up to 12 hours (per helmet)</td><td>₹ 5/-</td></tr>
-          <tr><td>Helmet charges beyond 12 hours up to 24 hours (per helmet)</td><td>₹ 10/-</td></tr>
-        </table>
-      </div>
-      <div class="mgi-card mgi-park-card">
-        <h3>Bicycle Charges</h3>
-        <div class="mgi-park-sub">Day Charges</div>
-        <table class="mgi-park-table" aria-label="Bicycle day charges">
-          <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ 0/-</td></tr>
-          <tr><td>Beyond 10 min up-to 6 Hours</td><td>₹ 5/-</td></tr>
-          <tr><td>Beyond 6 Hours up-to 12 Hours</td><td>₹ 5/-</td></tr>
-          <tr><td>Beyond 12 hours up to 16 hours</td><td>₹ 10/-</td></tr>
-          <tr><td>Beyond 16 hrs. up-to operations of Namo Bharat Station</td><td>₹ 10/-</td></tr>
-        </table>
-        <div class="mgi-park-sub">Night Charges</div>
-        <table class="mgi-park-table" aria-label="Bicycle night charges">
-          <tr><td>Night Parking: Available during non-operational hours of Namo Bharat Trains (00:00 Hours - 05:00 Hours)</td><td>₹ 20/-</td></tr>
-        </table>
-      </div>
-    </div>
-  </section>
-  
-  <!-- 3. EXIT GATES -->
-  <section aria-label="Exit gates">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Exit Gates — Anand Vihar Station</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-exit-grid">
-      <div class="mgi-card mgi-exit-card">
-        <div class="mgi-exit-hd">
-          <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
-          <span class="mgi-exit-name">Gate 1</span>
-        </div>
-        <span class="mgi-exit-sub">Chaudhary Charan Singh Marg</span>
-        <div class="mgi-exit-tags">
-          <span class="mgi-badge mgi-b-green">Open</span>
-          <span class="mgi-badge mgi-b-blue">Lift</span>
-          <span class="mgi-badge mgi-b-gray">Escalator</span>
-        </div>
-      </div>
-      <div class="mgi-card mgi-exit-card">
-        <div class="mgi-exit-hd">
-          <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
-          <span class="mgi-exit-name">Gate 2</span>
-        </div>
-        <span class="mgi-exit-sub">Anand Vihar Terminal<br>Railway Station side</span>
-        <div class="mgi-exit-tags">
-          <span class="mgi-badge mgi-b-green">Open</span>
-          <span class="mgi-badge mgi-b-blue">Lift</span>
-          <span class="mgi-badge mgi-b-gray">Escalator</span>
-        </div>
-      </div>
-      <div class="mgi-card mgi-exit-card">
-        <div class="mgi-exit-hd">
-          <div class="mgi-exit-icon"><i class="ti ti-door-exit" aria-hidden="true"></i></div>
-          <span class="mgi-exit-name">Gate 3</span>
-        </div>
-        <span class="mgi-exit-sub">FOB to DMRC Blue/Pink Line<br>&amp; Anand Vihar ISBT</span>
-        <div class="mgi-exit-tags">
-          <span class="mgi-badge mgi-b-green">Open</span>
-          <span class="mgi-badge mgi-b-blue">Interchange</span>
-        </div>
-      </div>
-    </div>
-  </section>
- 
-  <!-- 4. PEAK HOURS -->
-  <section aria-label="Peak traveling hours">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Peak Traveling Hours</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-peak-grid">
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">6:00 – 7:00 AM</span>
-        <span class="mgi-peak-lbl">Early morning</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:35%"></div></div>
-        <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Low crowd</span>
-      </div>
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">7:00 – 9:30 AM</span>
-        <span class="mgi-peak-lbl">Morning rush</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill" style="width:95%"></div></div>
-        <span class="mgi-badge mgi-b-red" style="width:fit-content;margin-top:4px">Very crowded</span>
-      </div>
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">9:30 AM – 4:30 PM</span>
-        <span class="mgi-peak-lbl">Off-peak midday</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:30%"></div></div>
-        <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Comfortable</span>
-      </div>
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">4:30 – 7:00 PM</span>
-        <span class="mgi-peak-lbl">Evening rush</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill" style="width:90%"></div></div>
-        <span class="mgi-badge mgi-b-red" style="width:fit-content;margin-top:4px">Very crowded</span>
-      </div>
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">7:00 – 9:00 PM</span>
-        <span class="mgi-peak-lbl">Post-rush taper</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill amber" style="width:55%"></div></div>
-        <span class="mgi-badge mgi-b-amber" style="width:fit-content;margin-top:4px">Moderate</span>
-      </div>
-      <div class="mgi-card mgi-peak-card">
-        <span class="mgi-peak-time">After 9:00 PM</span>
-        <span class="mgi-peak-lbl">Late night</span>
-        <div class="mgi-peak-bar"><div class="mgi-peak-fill green" style="width:18%"></div></div>
-        <span class="mgi-badge mgi-b-green" style="width:fit-content;margin-top:4px">Sparse</span>
-      </div>
-    </div>
-  </section>
- 
-  <!-- 5. ROUTE MAP — Anand Vihar marked as current (YOU ARE HERE) -->
-  <section aria-label="Namo Bharat RRTS route map">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Route Map — Namo Bharat RRTS</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-card mgi-map-outer">
-      <div class="mgi-map-scroll">
-        <div class="mgi-map-track" role="list">
- 
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Sarai Kale Khan</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">New Ashok Nagar</span>
-          </div>
-          <div class="mgi-conn"></div>
- 
-          <!-- YOU ARE HERE -->
-          <div class="mgi-stn current" role="listitem">
-            <span class="mgi-you">YOU ARE HERE</span>
-            <div class="dot" style="border-color:#C0392B;background:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#C0392B;text-align:center;max-width:72px;line-height:1.3">Anand Vihar</span>
-          </div>
-          <div class="mgi-conn"></div>
- 
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Sahibabad</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Ghaziabad</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Guldhar</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Duhai</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Murad Nagar</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Modi Nagar South</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Modi Nagar North</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Meerut South</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Partapur</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Rithani</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Shatabdi Nagar</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Brahampuri</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Meerut Central</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Bhaisali</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Begumpul</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">MES Colony</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Daurli</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Meerut North</span>
-          </div>
-          <div class="mgi-conn"></div>
-          <div class="mgi-stn" role="listitem">
-            <div class="dot" style="border-color:#C0392B"></div>
-            <span class="sname" style="font-size:10.5px;font-weight:600;color:#666;text-align:center;max-width:72px;line-height:1.3">Modipuram</span>
-          </div>
- 
-        </div>
-      </div>
-      <div class="mgi-map-legend">
-        <span><i class="mgi-dot-red"></i> All corridor stations</span>
-        <span style="color:#C0392B;font-weight:700">● You are here: Anand Vihar</span>
-      </div>
-    </div>
-  </section>
- 
-  <!-- 6. SAFETY TIPS -->
-  <section aria-label="Safety tips">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Safety Tips</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-safety-grid">
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#FCEBEB"><i class="ti ti-alert-triangle" aria-hidden="true" style="color:#A32D2D"></i></div>
-        <div class="mgi-safety-text"><h4>Mind the gap</h4><p>Step carefully while boarding. Stand behind the yellow line until the train fully stops.</p></div>
-      </div>
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#E6F1FB"><i class="ti ti-briefcase" aria-hidden="true" style="color:#185FA5"></i></div>
-        <div class="mgi-safety-text"><h4>Watch your belongings</h4><p>Keep bags in front of you during peak hours. Report unattended luggage immediately.</p></div>
-      </div>
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#FAEEDA"><i class="ti ti-ban" aria-hidden="true" style="color:#854F0B"></i></div>
-        <div class="mgi-safety-text"><h4>No eating or drinking</h4><p>Consuming food or beverages inside the train is prohibited and carries a fine.</p></div>
-      </div>
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#EAF3DE"><i class="ti ti-heart-handshake" aria-hidden="true" style="color:#3B6D11"></i></div>
-        <div class="mgi-safety-text"><h4>Priority seating</h4><p>Seats near doors are reserved for elderly, pregnant, and Divyangjan passengers.</p></div>
-      </div>
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#FAEEDA"><i class="ti ti-phone-call" aria-hidden="true" style="color:#854F0B"></i></div>
-        <div class="mgi-safety-text"><h4>Emergency helpline</h4><p>Use the Talk-Back button in the coach or call NCRTC helpline 1800-209-0200. Station Control Room: 9289928746.</p></div>
-      </div>
-      <div class="mgi-card mgi-safety-card">
-        <div class="mgi-icon-wrap" style="background:#FCEBEB"><i class="ti ti-camera-off" aria-hidden="true" style="color:#A32D2D"></i></div>
-        <div class="mgi-safety-text"><h4>No photography</h4><p>Photography inside trains, platforms, or restricted areas is strictly prohibited.</p></div>
-      </div>
-    </div>
-  </section>
- 
-  <!-- 7. ECO IMPACT -->
-  <section aria-label="Environmental impact">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Taking Namo Bharat means</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-eco-grid">
-      <div class="mgi-card mgi-eco-card">
-        <div class="mgi-eco-iwrap"><i class="ti ti-leaf" aria-hidden="true"></i></div>
-        <span class="mgi-eco-num">8.3</span>
-        <span class="mgi-eco-unit">kg CO₂ saved</span>
-        <span class="mgi-eco-desc">vs. driving Delhi–Meerut by private car</span>
-      </div>
-      <div class="mgi-card mgi-eco-card">
-        <div class="mgi-eco-iwrap"><i class="ti ti-flame-off" aria-hidden="true"></i></div>
-        <span class="mgi-eco-num">3.8</span>
-        <span class="mgi-eco-unit">litres fuel saved</span>
-        <span class="mgi-eco-desc">that would have burned in Delhi–Meerut traffic</span>
-      </div>
-      <div class="mgi-card mgi-eco-card">
-        <div class="mgi-eco-iwrap"><i class="ti ti-road-off" aria-hidden="true"></i></div>
-        <span class="mgi-eco-num">~350</span>
-        <span class="mgi-eco-unit">cars off the road</span>
-        <span class="mgi-eco-desc">every Namo Bharat coach removes ~350 cars per trip</span>
-      </div>
-      <div class="mgi-card mgi-eco-card">
-        <div class="mgi-eco-iwrap"><i class="ti ti-solar-panel" aria-hidden="true"></i></div>
-        <span class="mgi-eco-num">30%</span>
-        <span class="mgi-eco-unit">solar powered</span>
-        <span class="mgi-eco-desc">NCRTC's energy mix includes renewable solar generation</span>
-      </div>
-    </div>
-  </section>
- 
-  <!-- 8. FAQ — Anand Vihar specific -->
-  <section aria-label="Frequently asked questions">
-    <div class="mgi-sec-head">
-      <div class="mgi-sec-line"></div>
-      <h2 class="mgi-sec-title">Frequently Asked Questions</h2>
-      <div class="mgi-sec-line"></div>
-    </div>
-    <div class="mgi-card mgi-faq-wrap">
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>How do I get from Anand Vihar Namo Bharat to the Delhi Metro?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">Use Gate 3, which connects via a Foot Over Bridge (FOB) directly to the DMRC interchange and Anand Vihar ISBT. This gives you access to the Blue Line and Pink Line metro services.</div>
-      </div>
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>Is Anand Vihar an underground or elevated station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">Anand Vihar is an underground Namo Bharat station (Station A02) on the Delhi–Ghaziabad–Meerut RRTS corridor.</div>
-      </div>
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>What are the parking charges at Anand Vihar Namo Bharat?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">Four-wheelers: up to 6 hrs ₹50, up to 12 hrs ₹80, up to 16 hrs ₹90, full day ₹100, night (12AM–5AM) ₹200. Monthly Tariff A (5AM–11PM) ₹2000, Tariff B (24/7) ₹3000. Two-wheelers follow the same slab.</div>
-      </div>
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>Which buses connect to Anand Vihar Namo Bharat station?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">Route D 035 (Anand Vihar ISBT to Ashok Nagar Border, every 20 min) and Route D 039 (Anand Vihar ISBT to Ashok Nagar Namo Bharat Station, every 20 min) serve the station.</div>
-      </div>
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>What payment methods are accepted at Namo Bharat stations?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">You can pay using the Namo Bharat app, NCMC (National Common Mobility Card), UPI, or purchase a single-journey token at the station counter. Cash is accepted at the counter.</div>
-      </div>
-      <div class="mgi-faq-item">
-        <button class="mgi-faq-q" aria-expanded="false" data-mgi-faq>Is there a premium coach on Namo Bharat?<i class="ti ti-chevron-down mgi-chev" aria-hidden="true"></i></button>
-        <div class="mgi-faq-a">Yes. A Premium Lounge is available on both Platform 1 (Meerut-bound) and Platform 2 (Delhi-bound) at the Meerut end. Premium coaches offer wider seats, extra legroom, and dedicated luggage space.</div>
-      </div>
-    </div>
-  </section>
-
-<!-- STATION_ROUTE_MATRIX_START -->
-  <section class="station-route-matrix" style="margin-bottom:36px">
-    <div class="sec-eye">Route Matrix</div>
-    <h3 class="sec-head">Popular Routes from Anand Vihar</h3>
-    <p style="color:var(--muted);font-size:.88rem;margin:0 0 16px">Namo Bharat and Meerut Metro route guides linked to this station hub. 22 route guides start here and 21 more end here.</p>
-    <div class="popular-routes-grid pr-grid" style="--gc:#0f766e">
-      <a href="/routes/anand-vihar-to-begumpul.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Begumpul</span></div><div class="pr-card-meta"><span>Anand Vihar to Begumpul Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-bhaisali.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Bhaisali Bus Adda</span></div><div class="pr-card-meta"><span>Anand Vihar to Bhaisali Bus Adda Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-brahampuri.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Brahampuri</span></div><div class="pr-card-meta"><span>Anand Vihar to Brahampuri Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-brahmpuri.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Brahampuri</span></div><div class="pr-card-meta"><span>Anand Vihar to Brahampuri Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-daurli.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Daurli</span></div><div class="pr-card-meta"><span>Anand Vihar to Daurli Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-duhai.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Duhai</span></div><div class="pr-card-meta"><span>Anand Vihar to Duhai Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-ghaziabad.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Ghaziabad</span></div><div class="pr-card-meta"><span>Anand Vihar to Ghaziabad Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-guldhar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Guldhar</span></div><div class="pr-card-meta"><span>Anand Vihar to Guldhar Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-meerut-central.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Meerut Central</span></div><div class="pr-card-meta"><span>Anand Vihar to Meerut Central Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-meerut-north.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Meerut North</span></div><div class="pr-card-meta"><span>Anand Vihar to Meerut North Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-meerut-south.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Meerut South</span></div><div class="pr-card-meta"><span>Anand Vihar to Meerut South Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-mes-colony.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">MES Colony</span></div><div class="pr-card-meta"><span>Anand Vihar to MES Colony Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-modinagar-north.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Modi Nagar North</span></div><div class="pr-card-meta"><span>Anand Vihar to Modi Nagar North Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-modinagar-south.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Modi Nagar South</span></div><div class="pr-card-meta"><span>Anand Vihar to Modi Nagar South Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-modipuram.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Modipuram</span></div><div class="pr-card-meta"><span>Anand Vihar to Modipuram Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-muradnagar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Murad Nagar</span></div><div class="pr-card-meta"><span>Anand Vihar to Murad Nagar Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-new-ashok-nagar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">New Ashok Nagar</span></div><div class="pr-card-meta"><span>Anand Vihar to New Ashok Nagar Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-partapur.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Partapur</span></div><div class="pr-card-meta"><span>Anand Vihar to Partapur Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-rithani.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Rithani</span></div><div class="pr-card-meta"><span>Anand Vihar to Rithani Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-sahibabad.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Sahibabad</span></div><div class="pr-card-meta"><span>Anand Vihar to Sahibabad Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-sarai-kale-khan.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Sarai Kale Khan</span></div><div class="pr-card-meta"><span>Anand Vihar to Sarai Kale Khan Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/anand-vihar-to-shatabdi-nagar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Anand Vihar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Shatabdi Nagar</span></div><div class="pr-card-meta"><span>Anand Vihar to Shatabdi Nagar Route Guide</span><span>Starts here</span></div></a>
-      <a href="/routes/begumpul-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Begumpul</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Begumpul to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/bhaisali-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Bhaisali Bus Adda</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Bhaisali Bus Adda to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/brahmpuri-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Brahampuri</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Brahampuri to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/daurli-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Daurli</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Daurli to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/duhai-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Duhai</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Duhai to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/ghaziabad-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Ghaziabad</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Ghaziabad to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/guldhar-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Guldhar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Guldhar to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/meerut-central-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Meerut Central</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Meerut Central to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/meerut-north-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Meerut North</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Meerut North to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/meerut-south-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Meerut South</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Meerut South to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/mes-colony-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">MES Colony</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>MES Colony to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/modinagar-north-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Modi Nagar North</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Modi Nagar North to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/modinagar-south-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Modi Nagar South</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Modi Nagar South to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/modipuram-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Modipuram</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Modipuram to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/muradnagar-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Murad Nagar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Murad Nagar to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/new-ashok-nagar-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">New Ashok Nagar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>New Ashok Nagar to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/partapur-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Partapur</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Partapur to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/rithani-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Rithani</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Rithani to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/sahibabad-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Sahibabad</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Sahibabad to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/sarai-kale-khan-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Sarai Kale Khan</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Sarai Kale Khan to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-      <a href="/routes/shatabdi-nagar-to-anand-vihar.html" class="pr-card" style="--gc:#0f766e"><div class="pr-card-route"><span class="pr-card-from">Shatabdi Nagar</span><span class="pr-card-arrow">→</span><span class="pr-card-to">Anand Vihar</span></div><div class="pr-card-meta"><span>Shatabdi Nagar to Anand Vihar Route Guide</span><span>Ends here</span></div></a>
-    </div>
-  </section>
-<!-- STATION_ROUTE_MATRIX_END -->
-
-</div><!-- end .mgi-sections -->
-
-<section id="global-search-section" style="margin:28px 0 36px">
-  <div class="sec-eye">Route Planner</div>
-  <h2 class="sec-head" style="margin-bottom:10px">Plan a Route</h2>
-  <p style="color:var(--muted);font-size:.88rem;margin:0 0 14px">Search any two stations to open the route planner with the correct city dataset.</p>
-  <div class="sc">
-    <div class="fd">
-      <label class="fl" for="global-src-search">From</label>
-      <div class="ac-wrap">
-        <input type="text" id="global-src-search" class="ac-input" placeholder="Search station…" autocomplete="off" spellcheck="false" aria-label="Source station">
-        <input type="hidden" id="global-src">
-        <ul class="ac-list" id="global-src-list" hidden></ul>
-      </div>
-    </div>
-
-    <div class="swap-row">
-      <button class="swap" id="global-swap-btn" title="Swap stations" aria-label="Swap stations" type="button">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 16l-4-4 4-4M17 8l4 4-4 4M3 12h18"/></svg>
-      </button>
-    </div>
-
-    <div class="fd">
-      <label class="fl" for="global-dst-search">To</label>
-      <div class="ac-wrap">
-        <input type="text" id="global-dst-search" class="ac-input" placeholder="Search station…" autocomplete="off" spellcheck="false" aria-label="Destination station">
-        <input type="hidden" id="global-dst">
-        <ul class="ac-list" id="global-dst-list" hidden></ul>
-      </div>
-    </div>
-
-    <button class="btn-find" id="global-find-btn" type="button"><span class="btn-label">Find Route</span></button>
-  </div>
-</section>
 </main>
 
-<!-- Namo Bharat Master Guide Banner -->
-<section class="mgi-guide-banner" style="margin: 3rem 0 2rem; padding: 1.5rem; background: linear-gradient(135deg, #FDF0EC 0%, #FFFFFF 100%); border: 1px solid #EDE9E3; border-left: 4px solid #C84B31; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-  <div style="display: flex; flex-direction: column; gap: 0.75rem; align-items: flex-start;">
-    <div style="display: flex; align-items: center; gap: 8px;">
-      <span style="font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; background: #C84B31; color: #FFFFFF; padding: 2px 8px; border-radius: 4px;">Essential Read</span>
-      <span style="font-size: 0.85rem; color: #666666; font-weight: 500;">Namo Bharat RRTS Network</span>
-    </div>
-    <h3 style="margin: 0; font-size: 1.1rem; font-weight: 700; color: #1A1A1A; line-height: 1.4;">
-      Planning a journey across the Delhi–Meerut RRTS corridor?
-    </h3>
-    <p style="margin: 0; font-size: 0.9rem; color: #555555; line-height: 1.5;">
-      Read our detailed <a href="https://metroguideindia.com/blog/namo-bharat-rrts-guide-2026-routes-stations-timings-fare-complete-travel-guide.html" style="color: #C84B31; font-weight: 600; text-decoration: underline;" title="Complete Namo Bharat RRTS Travel Guide 2026">Complete Namo Bharat RRTS Travel Guide (2026)</a> for in-depth insights on system rules, premium vs standard coaches, card recharges, and full corridor maps.
-    </p>
-  </div>
-</section>
-<!-- End Namo Bharat Master Guide Banner -->
-
 <footer>
-  <div class="wrap">
-    <div class="foot-logo">🚇 MetroGuideIndia</div>
-    <p class="foot-desc">MetroGuideIndia route planner for Namo Bharat, Delhi Metro, and Bengaluru Metro.</p>
+  <div class="wrap" style="padding-top:0;padding-bottom:0">
+    <div class="foot-logo">🚄 MetroGuideIndia</div>
+    <p class="foot-desc">Delhi–Meerut Namo Bharat RRTS and Meerut Metro route planner &amp; station guide.</p>
     <div class="foot-links">
       <a href="/">Home</a><span>·</span>
       <a href="/namo-bharat/">Namo Bharat</a><span>·</span>
-      <a href="/delhi-metro/">Delhi Metro</a><span>·</span>
-      <a href="/bengaluru-metro/">Bengaluru Metro</a><span>·</span>
       <a href="/blog">Blog</a><span>·</span>
       <a href="/stations">Stations</a><span>·</span>
+      <a href="/timings">Timings</a><span>·</span>
+      <a href="/fares">Fares</a><span>·</span>
       <a href="/about.html">About</a><span>·</span>
       <a href="/contact.html">Contact</a><span>·</span>
       <a href="/privacy.html">Privacy Policy</a><span>·</span>
       <a href="/terms.html">Terms</a><span>·</span>
       <a href="/disclaimer.html">Disclaimer</a>
     </div>
-    <div class="foot-copy">© 2026 MetroGuideIndia. Independent Transit Resource. Not affiliated with NCRTC, DMRC, or BMRCL.</div>
+    <div class="foot-copy">© 2026 MetroGuideIndia. Not affiliated with NCRTC.</div>
   </div>
 </footer>
+
 <script src="/js/dataLoader.js?v=20260410"></script>
 <script src="/js/stationPagePlanner.js?v=20260410"></script>
-
 <script src="/js/globalSearchBar.js?v=20260410"></script>
+
 <script>
   (function () {
+    // 1. FAQ Accordion
     document.querySelectorAll('[data-mgi-faq]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var isOpen = btn.getAttribute('aria-expanded') === 'true';
@@ -959,8 +1884,51 @@
         }
       });
     });
+
+    // 2. Popular Routes Corridor Filter & Search
+    var filterChips = document.querySelectorAll('.filter-chip');
+    var routeCards = document.querySelectorAll('#popular-routes-grid .pr-card');
+    var searchInput = document.getElementById('popular-route-filter-input');
+    var activeFilter = 'all';
+
+    function applyRouteFilters() {
+      var q = (searchInput ? searchInput.value : '').toLowerCase().trim();
+      routeCards.forEach(function (card) {
+        var corridor = card.getAttribute('data-corridor');
+        var text = card.textContent.toLowerCase();
+        var matchCorridor = (activeFilter === 'all') || (corridor === activeFilter);
+        var matchQuery = !q || text.indexOf(q) !== -1;
+        card.style.display = (matchCorridor && matchQuery) ? 'flex' : 'none';
+      });
+    }
+
+    filterChips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        filterChips.forEach(function (c) { c.classList.remove('active'); });
+        this.classList.add('active');
+        activeFilter = this.getAttribute('data-filter');
+        applyRouteFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyRouteFilters);
+    }
+
+    // 3. Swap Button Fallback
+    var swapBtn = document.getElementById('global-swap-btn');
+    if (swapBtn) {
+      swapBtn.addEventListener('click', function () {
+        var src = document.getElementById('global-src-search');
+        var dst = document.getElementById('global-dst-search');
+        if (src && dst) {
+          var tmp = src.value;
+          src.value = dst.value;
+          dst.value = tmp;
+        }
+      });
+    }
   })();
 </script>
-  
 </body>
 </html>
