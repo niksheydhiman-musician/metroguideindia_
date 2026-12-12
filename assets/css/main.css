@@ -74,6 +74,30 @@
   --corridor-delhi-blue-tint: #EDF3FF;
   --corridor-delhi-blue-ink: #173B7A;
 
+  --corridor-delhi-red: #D32F2F;
+  --corridor-delhi-red-tint: #FDECEC;
+  --corridor-delhi-red-ink: #9B1C1C;
+
+  --corridor-delhi-green: #1E7E45;
+  --corridor-delhi-green-tint: #E8F5ED;
+  --corridor-delhi-green-ink: #145A31;
+
+  --corridor-delhi-violet: #6D28D9;
+  --corridor-delhi-violet-tint: #F3EEFD;
+  --corridor-delhi-violet-ink: #4C1D95;
+
+  --corridor-delhi-magenta: #B01C78;
+  --corridor-delhi-magenta-tint: #FCEBF5;
+  --corridor-delhi-magenta-ink: #821157;
+
+  --corridor-delhi-grey: #64748B;
+  --corridor-delhi-grey-tint: #F1F5F9;
+  --corridor-delhi-grey-ink: #334155;
+
+  --corridor-delhi-orange: #D96B0C;
+  --corridor-delhi-orange-tint: #FEF3E8;
+  --corridor-delhi-orange-ink: #8F4200;
+
   --corridor-gurugram-rapid: #004B87;
   --corridor-gurugram-rapid-tint: #EAF2F8;
   --corridor-gurugram-rapid-ink: #003A6B;
@@ -184,6 +208,36 @@
   --line-color: var(--corridor-delhi-blue);
   --line-tint: var(--corridor-delhi-blue-tint);
   --line-ink: var(--corridor-delhi-blue-ink);
+}
+[data-line="red"], .line--delhi-red {
+  --line-color: var(--corridor-delhi-red);
+  --line-tint: var(--corridor-delhi-red-tint);
+  --line-ink: var(--corridor-delhi-red-ink);
+}
+[data-line="green"], .line--delhi-green {
+  --line-color: var(--corridor-delhi-green);
+  --line-tint: var(--corridor-delhi-green-tint);
+  --line-ink: var(--corridor-delhi-green-ink);
+}
+[data-line="violet"], .line--delhi-violet {
+  --line-color: var(--corridor-delhi-violet);
+  --line-tint: var(--corridor-delhi-violet-tint);
+  --line-ink: var(--corridor-delhi-violet-ink);
+}
+[data-line="magenta"], .line--delhi-magenta {
+  --line-color: var(--corridor-delhi-magenta);
+  --line-tint: var(--corridor-delhi-magenta-tint);
+  --line-ink: var(--corridor-delhi-magenta-ink);
+}
+[data-line="grey"], .line--delhi-grey {
+  --line-color: var(--corridor-delhi-grey);
+  --line-tint: var(--corridor-delhi-grey-tint);
+  --line-ink: var(--corridor-delhi-grey-ink);
+}
+[data-line="airport"], .line--delhi-orange {
+  --line-color: var(--corridor-delhi-orange);
+  --line-tint: var(--corridor-delhi-orange-tint);
+  --line-ink: var(--corridor-delhi-orange-ink);
 }
 [data-line="rapid"], .line--gurugram-rapid {
   --line-color: var(--corridor-gurugram-rapid);
@@ -2358,12 +2412,367 @@ footer .wrap {
   }
 }
 .station-route-planner .sc {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
 }
 @media (max-width: 768px) {
   .station-route-planner .sc {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+/* ==========================================================================
+   Delhi Metro Station Pages (Phase 2 Unified Components)
+   ========================================================================== */
+.st-hero {
+  margin-bottom: var(--space-6);
+}
+
+.st-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.st-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.st-planner-wrap {
+  margin-top: var(--space-4);
+}
+
+.st-planner-error {
+  margin-top: var(--space-3);
+}
+.st-planner-error[hidden],
+.mgi-alert[hidden] {
+  display: none;
+}
+
+.st-planner-result {
+  margin-top: var(--space-5);
+}
+
+.st-planner-summary {
+  margin-bottom: var(--space-4);
+}
+
+.st-planner-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 44px;
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--mgi-text);
+  cursor: pointer;
+  list-style: none;
+}
+.st-planner-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.st-lead {
+  font-size: var(--fs-sm);
+  color: var(--mgi-text-secondary);
+  margin: 0 0 var(--space-4);
+  max-width: var(--container-prose);
+}
+
+.st-corridors {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.st-corridor-bar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--line-tint);
+  border: 1px solid var(--mgi-border);
+  border-left: 4px solid var(--line-color);
+}
+
+@media (max-width: 640px) {
+  .st-corridor-bar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.st-neighbor-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--mgi-surface);
+  border: 1px solid var(--mgi-border);
+  text-decoration: none;
+  color: var(--mgi-text);
+  transition: border-color var(--transition), background-color var(--transition);
+}
+a.st-neighbor-box:hover {
+  border-color: var(--line-color);
+  background-color: var(--mgi-surface);
+}
+.st-neighbor-box.is-terminus {
+  background-color: var(--mgi-surface-alt);
+  border-style: dashed;
+  color: var(--mgi-muted);
+}
+
+.st-neighbor-dir {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--mgi-muted);
+}
+
+.st-neighbor-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--mgi-text);
+}
+a.st-neighbor-box .st-neighbor-name {
+  color: var(--line-ink);
+}
+
+.st-hub-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background-color: var(--line-color);
+  color: var(--mgi-on-accent);
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+.line--delhi-yellow .st-hub-pill {
+  color: var(--mgi-text);
+}
+
+.st-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--mgi-border);
+  border-radius: var(--radius-md);
+}
+
+.st-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+  background-color: var(--mgi-surface);
+}
+.st-table th {
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--mgi-surface-alt);
+  color: var(--mgi-text);
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: left;
+  border-bottom: 1px solid var(--mgi-border);
+  white-space: nowrap;
+}
+.st-table td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--mgi-divider);
+  color: var(--mgi-text-secondary);
+  vertical-align: middle;
+}
+.st-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.st-plat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  background-color: var(--mgi-surface-alt);
+  border: 1px solid var(--mgi-border-strong);
+  color: var(--mgi-text);
+  white-space: nowrap;
+}
+
+.st-route-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+.st-route-bar .mgi-tabs {
+  margin-bottom: 0;
+}
+.st-route-search {
+  max-width: 280px;
+}
+@media (max-width: 640px) {
+  .st-route-search {
+    max-width: 100%;
+  }
+}
+
+.st-route-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: var(--space-2) 0;
+}
+
+.st-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  font-size: var(--fs-xs);
+  color: var(--mgi-muted);
+}
+
+.pr-card[hidden] {
+  display: none;
+}
+
+.st-details {
+  margin-top: var(--space-4);
+  border: 1px solid var(--mgi-border);
+  border-radius: var(--radius-md);
+  background-color: var(--mgi-surface-alt);
+  overflow: hidden;
+}
+.st-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--mgi-text);
+  cursor: pointer;
+  list-style: none;
+}
+.st-details summary::-webkit-details-marker {
+  display: none;
+}
+.st-details-body {
+  padding: var(--space-4);
+  background-color: var(--mgi-surface);
+  border-top: 1px solid var(--mgi-border);
+}
+
+.st-places-grid,
+.st-gates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-3);
+}
+
+.st-place-card,
+.st-gate-card {
+  background-color: var(--mgi-surface-alt);
+  border: 1px solid var(--mgi-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.st-place-name,
+.st-gate-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--mgi-text);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.st-place-meta,
+.st-gate-desc {
+  font-size: var(--fs-sm);
+  color: var(--mgi-text-secondary);
+  margin: 0;
+}
+
+.st-place-dist {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--mgi-muted);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--mgi-divider);
+}
+
+.st-essentials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-4);
+}
+
+.st-subcard {
+  background-color: var(--mgi-surface-alt);
+  border: 1px solid var(--mgi-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+.st-subcard-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--mgi-text);
+  margin: 0 0 var(--space-2);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.st-clean-list {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--fs-sm);
+  color: var(--mgi-text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.st-clean-list strong {
+  color: var(--mgi-text);
+}
+
+.st-note {
+  margin: var(--space-3) 0 0;
+  font-size: var(--fs-xs);
+  color: var(--mgi-muted);
 }
 
 #mgi-commute-calculator {
