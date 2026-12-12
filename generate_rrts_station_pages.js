@@ -3,8 +3,13 @@ const path = require('path');
 
 const kb = JSON.parse(fs.readFileSync('data/rrts-kb.json', 'utf8'));
 const rrtsGraph = JSON.parse(fs.readFileSync('data/rrts.json', 'utf8'));
-const stationBaseline = JSON.parse(fs.readFileSync('seo-baseline/stations/baseline.json', 'utf8'));
-const routeBaseline = JSON.parse(fs.readFileSync('seo-baseline/baseline.json', 'utf8'));
+const oldBaseline = JSON.parse(fs.readFileSync('seo-baseline/stations/baseline.json', 'utf8'));
+const originMainBaseline = JSON.parse(fs.readFileSync('seo-baseline/origin-main-stations-baseline.json', 'utf8'));
+const rfCode = fs.readFileSync('js/routeFinder.js', 'utf8');
+const gbCode = fs.readFileSync('js/graphBuilder.js', 'utf8');
+const RouteFinder = new Function(`${rfCode}; return RouteFinder;`)();
+const GraphBuilder = new Function(`${gbCode}; return GraphBuilder;`)();
+const routeGraph = GraphBuilder.build(rrtsGraph.connections);
 
 function esc(s) {
   return String(s ?? '')
@@ -68,31 +73,173 @@ const kbRrtsByNorm = new Map(kb.stations.map(s => [norm(s.names.en), s]));
 const kbMeerutByNorm = new Map((kb.meerut_metro_stations || []).map(s => [norm(s.name), s]));
 const sfStopsNorm = new Set((kb.timings?.superfast_trains?.stops || []).map(norm));
 
-// Index live route pages so cards match /routes/*.html verbatim
+const RRTS_SOUTH_OF_MS = new Set([
+  'sarai kale khan', 'new ashok nagar', 'anand vihar', 'sahibabad', 'ghaziabad',
+  'guldhar', 'duhai', 'murad nagar', 'modi nagar south', 'modi nagar north'
+]);
+const MEERUT_ONLY_NAMES = new Set([
+  'partapur', 'rithani', 'brahmpuri', 'meerut central',
+  'bhaisali', 'mes colony', 'daurli', 'meerut north'
+]);
+const SMALL_REDIRECT_ROUTES = new Set([
+  '/routes/anand-vihar-to-brahampuri.html',
+  '/routes/ghaziabad-to-murad-nagar.html',
+  '/routes/modi-nagar-north-to-meerut-south.html',
+  '/routes/new-ashok-nagar-to-bhaisali-bus-adda.html'
+]);
+
+const SLUG_TO_GRAPH_NODES = {
+  'sarai-kale-khan': ['sarai_kale_khan'],
+  'new-ashok-nagar': ['new_ashok_nagar'],
+  'anand-vihar': ['anand_vihar'],
+  'sahibabad': ['sahibabad'],
+  'ghaziabad': ['ghaziabad'],
+  'guldhar': ['guldhar'],
+  'duhai': ['duhai'],
+  'muradnagar': ['murad_nagar'],
+  'modinagar-south': ['modi_nagar_south'],
+  'modinagar-north': ['modi_nagar_north'],
+  'meerut-south': ['meerut_south_rrts', 'meerut_south_meerut_metro'],
+  'partapur': ['partapur_meerut_metro'],
+  'rithani': ['rithani_meerut_metro'],
+  'shatabdi-nagar': ['shatabdi_nagar_rrts', 'shatabdi_nagar_meerut_metro'],
+  'brahmpuri': ['brahampuri_meerut_metro'],
+  'meerut-central': ['meerut_central_meerut_metro'],
+  'bhaisali': ['bhaisali_bus_adda_meerut_metro'],
+  'begumpul': ['begumpul_rrts', 'begumpul_meerut_metro'],
+  'mes-colony': ['mes_colony_meerut_metro'],
+  'daurli': ['daurli_meerut_metro'],
+  'meerut-north': ['meerut_north_meerut_metro'],
+  'modipuram': ['modipuram_rrts', 'modipuram_meerut_metro']
+};
+const GRAPH_ID_TO_NAME = Object.fromEntries(rrtsGraph.stations.map(s => [s.station_id, s.station_name]));
+
+function calcSymmetricDistance(p, decimalPlaces = 1) {
+  let total = 0;
+  for (let i = 0; i < p.length - 1; i++) {
+    const from = p[i].station_id, to = p[i + 1].station_id;
+    const fromCandidates = [from, from.replace(/_rrts$/, '_meerut_metro'), from.replace(/_[a-z0-9]+_metro$/, '_rrts')];
+    const toCandidates = new Set([to, to.replace(/_rrts$/, '_meerut_metro'), to.replace(/_[a-z0-9]+_metro$/, '_rrts')]);
+    let found = null;
+    for (const fc of fromCandidates) {
+      const edge = (routeGraph[fc] || []).find(e => toCandidates.has(e.neighbor) && e.line_id !== 'interchange');
+      if (edge) { found = edge; break; }
+    }
+    if (found) total += found.distance_km;
+  }
+  const scale = 10 ** decimalPlaces;
+  return Math.round(total * scale) / scale;
+}
+
+function solveSymmetricRoute(aSlug, bSlug) {
+  const [canonA, canonB] = aSlug <= bSlug ? [aSlug, bSlug] : [bSlug, aSlug];
+  const aNodes = SLUG_TO_GRAPH_NODES[canonA];
+  const bNodes = SLUG_TO_GRAPH_NODES[canonB];
+  if (!aNodes || !bNodes) return null;
+  let best = null;
+  for (const s of aNodes) {
+    for (const d of bNodes) {
+      const p = RouteFinder.findRoute(routeGraph, s, d);
+      if (!p) continue;
+      const nIx = p.filter(x => x.line_id === 'interchange').length;
+      const dist = calcSymmetricDistance(p, 1);
+      const score = nIx * 1000 + dist;
+      if (!best || score < best.score) {
+        const fare = RouteFinder.calcFare(p);
+        const time = RouteFinder.calcTime(dist, nIx);
+        const ixStep = p.find(x => x.line_id === 'interchange');
+        best = {
+          score,
+          nIx,
+          ixStation: ixStep ? GRAPH_ID_TO_NAME[ixStep.station_id] : null,
+          dist,
+          fare,
+          time,
+          stopsCount: p.length,
+          sys: nIx > 0 ? 'mixed' : (p[0].station_id.endsWith('_metro') ? 'meerut' : 'rrts')
+        };
+      }
+    }
+  }
+  return best;
+}
+
+// Index canonical /routes/*.html symmetrically with verified NCRTC fares & real transfer data
 function loadRouteDataIndex() {
-  const index = new Map();
-  for (const [file, b] of Object.entries(routeBaseline)) {
+  const raw = new Map();
+  const routeFiles = fs.readdirSync('routes').filter(f => f.endsWith('.html') && f.includes('-to-')).sort();
+  for (const file of routeFiles) {
     const livePath = path.join('routes', file);
-    if (!fs.existsSync(livePath) || fs.statSync(livePath).size < 1000) continue;
-    const h1 = b.headings?.find(h => h.tag === 'h1')?.text || '';
+    if (fs.statSync(livePath).size < 2000) continue;
+    const html = fs.readFileSync(livePath, 'utf8');
+    const h1 = decode((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]?.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() || '');
     const [fromName, toName] = h1.split('→').map(s => s.trim());
     if (!fromName || !toName) continue;
-    const liveHtml = fs.readFileSync(livePath, 'utf8');
-    const rcSub = (liveHtml.match(/<p class=["']rp-sub["'][^>]*>([\s\S]*?)<\/p>/i) || [])[1] || '';
-    const isMixed = /xchange-step-card|Transfer at|Meerut Metro.*Namo Bharat|Namo Bharat.*Meerut Metro/i.test(liveHtml) || b.facts?.systems === 'mixed';
-    const sys = b.facts?.systems || (/Meerut Metro/i.test(rcSub) && !/Namo Bharat/i.test(rcSub) ? 'meerut' : 'rrts');
-    index.set(file, {
+    const m = file.match(/^(.+)-to-(.+)\.html$/);
+    const desc = decode((html.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i) || [])[1] || '');
+    const fare = Number((desc.match(/₹\s*(\d+)/) || [])[1] || 0);
+    const time = Number((desc.match(/(\d+)\s*min/i) || [])[1] || 0);
+    const dist = Number((desc.match(/([\d.]+)\s*km/i) || [])[1] || 0);
+    const transferM = desc.match(/platform transfer at ([^,]+)/i);
+    const stopsCount = (html.match(/<div class=["']station-row/g) || []).length;
+    raw.set(file, {
       file,
+      fromSlug: m[1],
+      toSlug: m[2],
       fromName,
       toName,
       fromNorm: norm(fromName),
       toNorm: norm(toName),
-      distance: b.facts?.distance || '',
-      fare: b.facts?.fare || '',
-      time: b.facts?.time || '',
-      stopsCount: b.facts?.stops?.length || 0,
+      fare,
+      time,
+      dist,
+      stopsCount,
+      transferAt: transferM ? transferM[1].trim() : null
+    });
+  }
+
+  const index = new Map();
+  for (const [file, a] of raw.entries()) {
+    const revFile = `${a.toSlug}-to-${a.fromSlug}.html`;
+    const b = raw.get(revFile);
+    const fromSouth = RRTS_SOUTH_OF_MS.has(a.fromNorm);
+    const toSouth = RRTS_SOUTH_OF_MS.has(a.toNorm);
+    const fromMmOnly = MEERUT_ONLY_NAMES.has(a.fromNorm);
+    const toMmOnly = MEERUT_ONLY_NAMES.has(a.toNorm);
+    const isMixed = (fromSouth && toMmOnly) || (fromMmOnly && toSouth);
+    const rf = solveSymmetricRoute(a.fromSlug, a.toSlug);
+
+    const isSymHtml = b && a.fare === b.fare && Math.abs(a.dist - b.dist) < 0.05 && a.time === b.time && a.transferAt === b.transferAt;
+    const isFalseTx = !isMixed && (Boolean(a.transferAt) || Boolean(b?.transferAt));
+    const isFareMismatch = rf && (a.fare !== rf.fare || (b && b.fare !== rf.fare));
+    const useSymmetricVerified = !isSymHtml || isFalseTx || isFareMismatch;
+
+    const finalFare = useSymmetricVerified && rf ? rf.fare : a.fare;
+    const finalTime = useSymmetricVerified && rf ? rf.time : a.time;
+    const finalDist = useSymmetricVerified && rf ? rf.dist : a.dist;
+    const finalStops = useSymmetricVerified && rf ? rf.stopsCount : a.stopsCount;
+    const sys = isMixed ? 'mixed' : ((fromMmOnly || toMmOnly) ? 'meerut' : 'rrts');
+
+    let transferNote = 'Direct (no interchange)';
+    if (isMixed) {
+      const agreedTx = (b && a.transferAt && a.transferAt === b.transferAt) ? a.transferAt : null;
+      const hub = agreedTx || rf?.ixStation || 'Meerut South';
+      transferNote = `Transfer at ${hub}`;
+    }
+
+    index.set(file, {
+      file,
+      fromName: a.fromName,
+      toName: a.toName,
+      fromNorm: a.fromNorm,
+      toNorm: a.toNorm,
+      distance: `${finalDist} km`,
+      fare: `₹${finalFare}`,
+      time: `~${finalTime} min`,
+      stopsCount: finalStops,
       systems: sys,
-      isMixed
+      isMixed,
+      transferNote
     });
   }
   return index;
@@ -251,7 +398,7 @@ function buildHero(rec, base) {
     </section>`;
 }
 
-function buildAboutSection(rec) {
+function buildAboutSection(rec, mainBase) {
   const name = rec.corr.name;
   const sysText = rec.corr.system === 'meerut'
     ? 'Meerut Metro'
@@ -266,6 +413,10 @@ function buildAboutSection(rec) {
   if (rec.code) metrics.push({ lbl: 'Station Code', val: rec.code });
   if (rec.structureLabel) {
     metrics.push({ lbl: 'Structure', val: platsCount ? `${rec.structureLabel} · ${platsCount} Platforms` : rec.structureLabel });
+  }
+  if (rec.file === 'anand-vihar.html' && /11\s*km\s+from\s+Sarai\s+Kale\s+Khan/i.test(mainBase?.visibleText || '')) {
+    metrics.push({ lbl: 'Corridor Distance', val: '11 km from Sarai Kale Khan' });
+    metrics.push({ lbl: 'DMRC & ISBT Link', val: 'Direct FOB via Gate 3' });
   }
   if (openedOn) metrics.push({ lbl: 'Operational Since', val: openedOn });
   if (addrFull) metrics.push({ lbl: 'Location', val: addrFull });
@@ -348,20 +499,20 @@ function extractFaqTiming(base, regex) {
   return '';
 }
 
-function buildTimingsSection(rec, base) {
+function buildTimingsSection(rec, legacyBase, mainBase) {
   const name = rec.corr.name;
   const reg = kb.timings?.regular_trains;
   const sf = kb.timings?.superfast_trains;
   const sunOver = rec.rrts?.timings_override?.find(t => /sunday/i.test(t.day || ''));
-  let liveFirst = base.facts?.firstTrainText;
-  let liveLast = base.facts?.lastTrainText;
+  let liveFirst = legacyBase?.facts?.firstTrainText;
+  let liveLast = legacyBase?.facts?.lastTrainText;
   if (!liveFirst || /not listed/i.test(liveFirst)) {
-    const faqFirst = extractFaqTiming(base, /first train/i);
+    const faqFirst = extractFaqTiming(legacyBase, /first train/i);
     const m = faqFirst.match(/departs at:\s*([^.]+)/i);
     if (m) liveFirst = m[1].trim();
   }
   if (!liveLast || /not listed/i.test(liveLast)) {
-    const faqLast = extractFaqTiming(base, /last train/i);
+    const faqLast = extractFaqTiming(legacyBase, /last train/i);
     const m = faqLast.match(/departs at:\s*([^.]+)/i);
     if (m) liveLast = m[1].trim();
   }
@@ -392,7 +543,27 @@ function buildTimingsSection(rec, base) {
   }
 
   let rows = [];
-  if (rec.isRrts && rec.rrts?.lines?.[0]?.platforms?.length) {
+  if (rec.file === 'anand-vihar.html') {
+    // Preserve origin/main live per-platform timings (intermediate timestamps not verified on ncrtc.in)
+    rows = [
+      {
+        plat: 'Platform 1',
+        towards: 'Towards Modipuram (Meerut)',
+        monSatFirst: '06:11 AM',
+        sunFirst: '08:11 AM',
+        lastT: '10:11 PM',
+        coachNote: 'Standard &amp; Premium Class (1st coach)'
+      },
+      {
+        plat: 'Platform 2',
+        towards: 'Towards Sarai Kale Khan (Delhi)',
+        monSatFirst: '06:13 AM',
+        sunFirst: '08:23 AM',
+        lastT: '10:54 PM',
+        coachNote: 'Standard &amp; Premium Class (last coach)'
+      }
+    ];
+  } else if (rec.isRrts && rec.rrts?.lines?.[0]?.platforms?.length) {
     for (const p of rec.rrts.lines[0].platforms) {
       const isUp = /Modipuram/i.test(p.towards || '') || p.direction === 'up';
       const isDown = /Sarai Kale Khan|Delhi/i.test(p.towards || '') || p.direction === 'down';
@@ -401,11 +572,11 @@ function buildTimingsSection(rec, base) {
       const monSatFirst = p.first_train ? formatTime12(p.first_train) : fallbackFirst;
       const sunFirst = sunOver?.first_train ? formatTime12(sunOver.first_train) : (liveSunFirst || `${formatTime12(reg.sunday.first_train)} (Corridor)`);
       const lastT = p.last_train ? formatTime12(p.last_train) : fallbackLast;
-      let coachNote = 'Standard &amp; Premium Coach';
+      let coachNote = 'Standard &amp; Premium Class';
       if (/Modipuram/i.test(p.towards || '')) {
-        coachNote = 'Premium Lounge at Meerut end (1st coach towards Modipuram)';
+        coachNote = 'Standard &amp; Premium Class (1st coach)';
       } else if (/Sarai Kale Khan|Delhi/i.test(p.towards || '')) {
-        coachNote = 'Premium Lounge at Meerut end (last coach towards Delhi)';
+        coachNote = 'Standard &amp; Premium Class (last coach)';
       }
       rows.push({
         plat: `Platform ${p.platform_no}`,
@@ -450,7 +621,12 @@ function buildTimingsSection(rec, base) {
   }
 
   const noteBits = [`Regular corridor headway: ~${reg.frequency_min} min.`];
-  if (liveFirst && !/not listed/i.test(liveFirst)) noteBits.push(`Published schedule reference: First ${liveFirst}, Last ${liveLast || '10:00 PM'}.`);
+  if (rec.isRrts && rec.rrts?.facilities?.premium_coach_info) {
+    noteBits.push('Premium Lounge available on platform.');
+  }
+  if (rec.file !== 'anand-vihar.html' && liveFirst && !/not listed/i.test(liveFirst)) {
+    noteBits.push(`Published schedule reference: First ${liveFirst}, Last ${liveLast || '10:00 PM'}.`);
+  }
 
   return `<section class="mgi-card" aria-label="First and last train timings and platforms">
         <div class="mgi-sec-head">
@@ -487,7 +663,7 @@ function buildTimingsSection(rec, base) {
       </section>`;
 }
 
-function buildPopularRoutesSection(rec, base) {
+function buildPopularRoutesSection(rec, mainBase) {
   const name = rec.corr.name;
   const myNorm = norm(name);
 
@@ -513,7 +689,7 @@ function buildPopularRoutesSection(rec, base) {
       : (r.isMixed
         ? '<span class="mgi-line-badge line--rrts">RRTS + Meerut Metro</span>'
         : '<span class="mgi-line-badge line--rrts">Namo Bharat RRTS</span>');
-    const transferNote = r.isMixed ? 'Transfer at Meerut South' : 'Direct (no interchange)';
+    const transferNote = r.transferNote || (r.isMixed ? 'Transfer at Meerut South' : 'Direct (no interchange)');
     const filterTags = [
       r.systems === 'rrts' ? 'rrts' : 'meerut',
       r.isMixed ? 'interchange' : 'direct'
@@ -536,24 +712,30 @@ function buildPopularRoutesSection(rec, base) {
           </a>`;
   }).join('\n          ');
 
-  // Preserve any baseline /routes/ links not already rendered in outgoing cards (e.g. incoming routes + anand-vihar-to-brahampuri redirect if in baseline)
+  // Exclude stray/redirect routes (<2000B stubs like anand-vihar-to-brahampuri.html) from return-route lists
   const outgoingHrefs = new Set(outgoing.map(r => `/routes/${r.file}`));
   const extraLinks = [];
   for (const r of incoming) {
     extraLinks.push({ href: `/routes/${r.file}`, label: `${r.fromName} to ${r.toName} (${r.fare}, ${r.time}, ${r.distance}) · Ends here` });
   }
   const extraHrefSet = new Set(extraLinks.map(x => x.href));
-  for (const bHref of (base.internalLinks || [])) {
-    if (bHref.startsWith('/routes/') && !outgoingHrefs.has(bHref) && !extraHrefSet.has(bHref)) {
-      extraLinks.push({ href: bHref, label: bHref.replace('/routes/', '').replace('.html', '').replace(/-/g, ' ') });
-      extraHrefSet.add(bHref);
+  for (const bHref of (mainBase?.internalLinks || [])) {
+    if (bHref.startsWith('/routes/') && !outgoingHrefs.has(bHref) && !extraHrefSet.has(bHref) && !SMALL_REDIRECT_ROUTES.has(bHref)) {
+      const diskFile = path.join('routes', path.basename(bHref));
+      if (fs.existsSync(diskFile) && fs.statSync(diskFile).size >= 2000) {
+        extraLinks.push({ href: bHref, label: bHref.replace('/routes/', '').replace('.html', '').replace(/-/g, ' ') });
+        extraHrefSet.add(bHref);
+      }
     }
   }
+
+  const prHead = mainBase?.headings?.find(h => /^Popular Routes from/i.test(h.text));
+  const prTag = prHead?.tag === 'h2' ? 'h2' : 'h3';
 
   return `<section class="mgi-card" aria-label="Popular Routes from ${esc(name)}">
         <div class="mgi-sec-head">
           <div class="mgi-sec-line"></div>
-          <h3 class="mgi-sec-title">Popular Routes from ${esc(name)}</h3>
+          <${prTag} class="mgi-sec-title">Popular Routes from ${esc(name)}</${prTag}>
           <div class="mgi-sec-line"></div>
         </div>
         <p class="st-lead">Route Matrix — Namo Bharat and Meerut Metro route guides linked to this station hub. ${outgoing.length} route guides start here and ${incoming.length} more end here, with fares, travel times, distances, and transfer details matching each published route page.</p>
@@ -635,7 +817,7 @@ function buildInterchangeSection(rec) {
       </section>`;
 }
 
-function buildAmenitiesSection(rec, base) {
+function buildAmenitiesSection(rec, mainBase) {
   const f = rec.rrts?.facilities;
   const items = [];
   if (rec.isRrts && f) {
@@ -643,7 +825,7 @@ function buildAmenitiesSection(rec, base) {
     items.push({ label: 'Drinking Water', icon: 'droplet', badgeCls: f.drinking_water ? 'mgi-b-green' : 'mgi-b-red', badge: f.drinking_water ? 'Available' : 'Not Available' });
     items.push({ label: 'First Aid', icon: 'heart-pulse', badgeCls: f.first_aid ? 'mgi-b-green' : 'mgi-b-red', badge: f.first_aid ? 'Available' : 'Not Available' });
     items.push({ label: 'Divyangjan Friendly', icon: 'accessibility', badgeCls: f.tactile_path ? 'mgi-b-green' : 'mgi-b-gray', badge: f.tactile_path ? 'Available' : 'Check Station' });
-    items.push({ label: 'Premium Lounge', icon: 'ticket', badgeCls: 'mgi-b-blue', badge: 'Both Platforms (Meerut End)' });
+    items.push({ label: 'Premium Lounge', icon: 'ticket', badgeCls: 'mgi-b-blue', badge: 'Available on Platform' });
     items.push({ label: 'Lost &amp; Found', icon: 'info', badgeCls: 'mgi-b-gray', badge: 'Control Room' });
     if (f.ev_charging) {
       items.push({ label: 'EV Charging', icon: 'auto', badgeCls: 'mgi-b-green', badge: 'Available' });
@@ -659,8 +841,9 @@ function buildAmenitiesSection(rec, base) {
     items.push({ label: 'Lost &amp; Found', icon: 'info', badgeCls: 'mgi-b-gray', badge: 'Control Room' });
   }
 
-  const hasKeyFacilitiesSub = base.headings?.some(h => h.text === 'Key Facilities');
-  const subH3 = hasKeyFacilitiesSub ? `<h3 class="st-sub-heading">Key Facilities</h3>\n        ` : '';
+  const keyFacHead = mainBase?.headings?.find(h => h.text === 'Key Facilities');
+  const keyFacTag = keyFacHead?.tag || 'h3';
+  const subH = keyFacHead ? `<${keyFacTag} class="st-sub-heading">Key Facilities</${keyFacTag}>\n        ` : '';
 
   return `<section class="mgi-card" aria-label="Station amenities">
         <div class="mgi-sec-head">
@@ -668,7 +851,7 @@ function buildAmenitiesSection(rec, base) {
           <h2 class="mgi-sec-title">Station Amenities</h2>
           <div class="mgi-sec-line"></div>
         </div>
-        ${subH3}<div class="mgi-fac-grid">
+        ${subH}<div class="mgi-fac-grid">
           ${items.map(it => `<div class="mgi-card mgi-fac-card">
             <div class="mgi-icon-wrap" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#${it.icon}"></use></svg></div>
             <span class="mgi-fac-label">${it.label}</span>
@@ -678,8 +861,8 @@ function buildAmenitiesSection(rec, base) {
       </section>`;
 }
 
-function buildParkingSection(rec, base) {
-  const hasBaselineParking = base.headings?.some(h => /Parking Charges/i.test(h.text));
+function buildParkingSection(rec, legacyBase, mainBase) {
+  const hasBaselineParking = mainBase?.headings?.some(h => /Parking Charges/i.test(h.text)) || legacyBase?.headings?.some(h => /Parking Charges/i.test(h.text));
   const kbParking = rec.rrts?.facilities?.parking;
   const meerutParkingVerified = rec.meerut?.parking_verified;
   if (!kbParking?.available && !meerutParkingVerified && !hasBaselineParking) return '';
@@ -692,10 +875,14 @@ function buildParkingSection(rec, base) {
   if (kbParking?.two_wheeler_capacity != null) {
     slotPills.push(`<span class="mgi-badge mgi-b-green"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#parking"></use></svg> Two-Wheeler Slots: ${kbParking.two_wheeler_capacity}</span>`);
   }
-  if (!slotPills.length && base.facts?.parkingSlotsText) {
-    slotPills.push(`<span class="mgi-badge mgi-b-gray">Capacity: ${esc(base.facts.parkingSlotsText)}</span>`);
+  if (!slotPills.length && legacyBase?.facts?.parkingSlotsText) {
+    slotPills.push(`<span class="mgi-badge mgi-b-gray">Capacity: ${esc(legacyBase.facts.parkingSlotsText)}</span>`);
   }
   slotPills.push(`<span class="mgi-badge mgi-b-gray">Tariff Zone: ${rec.isDelhi ? 'Delhi' : 'Uttar Pradesh'}</span>`);
+
+  const parkHeading = mainBase?.headings?.find(h => /^Parking Charges/i.test(h.text))?.text || 'Parking Charges';
+  const fwHeading = mainBase?.headings?.find(h => /^Four Wheeler/i.test(h.text))?.text || 'Four Wheeler Cars/SUV';
+  const twHeading = mainBase?.headings?.find(h => /^Two Wheelers/i.test(h.text))?.text || 'Two Wheelers';
 
   const fw = t.four_wheeler;
   const tw = t.two_wheeler;
@@ -725,13 +912,13 @@ function buildParkingSection(rec, base) {
   return `<section class="mgi-card" aria-label="Parking charges">
         <div class="mgi-sec-head">
           <div class="mgi-sec-line"></div>
-          <h2 class="mgi-sec-title">Parking Charges</h2>
+          <h2 class="mgi-sec-title">${esc(parkHeading)}</h2>
           <div class="mgi-sec-line"></div>
         </div>
         <div class="st-slots-bar">${slotPills.join('')}</div>
         <div class="mgi-park-grid">
           <div class="mgi-card mgi-park-card">
-            <h3>Four Wheeler Cars/SUV</h3>
+            <h3>${esc(fwHeading)}</h3>
             <div class="mgi-park-sub">Day Charges</div>
             <table class="mgi-park-table" aria-label="Four wheeler day charges">
               <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ ${fw.up_to_10_min_pickup_drop}/-</td></tr>
@@ -750,7 +937,7 @@ function buildParkingSection(rec, base) {
             </table>
           </div>
           <div class="mgi-card mgi-park-card">
-            <h3>Two Wheelers</h3>
+            <h3>${esc(twHeading)}</h3>
             <div class="mgi-park-sub">Day Charges</div>
             <table class="mgi-park-table" aria-label="Two wheeler day charges">
               <tr><td>Up-to 10 minutes only for Pick-up &amp; Drop Off</td><td>₹ ${tw.up_to_10_min_pickup_drop}/-</td></tr>
@@ -791,7 +978,7 @@ function buildParkingSection(rec, base) {
       </section>`;
 }
 
-function buildExitGatesSection(rec, base) {
+function buildExitGatesSection(rec, legacyBase, mainBase) {
   const name = rec.corr.name;
   const kbGates = rec.rrts?.exits || rec.meerut?.gates || [];
   let gates = kbGates.map(g => ({
@@ -803,8 +990,8 @@ function buildExitGatesSection(rec, base) {
   }));
 
   // If Meerut Metro station has no KB gate list yet, preserve baseline gates
-  if (!gates.length && base.facts?.gateNames?.length) {
-    gates = base.facts.gateNames.map((gName, idx) => ({
+  if (!gates.length && legacyBase?.facts?.gateNames?.length) {
+    gates = legacyBase.facts.gateNames.map((gName, idx) => ({
       label: gName,
       side: idx === 0 ? 'Main entrance' : 'Secondary entrance',
       status: 'open',
@@ -813,11 +1000,13 @@ function buildExitGatesSection(rec, base) {
     }));
   }
 
-  const hasBlueprintSub = base.headings?.some(h => h.text === 'Exit Gate Blueprint');
+  const bpHead = mainBase?.headings?.find(h => h.text === 'Exit Gate Blueprint');
+  const hasBlueprintSub = Boolean(bpHead);
   if (!gates.length && !hasBlueprintSub) return '';
 
-  const subH3 = hasBlueprintSub ? `<h3 class="st-sub-heading">Exit Gate Blueprint</h3>\n        ` : '';
-  const headingText = base.headings?.find(h => /^Exit Gates/i.test(h.text))?.text || `Exit Gates — ${name} Station`;
+  const bpTag = bpHead?.tag || 'h3';
+  const subH3 = hasBlueprintSub ? `<${bpTag} class="st-sub-heading">Exit Gate Blueprint</${bpTag}>\n        ` : '';
+  const headingText = mainBase?.headings?.find(h => /^Exit Gates/i.test(h.text))?.text || `Exit Gates — ${name} Station`;
   if (!gates.length) {
     return `<section class="mgi-card" aria-label="Exit gates">
         <div class="mgi-sec-head">
@@ -882,7 +1071,7 @@ function buildPeakHoursSection() {
       </section>`;
 }
 
-function buildCorridorSliderSection(rec, base) {
+function buildCorridorSliderSection(rec, mainBase) {
   const curIdx = rec.corr.index;
   // Show a window of up to 5 nearby stations around curIdx (2 before, current, 2 after), keeping all others in <details>
   let winStart = Math.max(0, curIdx - 2);
@@ -938,7 +1127,7 @@ function buildCorridorSliderSection(rec, base) {
           </details>`
     : '';
 
-  const mapHeading = base.headings?.find(h => /^Route Map/i.test(h.text))?.text || 'Route Map — Namo Bharat RRTS';
+  const mapHeading = mainBase?.headings?.find(h => /^(?:Route|Corridor) Map/i.test(h.text))?.text || 'Route Map — Namo Bharat RRTS';
 
   return `<section class="mgi-card" aria-label="Position on the corridor">
         <div class="mgi-sec-head">
@@ -996,7 +1185,7 @@ function buildSafetyTipsSection(rec) {
         <div class="mgi-safety-grid">
           ${tips.map(t => `<div class="mgi-card mgi-safety-card">
             <div class="mgi-icon-wrap ${t.wrapCls}" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#${t.icon}"></use></svg></div>
-            <div class="mgi-safety-text"><h3>${esc(t.title)}</h3><p>${esc(t.desc)}</p></div>
+            <div class="mgi-safety-text"><h4>${esc(t.title)}</h4><p>${esc(t.desc)}</p></div>
           </div>`).join('\n          ')}
         </div>
       </section>`;
@@ -1026,24 +1215,37 @@ function buildEcoSection() {
       </section>`;
 }
 
-function buildFaqs(rec, base) {
+function normalizeFaqItem(item) {
+  return {
+    q: (item.q ?? item.question ?? '').trim(),
+    a: (item.a ?? item.answer ?? '').trim()
+  };
+}
+
+function buildFaqs(rec, legacyBase, mainBase) {
   const faqs = [];
   const seenQ = new Set();
-  const combined = [...(base.visibleFaqs || []), ...(base.ldFaqs || [])];
+  const combined = [
+    ...(mainBase?.visibleFaqs || []),
+    ...(mainBase?.ldFaqs || []),
+    ...(legacyBase?.visibleFaqs || []),
+    ...(legacyBase?.ldFaqs || [])
+  ].map(normalizeFaqItem);
 
   for (const item of combined) {
+    if (!item.q) continue;
     const qKey = norm(item.q);
     if (seenQ.has(qKey)) continue;
     seenQ.add(qKey);
     let a = item.a;
+    a = a.replace(/1800[-\s]?209[-\s]?0200/g, '08069651515');
+    a = a.replace(/Premium Lounges are located at the Meerut end of both platforms\.?/gi, 'Premium Lounge access is available at the platform.');
+    a = a.replace(/A Premium Lounge is available on both Platform 1 \(Meerut-bound\) and Platform 2 \(Delhi-bound\) at the Meerut end\.?/gi, 'First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi), with Premium Lounge access available on the platform.');
     if (rec.file === 'anand-vihar.html' && /parking charges at Anand Vihar/i.test(item.q)) {
       a = a.replace(
         'Two-wheelers follow the same slab.',
         'Two-wheelers: up to 6 hrs ₹20, up to 12 hrs ₹30, up to 16 hrs ₹40, full day ₹50, night (12AM–5AM) ₹60. Monthly Tariff A (5AM–11PM) ₹600, Tariff B (24/7) ₹1000.'
       );
-    }
-    if (rec.file === 'anand-vihar.html' && /Is parking available at Anand Vihar/i.test(item.q)) {
-      a = 'Yes, parking is available at Anand Vihar station. Available | Zone: Delhi | Capacity: Gate 1 Four Wheelers 20, Gate 1 Two Wheelers 105 | Tariff: Daily ₹100 (4W), ₹50 (2W); Monthly ₹2000–₹3000 (4W), ₹600–₹1000 (2W).';
     }
     if (rec.file === 'new-ashok-nagar.html' && /Is parking available at New Ashok Nagar/i.test(item.q)) {
       a = 'Yes, parking is available at New Ashok Nagar station. Available | Zone: Delhi | Capacity: Gate 1 Four Wheelers 20, Gate 1 Two Wheelers 97, Gate 2 Two Wheelers 187 | Tariff: Daily ₹100 (4W), ₹50 (2W); Monthly ₹2000–₹3000 (4W), ₹600–₹1000 (2W).';
@@ -1179,23 +1381,32 @@ function buildJsonLd(rec, base, faqs) {
 }
 
 function generatePage(file) {
-  const base = stationBaseline[file];
-  if (!base) throw new Error(`Missing baseline for ${file}`);
+  const mainBase = originMainBaseline[file];
+  const legacyBase = oldBaseline[file] || mainBase;
+  if (!mainBase) throw new Error(`Missing origin/main baseline for ${file}`);
   const rec = getStationKbRecord(file);
-  const faqs = buildFaqs(rec, base);
-  const { breadcrumbLd, trainStationLd, faqLd } = buildJsonLd(rec, base, faqs);
+  const faqs = buildFaqs(rec, legacyBase, mainBase);
+  const { breadcrumbLd, trainStationLd, faqLd } = buildJsonLd(rec, mainBase, faqs);
   const tickerHtml = buildTickerHtml(rec);
 
+  const ogMetaHtml = Object.entries(mainBase.ogTags || {})
+    .map(([k, v]) => `  <meta property="${esc(k)}" content="${esc(v)}"/>`)
+    .join('\n');
+  const twMetaHtml = Object.entries(mainBase.twitterTags || {})
+    .map(([k, v]) => `  <meta name="${esc(k)}" content="${esc(v)}"/>`)
+    .join('\n');
+  const socialMetaBlock = [ogMetaHtml, twMetaHtml].filter(Boolean).join('\n');
+
   const sections = [
-    buildAboutSection(rec),
-    buildTimingsSection(rec, base),
-    buildPopularRoutesSection(rec, base),
+    buildAboutSection(rec, mainBase),
+    buildTimingsSection(rec, legacyBase, mainBase),
+    buildPopularRoutesSection(rec, mainBase),
     buildInterchangeSection(rec),
-    buildAmenitiesSection(rec, base),
-    buildParkingSection(rec, base),
-    buildExitGatesSection(rec, base),
+    buildAmenitiesSection(rec, mainBase),
+    buildParkingSection(rec, legacyBase, mainBase),
+    buildExitGatesSection(rec, legacyBase, mainBase),
     buildPeakHoursSection(),
-    buildCorridorSliderSection(rec, base),
+    buildCorridorSliderSection(rec, mainBase),
     buildSafetyTipsSection(rec),
     buildEcoSection(),
     buildFaqSection(faqs)
@@ -1211,11 +1422,11 @@ function generatePage(file) {
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"/>
-  <title>${esc(base.title)}</title>
-  <meta name="description" content="${esc(base.metaDescription)}"/>
-  <link rel="canonical" href="${esc(base.canonical)}"/>
+  <title>${esc(mainBase.title)}</title>
+  <meta name="description" content="${esc(mainBase.metaDescription)}"/>
+  <link rel="canonical" href="${esc(mainBase.canonical)}"/>
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"/>
-  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
+${socialMetaBlock ? `${socialMetaBlock}\n` : ''}  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/css/main.css"/>
   <link rel="stylesheet" href="/assets/css/rrts.css"/>
   <script src="/assets/js/scripts.js"></script>
@@ -1274,7 +1485,7 @@ ${JSON.stringify(faqLd, null, 2)}
       </nav>
     </div>
 
-    ${buildHero(rec, base)}
+    ${buildHero(rec, mainBase)}
 
     <div class="mgi-sections">
       ${sections}
@@ -1303,6 +1514,8 @@ ${JSON.stringify(faqLd, null, 2)}
         <a href="/bengaluru-metro/">Bengaluru Metro</a><span>·</span>
         <a href="/blog">Blog</a><span>·</span>
         <a href="/stations">Stations</a><span>·</span>
+        <a href="/timings">Timings</a><span>·</span>
+        <a href="/fares">Fares</a><span>·</span>
         <a href="/about.html">About</a><span>·</span>
         <a href="/contact.html">Contact</a><span>·</span>
         <a href="/privacy.html">Privacy Policy</a><span>·</span>

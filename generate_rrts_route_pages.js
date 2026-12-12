@@ -181,13 +181,21 @@ function parseBaselineDetails(file) {
 
   // Extract Peak hours cards
   const peakCards = [];
-  for (const m of html.matchAll(/<div class=["']mgi-card mgi-peak-card["']>[\s\S]*?<span class=["']mgi-peak-time["']>([\s\S]*?)<\/span>\s*<span class=["']mgi-peak-lbl["']>([\s\S]*?)<\/span>[\s\S]*?(?:width:\s*(\d+)%|mgi-peak-fill--(\d+))[\s\S]*?<span class=["']mgi-badge (mgi-b-[a-z]+)["'][^>]*>([\s\S]*?)<\/span>/gi)) {
+  for (const m of html.matchAll(/<div class=["']mgi-card mgi-peak-card["']>[\s\S]*?<span class=["']mgi-peak-time["']>([\s\S]*?)<\/span>\s*<span class=["']mgi-peak-lbl["']>([\s\S]*?)<\/span>[\s\S]*?(?:width:\s*(\d+)%|mgi-peak-fill--(\d+)|<div class=["']mgi-peak-fill\s*([^"']*)["'])[\s\S]*?<span class=["']mgi-badge (mgi-b-[a-z]+)["'][^>]*>([\s\S]*?)<\/span>/gi)) {
+    const colorHint = (m[5] || '').trim().toLowerCase();
+    const badgeCls = m[6];
+    let pct = m[3] || m[4];
+    if (!pct) {
+      if (colorHint === 'green' || badgeCls === 'mgi-b-green') pct = '25';
+      else if (colorHint === 'amber' || badgeCls === 'mgi-b-amber') pct = '55';
+      else pct = '88';
+    }
     peakCards.push({
       time: stripTags(m[1]),
       lbl: stripTags(m[2]),
-      pct: m[3] || m[4] || '50',
-      badgeCls: m[5],
-      badgeText: stripTags(m[6])
+      pct,
+      badgeCls,
+      badgeText: stripTags(m[7])
     });
   }
 
