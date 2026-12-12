@@ -88,5 +88,15 @@
     "minWordCoveragePct": 99.67,
     "maxWordCoveragePct": 99.71,
     "failures": []
+  },
+  "batch-15": {
+    "batch": 15,
+    "count": 25,
+    "tierRange": "2..3",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 98.96,
+    "maxWordCoveragePct": 99.85,
+    "failures": []
   }
 }
