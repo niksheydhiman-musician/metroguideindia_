@@ -38,5 +38,55 @@
     "minWordCoveragePct": 99.17,
     "maxWordCoveragePct": 99.69,
     "failures": []
+  },
+  "batch-6": {
+    "batch": 6,
+    "count": 25,
+    "tierRange": "0..0",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 99.18,
+    "maxWordCoveragePct": 99.7,
+    "failures": []
+  },
+  "batch-7": {
+    "batch": 7,
+    "count": 25,
+    "tierRange": "0..0",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 99.24,
+    "maxWordCoveragePct": 99.69,
+    "failures": []
+  },
+  "batch-8": {
+    "batch": 8,
+    "count": 25,
+    "tierRange": "0..1",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 99.2,
+    "maxWordCoveragePct": 99.7,
+    "failures": []
+  },
+  "batch-9": {
+    "batch": 9,
+    "count": 25,
+    "tierRange": "1..1",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 99.32,
+    "maxWordCoveragePct": 99.72,
+    "failures": []
+  },
+  "batch-10": {
+    "batch": 10,
+    "count": 25,
+    "tierRange": "1..1",
+    "failuresCount": 0,
+    "globalDupesCount": 0,
+    "minWordCoveragePct": 99.67,
+    "maxWordCoveragePct": 99.71,
+    "failures": []
   }
 }
