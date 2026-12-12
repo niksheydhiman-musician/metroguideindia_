@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "dilli-haat-ina",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 56,
+    "fcpMs": 160,
+    "lcpMs": 160,
+    "cls": 0
+  },
+  {
+    "slug": "new-delhi",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 44,
+    "lcpMs": 44,
+    "cls": 0
+  },
+  {
+    "slug": "central-secretariat",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 46,
+    "fcpMs": 36,
+    "lcpMs": 36,
+    "cls": 0
+  },
+  {
+    "slug": "hauz-khas",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 46,
+    "fcpMs": 36,
+    "lcpMs": 36,
+    "cls": 0
+  },
+  {
+    "slug": "anand-vihar",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 92,
+    "fcpMs": 36,
+    "lcpMs": 36,
+    "cls": 0
+  }
+]

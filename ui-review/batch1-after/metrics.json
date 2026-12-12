@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "dilli-haat-ina",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 184,
+    "lcpMs": 184,
+    "cls": 0
+  },
+  {
+    "slug": "dilli-haat-ina",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 104,
+    "lcpMs": 104,
+    "cls": 0
+  },
+  {
+    "slug": "new-delhi",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 92,
+    "lcpMs": 92,
+    "cls": 0
+  },
+  {
+    "slug": "new-delhi",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 116,
+    "lcpMs": 116,
+    "cls": 0
+  },
+  {
+    "slug": "central-secretariat",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 100,
+    "lcpMs": 100,
+    "cls": 0
+  },
+  {
+    "slug": "central-secretariat",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 96,
+    "lcpMs": 96,
+    "cls": 0
+  },
+  {
+    "slug": "hauz-khas",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 116,
+    "lcpMs": 116,
+    "cls": 0
+  },
+  {
+    "slug": "hauz-khas",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 132,
+    "lcpMs": 132,
+    "cls": 0
+  },
+  {
+    "slug": "anand-vihar",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 84,
+    "lcpMs": 84,
+    "cls": 0
+  },
+  {
+    "slug": "anand-vihar",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 96,
+    "lcpMs": 96,
+    "cls": 0
+  }
+]

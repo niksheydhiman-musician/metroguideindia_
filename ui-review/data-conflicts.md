@@ -43,3 +43,18 @@ Static route pages (`/delhi-metro/routes/*.html`) and the live JS route engine (
 3. **Interchange stations with `total_platforms < 3` (7 stations):** `dhaula-kuan` (2), `durgabai-deshmukh-south-campus` (2), `kashmere-gate` (1), `new-ashok-nagar` (2), `noida-sector-52` (2), `sarai-kale-khan-nizamuddin` (2), `sikanderpur` (2).
 4. **Blue Line `sequence_no` order discrepancy:** KB `sequence_no` orders `Noida Sector 59` (3) before `Noida Sector 61` (4), whereas `delhi.json` orders `Sector 52` (46) → `Sector 61` (47) → `Sector 59` (48) → `Sector 62` (49).
 5. **Non-official domains in `meta.sources` (25 stations):** `delhimetrorail.info` (24), `metrofare.in` (2), `yometro.com` (2), `delhigpt.in` (1), `dtcbusroutes.in` (1).
+
+---
+
+## 4. Stage B Batch 1 Conflicts (100 Stations)
+
+| Station | Field | Source A | Source B | Resolution on Page |
+|---|---|---|---|---|
+| **Sikanderpur** (`sikanderpur`) | `structure.total_platforms` | KB lists `total_platforms: 2` | DMRC / Rapid Metro interchange structure (Yellow Line + Rapid Metro) requires separate platforms per corridor | Marked `verified: false` and omitted platform count from Quick Facts |
+| **Dhaula Kuan** (`dhaula-kuan`) | `structure.total_platforms` | KB lists `total_platforms: 2` | Multi-line interchange status | Marked `verified: false` and omitted platform count from Quick Facts |
+| **Durgabai Deshmukh South Campus** (`durgabai-deshmukh-south-campus`) | `structure.total_platforms` | KB lists `total_platforms: 2` | Pink Line / Airport Express interchange structure | Marked `verified: false` and omitted platform count from Quick Facts |
+| **New Ashok Nagar** (`new-ashok-nagar`) | `structure.total_platforms` | KB lists `total_platforms: 2` | Blue Line / RRTS interchange structure | Marked `verified: false` and omitted platform count from Quick Facts |
+| **Sarai Kale Khan - Nizamuddin** (`sarai-kale-khan-nizamuddin`) | `structure.total_platforms` | KB lists `total_platforms: 2` | Pink Line / RRTS interchange structure | Marked `verified: false` and omitted platform count from Quick Facts |
+| **Noida Sector 15** (`noida-sector-15`) | `location.pincode` | Prior KB: missing / Noida (Uttar Pradesh, `201301` series) | OSM Nominatim boundary reverse geocode: `110096` (East Delhi) | Marked `verified: false` and omitted PIN from page |
+| **Indraprastha** (`indraprastha`) | `location.pincode` | OSM Nominatim reverse geocode: `110503` (non-standard / mismatching local Delhi delivery zone) | Delhi postal zone rules | Marked `verified: false` and omitted PIN from page |
+| **All Batch 1 stations with `lines[].platforms`** | `lines[].platforms` & `first_last_train` | Prior third-party KB (`delhimetrorail.info` / unverified strings) | `backend.delhimetrorail.com` API unavailable (HTTP 403 Cloudflare block) | Marked `verified: false`; per-line platform/timing table omitted on all 100 Batch 1 pages |
