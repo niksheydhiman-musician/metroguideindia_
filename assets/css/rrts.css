@@ -1121,6 +1121,7 @@
   align-items: flex-start;
 }
 
+.mgi-safety-text h3,
 .mgi-safety-text h4 { font-size: 0.86rem; font-weight: 700; color: var(--mgi-text); margin: 0 0 3px; }
 .mgi-safety-text p  { font-size: 0.78rem; color: var(--mgi-text-secondary); line-height: 1.55; margin: 0; }
 
@@ -1390,4 +1391,272 @@
   max-height: none;
   overflow: visible;
   padding: 0 4px 14px;
+}
+
+.mgi-faq-item[open] > .mgi-faq-a {
+  display: block;
+  padding: 12px 4px 14px;
+}
+
+/* ---------- RRTS & Meerut Station Page Additions (Tokenized) ---------- */
+.st-code-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background: var(--mgi-surface-alt);
+  border: 1px solid var(--mgi-border-strong);
+  color: var(--mgi-text);
+}
+
+.st-hero--rrts {
+  background: var(--mgi-surface);
+  border: 1px solid var(--mgi-border);
+  border-top: 4px solid var(--corridor-rrts);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.st-hero--meerut {
+  border-top-color: var(--corridor-meerut-green);
+}
+
+@media (min-width: 768px) {
+  .st-hero--rrts {
+    padding: 22px 24px;
+  }
+}
+
+.st-sub-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--mgi-text);
+  margin: 0 0 10px;
+}
+
+.st-superfast-card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #F3D1CD;
+  background: var(--corridor-rrts-tint);
+}
+
+.st-superfast-card--skip {
+  border-color: var(--mgi-border);
+  background: var(--mgi-surface-alt);
+}
+
+.st-superfast-hd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.st-superfast-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--mgi-text);
+  margin: 0;
+}
+
+.st-superfast-copy {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--mgi-text-secondary);
+  line-height: 1.55;
+}
+
+.st-interchange-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+}
+
+.st-interchange-card {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.st-interchange-sys {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mgi-accent);
+}
+
+.st-interchange-name {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--mgi-text);
+}
+
+.st-interchange-desc {
+  font-size: 0.8rem;
+  color: var(--mgi-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.st-feeder-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.st-feeder-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--mgi-border-strong);
+  background: var(--mgi-surface-alt);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--mgi-text);
+}
+
+.mgi-park-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 12px;
+}
+
+.mgi-park-card {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mgi-park-card h3 {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--mgi-text);
+}
+
+.mgi-park-sub {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--mgi-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-top: 2px;
+}
+
+.mgi-park-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.mgi-park-table td {
+  border-top: 1px dashed var(--mgi-border);
+  padding: 7px 0;
+  vertical-align: top;
+  line-height: 1.45;
+  color: var(--mgi-text-secondary);
+}
+
+.mgi-park-table tr:first-child td {
+  border-top: none;
+}
+
+.mgi-park-table td:last-child {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 700;
+  color: var(--mgi-text);
+  padding-left: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mgi-peak-badge {
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.mgi-icon-wrap--red {
+  background: var(--mgi-danger-tint);
+  color: var(--mgi-danger-ink);
+}
+
+.station-row.is-current-station {
+  box-shadow: 0 0 0 2px var(--st-accent);
+}
+
+.station-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.station-title-link:hover {
+  text-decoration: underline;
+}
+
+.st-sf-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--mgi-warn-tint);
+  color: var(--mgi-warn-ink);
+  border: 1px solid rgba(138, 83, 0, 0.22);
+}
+
+.st-planner-heading {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--mgi-text);
+  margin: 0 0 8px;
+}
+
+.st-slots-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.st-table-note {
+  margin-top: 10px;
+}
+
+.rrts-wrap .mgi-metric-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  margin-top: 14px;
+}
+
+.rrts-wrap .mgi-metric-val {
+  font-size: var(--fs-base);
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+.rrts-wrap .route-seo-lines {
+  display: grid;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--mgi-text-secondary);
 }

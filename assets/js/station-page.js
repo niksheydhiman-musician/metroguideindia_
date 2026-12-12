@@ -3,7 +3,8 @@
 
   var menuBtn = document.querySelector('.mgi-menu-btn');
   var mobileDrawer = document.getElementById('mgi-mobile-nav');
-  if (menuBtn && mobileDrawer) {
+  if (menuBtn && mobileDrawer && !menuBtn.dataset.menuBound) {
+    menuBtn.dataset.menuBound = '1';
     menuBtn.addEventListener('click', function () {
       var isOpen = mobileDrawer.classList.toggle('is-open');
       menuBtn.setAttribute('aria-expanded', String(isOpen));

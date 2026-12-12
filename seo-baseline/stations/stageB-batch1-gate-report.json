@@ -1,0 +1,443 @@
+{
+  "report": [
+    {
+      "file": "rithani.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "brahampuri.html",
+      "coverage": 98.08,
+      "missingWords": [
+        "main",
+        "entrance",
+        "lift",
+        "escalator",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "mes-colony.html",
+      "coverage": 98.67,
+      "missingWords": [
+        "access",
+        "zone"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "daurli.html",
+      "coverage": 98.47,
+      "missingWords": [
+        "main",
+        "entrance",
+        "escalator",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "meerut-north.html",
+      "coverage": 98.08,
+      "missingWords": [
+        "main",
+        "entrance",
+        "lift",
+        "escalator",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "guldhar.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "duhai.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    }
+  ],
+  "browserResults": {
+    "rithani.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 351.4)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 276)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 276)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Rithani",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Rithani",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/rithani-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "brahampuri.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 364.7)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 324.7)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 324.7)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Brahampuri",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Brahampuri",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/brahmpuri-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "mes-colony.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 516.3)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 424.6)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 424.6)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "MES Colony",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "MES Colony",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/mes-colony-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "daurli.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 530.5)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 385.7)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 385.7)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Daurli",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Daurli",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/daurli-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "meerut-north.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 559.2)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 406.9)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 406.9)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Meerut North",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Meerut North",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/meerut-north-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "guldhar.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 131.1)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 106.4)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 106.4)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Guldhar",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Guldhar",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/guldhar-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "duhai.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 160.6)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 130.9)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 130.9)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Duhai",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Duhai",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/duhai-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    }
+  },
+  "lhAfter": {
+    "rithani.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 301.884,
+      "lcpMs": 301.884
+    },
+    "brahampuri.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 241.435,
+      "lcpMs": 241.435
+    },
+    "mes-colony.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 198.511,
+      "lcpMs": 198.511
+    },
+    "daurli.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 230.593,
+      "lcpMs": 230.593
+    },
+    "meerut-north.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 231.464,
+      "lcpMs": 231.464
+    },
+    "guldhar.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 273.476,
+      "lcpMs": 273.476
+    },
+    "duhai.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 250.157,
+      "lcpMs": 250.157
+    }
+  },
+  "failures": []
+}

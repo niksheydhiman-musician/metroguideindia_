@@ -1,0 +1,52 @@
+{
+  "anand-vihar.html": {
+    "performance": 100,
+    "accessibility": 95,
+    "seo": 100,
+    "cls": 0.05033500469153179,
+    "tbtMs": 0,
+    "fcpMs": 329.114,
+    "lcpMs": 329.114,
+    "inpNote": "Lab run captures TBT as INP proxy"
+  },
+  "sarai-kale-khan.html": {
+    "performance": 100,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0.05033500469153179,
+    "tbtMs": 0,
+    "fcpMs": 295.056,
+    "lcpMs": 295.056,
+    "inpNote": "Lab run captures TBT as INP proxy"
+  },
+  "ghaziabad.html": {
+    "performance": 100,
+    "accessibility": 94,
+    "seo": 100,
+    "cls": 0.05033500469153179,
+    "tbtMs": 0,
+    "fcpMs": 273.165,
+    "lcpMs": 273.165,
+    "inpNote": "Lab run captures TBT as INP proxy"
+  },
+  "meerut-south.html": {
+    "performance": 100,
+    "accessibility": 94,
+    "seo": 100,
+    "cls": 0.05033500469153179,
+    "tbtMs": 0,
+    "fcpMs": 305.685,
+    "lcpMs": 305.685,
+    "inpNote": "Lab run captures TBT as INP proxy"
+  },
+  "partapur.html": {
+    "performance": 100,
+    "accessibility": 94,
+    "seo": 100,
+    "cls": 0.05033500469153179,
+    "tbtMs": 0,
+    "fcpMs": 223.84,
+    "lcpMs": 223.84,
+    "inpNote": "Lab run captures TBT as INP proxy"
+  }
+}

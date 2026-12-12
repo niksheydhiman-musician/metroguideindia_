@@ -1,0 +1,381 @@
+{
+  "report": [
+    {
+      "file": "sahibabad.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "new-ashok-nagar.html",
+      "coverage": 98.91,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "meerut-south.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 6,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "begumpul.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 6,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "ghaziabad.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "modipuram.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 6,
+      "linkCount": 77,
+      "errors": []
+    }
+  ],
+  "browserResults": {
+    "sahibabad.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 73.4)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 57.7)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 57.7)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Sahibabad",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Sahibabad",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/sahibabad-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "new-ashok-nagar.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 10.8)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 5.3)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 5.3)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "New Ashok Nagar",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "New Ashok Nagar",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/new-ashok-nagar-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "meerut-south.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 277.3)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 227.3)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 227.3)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Meerut South",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Meerut South",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/meerut-south-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "begumpul.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 504.5)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 400.1)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 400.1)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Begumpul",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Begumpul",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/begumpul-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "ghaziabad.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 107.4)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 82.3)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 82.3)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Ghaziabad",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Duhai",
+        "afterSwapFrom": "Duhai",
+        "afterSwapTo": "Ghaziabad",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/ghaziabad-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "modipuram.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 588)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 428)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 428)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Modipuram",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Modipuram",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/modipuram-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    }
+  },
+  "lhAfter": {
+    "sahibabad.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 172.227,
+      "lcpMs": 172.227
+    },
+    "new-ashok-nagar.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 123.947,
+      "lcpMs": 123.947
+    },
+    "meerut-south.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 140.697,
+      "lcpMs": 140.697
+    },
+    "begumpul.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 120.164,
+      "lcpMs": 120.164
+    },
+    "ghaziabad.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 194.036,
+      "lcpMs": 194.036
+    },
+    "modipuram.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 161.564,
+      "lcpMs": 161.564
+    }
+  },
+  "failures": []
+}
