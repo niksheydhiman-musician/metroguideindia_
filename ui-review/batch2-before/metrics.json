@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "millennium-city-centre-gurugram",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 42,
+    "fcpMs": 204,
+    "lcpMs": 204,
+    "cls": 0
+  },
+  {
+    "slug": "shivaji-stadium",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 31,
+    "fcpMs": 68,
+    "lcpMs": 68,
+    "cls": 0
+  },
+  {
+    "slug": "greater-kailash",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 31,
+    "fcpMs": 84,
+    "lcpMs": 84,
+    "cls": 0
+  },
+  {
+    "slug": "escorts-mujesar",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 31,
+    "fcpMs": 68,
+    "lcpMs": 68,
+    "cls": 0
+  },
+  {
+    "slug": "najafgarh",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 2,
+    "inlineStyleEls": 31,
+    "fcpMs": 80,
+    "lcpMs": 80,
+    "cls": 0
+  }
+]

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MetroGuideIndia UI Styleguide — Phase 1 Design System</title>
+  <link rel="stylesheet" href="/assets/css/main.css"/>
+</head>
+<body>
+  <header class="mgi-header">
+    <div class="mgi-header-inner">
+      <a href="/" class="logo" aria-label="MetroGuideIndia Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg class="mgi-icon"><use href="/assets/icons/sprite.svg#train"></use></svg>
+        </span>
+        <span>MetroGuideIndia</span>
+      </a>
+      <nav class="mgi-nav-links" aria-label="Primary navigation">
+        <a class="mgi-nav-link" href="/namo-bharat/">Namo Bharat</a>
+        <a class="mgi-nav-link" href="/delhi-metro/">Delhi Metro</a>
+        <a class="mgi-nav-link" href="/bengaluru-metro/">Bengaluru Metro</a>
+        <a class="mgi-nav-link" href="/stations">Stations</a>
+        <a class="mgi-nav-link" href="/blog">Blog</a>
+      </nav>
+      <button class="mgi-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mgi-mobile-nav">
+        <svg class="mgi-icon"><use href="/assets/icons/sprite.svg#menu"></use></svg>
+      </button>
+    </div>
+    <nav class="mgi-mobile-drawer" id="mgi-mobile-nav" aria-label="Mobile navigation">
+      <a href="/namo-bharat/">Namo Bharat RRTS</a>
+      <a href="/delhi-metro/">Delhi Metro (DMRC)</a>
+      <a href="/bengaluru-metro/">Bengaluru Metro (BMRCL)</a>
+      <a href="/stations">All Stations</a>
+      <a href="/blog">Transit Blog</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <nav class="mgi-breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+      <span class="mgi-breadcrumb-current" aria-current="page">UI Styleguide</span>
+    </nav>
+
+    <div class="sec-eye">Phase 1 · Design System</div>
+    <h1>MetroGuideIndia Styleguide</h1>
+    <p class="mgi-sub">Unified transit utility components, corridor colour tokens, single SVG icon sprite, and responsive mobile rules.</p>
+
+    <div class="mgi-sections">
+      <!-- 1. Corridor Line Badges -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">
+            <svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg>
+            Corridor Line Badges &amp; Status Pills
+          </h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-pill-list">
+          <span class="mgi-line-badge line--rrts">Namo Bharat RRTS</span>
+          <span class="mgi-line-badge line--meerut-green">Meerut Metro Green</span>
+          <span class="mgi-line-badge line--delhi-yellow">Delhi Yellow Line</span>
+          <span class="mgi-line-badge line--delhi-pink">Delhi Pink Line</span>
+          <span class="mgi-line-badge line--delhi-blue">Delhi Blue Line</span>
+          <span class="mgi-line-badge line--gurugram-rapid">Gurugram Rapid Metro</span>
+          <span class="mgi-line-badge line--blr-purple">Bengaluru Purple Line</span>
+          <span class="mgi-line-badge line--blr-green">Bengaluru Green Line</span>
+          <span class="mgi-line-badge line--blr-yellow">Bengaluru Yellow Line</span>
+        </div>
+        <div class="mgi-pill-list">
+          <span class="mgi-badge">Default Pill</span>
+          <span class="mgi-badge mgi-badge--success">Low Crowd / Available</span>
+          <span class="mgi-badge mgi-badge--warn">Interchange / Moderate</span>
+          <span class="mgi-badge mgi-badge--danger">Peak Rush</span>
+          <span class="mgi-badge mgi-badge--info">Direct Service</span>
+        </div>
+      </section>
+
+      <!-- 2. Buttons & States -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Buttons &amp; Interactive States (44px Tap Targets)</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-pill-list">
+          <button type="button" class="mgi-btn mgi-btn--primary">
+            <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#search"></use></svg>
+            Primary Action
+          </button>
+          <button type="button" class="mgi-btn mgi-btn--secondary">
+            <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#swap"></use></svg>
+            Secondary Action
+          </button>
+          <button type="button" class="mgi-btn mgi-btn--ghost">
+            Ghost Action
+            <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#arrow-right"></use></svg>
+          </button>
+          <button type="button" class="mgi-btn mgi-btn--primary" disabled>Disabled Primary</button>
+          <button type="button" class="mgi-btn mgi-btn--secondary" disabled>Disabled Secondary</button>
+        </div>
+      </section>
+
+      <!-- 3. Tabs & Toggles -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Tabs &amp; Toggles</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-tabs" role="tablist" aria-label="System filter tabs">
+          <button type="button" class="mgi-tab is-active" role="tab" aria-selected="true">All Systems</button>
+          <button type="button" class="mgi-tab" role="tab" aria-selected="false">Namo Bharat RRTS</button>
+          <button type="button" class="mgi-tab" role="tab" aria-selected="false">Delhi Metro</button>
+          <button type="button" class="mgi-tab" role="tab" aria-selected="false">Namma Metro</button>
+        </div>
+      </section>
+
+      <!-- 4. Metric Cards & Summary Strip -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Metric Cards &amp; Route Summary</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="rc-summary">
+          <div class="rc-sum-item">
+            <div class="rc-lbl">
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#map-pin"></use></svg>
+              Distance
+            </div>
+            <div class="rc-val">22.4<span> km</span></div>
+          </div>
+          <div class="rc-sum-item">
+            <div class="rc-lbl">
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#fare"></use></svg>
+              Std. Fare
+            </div>
+            <div class="rc-val">₹60</div>
+          </div>
+          <div class="rc-sum-item">
+            <div class="rc-lbl">
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#clock"></use></svg>
+              Est. Time
+            </div>
+            <div class="rc-val">27<span> min</span></div>
+          </div>
+          <div class="rc-sum-item">
+            <div class="rc-lbl">
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#interchange"></use></svg>
+              Interchanges
+            </div>
+            <div class="rc-val">1</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Signature Metro-Map Route Step Timeline & Interchange Card -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Route Step Timeline &amp; Interchange Card</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="rc-steps">
+          <div class="step step-first line--delhi-yellow">
+            <div class="rail">
+              <div class="rail-line invis"></div>
+              <div class="rail-dot dot-origin"><span>A</span></div>
+              <div class="rail-line"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-name">Adarsh Nagar</div>
+              <div class="step-tags">
+                <span class="mgi-line-badge line--delhi-yellow">Yellow Line</span>
+                <span class="city-tag">Platform 2 · Towards Millennium City Centre</span>
+              </div>
+            </div>
+          </div>
+          <div class="step line--delhi-yellow">
+            <div class="rail">
+              <div class="rail-line"></div>
+              <div class="rail-dot dot-mid"></div>
+              <div class="rail-line"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-name">Azadpur</div>
+              <div class="step-tags">
+                <span class="city-tag">1 stop</span>
+              </div>
+            </div>
+          </div>
+          <div class="step step-xchange">
+            <div class="rail">
+              <div class="rail-line line--delhi-yellow"></div>
+              <div class="rail-dot dot-xchange">
+                <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#interchange"></use></svg>
+              </div>
+              <div class="rail-line line--delhi-pink"></div>
+            </div>
+            <div class="xchange-card">
+              <div class="xchange-label">
+                <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#interchange"></use></svg>
+                Interchange Station
+              </div>
+              <div class="xchange-name">Azadpur</div>
+              <div class="xchange-meta">
+                <span class="mgi-line-badge line--delhi-yellow">Yellow Line</span>
+                <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#arrow-right"></use></svg>
+                <span class="mgi-line-badge line--delhi-pink">Pink Line</span>
+                <span class="platform-tag">Walk ~4 min</span>
+              </div>
+            </div>
+          </div>
+          <div class="step step-last line--delhi-pink">
+            <div class="rail">
+              <div class="rail-line"></div>
+              <div class="rail-dot dot-dest"><span>B</span></div>
+              <div class="rail-line invis"></div>
+            </div>
+            <div class="step-body">
+              <div class="step-name">Dilli Haat INA</div>
+              <div class="step-tags">
+                <span class="mgi-line-badge line--delhi-pink">Pink Line</span>
+                <span class="city-tag">Destination</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mgi-map-scroll">
+          <div class="mgi-map-track">
+            <div class="mgi-stn current line--rrts"><span class="dot"></span><span class="sname">Anand Vihar</span><span class="mgi-you">Origin</span></div>
+            <div class="mgi-conn line--rrts"></div>
+            <div class="mgi-stn line--rrts"><span class="dot"></span><span class="sname">Sahibabad</span></div>
+            <div class="mgi-conn line--rrts"></div>
+            <div class="mgi-stn line--rrts"><span class="dot"></span><span class="sname">Ghaziabad</span></div>
+            <div class="mgi-conn line--rrts"></div>
+            <div class="mgi-stn line--rrts"><span class="dot"></span><span class="sname">Guldhar</span></div>
+            <div class="mgi-conn line--rrts"></div>
+            <div class="mgi-stn current line--meerut-green"><span class="dot"></span><span class="sname">Duhai</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Autocomplete Input & Swap -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Input with Autocomplete</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="sc">
+          <div class="fd">
+            <label class="fl" for="sg-from">From</label>
+            <div class="ac-wrap">
+              <input id="sg-from" class="ac-input" type="text" value="Anand Vihar" autocomplete="off"/>
+            </div>
+          </div>
+          <div class="swap-row">
+            <button class="swap" type="button" aria-label="Swap stations">
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#swap"></use></svg>
+            </button>
+          </div>
+          <div class="fd">
+            <label class="fl" for="sg-to">To</label>
+            <div class="ac-wrap">
+              <input id="sg-to" class="ac-input" type="text" placeholder="Search station..." autocomplete="off"/>
+            </div>
+          </div>
+          <button class="btn-find" type="button">Find Route</button>
+        </div>
+      </section>
+
+      <!-- 7. Responsive Table -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Scrollable Data Table</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-scroll">
+          <table class="mgi-tbl">
+            <thead>
+              <tr>
+                <th>Corridor</th>
+                <th>First Train</th>
+                <th>Last Train</th>
+                <th>Peak Headway</th>
+                <th>Standard Fare</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Namo Bharat RRTS</td>
+                <td>06:00 AM</td>
+                <td>10:30 PM</td>
+                <td>10 min</td>
+                <td>₹20–₹213</td>
+              </tr>
+              <tr>
+                <td>Delhi Metro Yellow Line</td>
+                <td>05:45 AM</td>
+                <td>11:00 PM</td>
+                <td>4–6 min</td>
+                <td>₹10–₹60</td>
+              </tr>
+              <tr>
+                <td>Bengaluru Purple Line</td>
+                <td>05:00 AM</td>
+                <td>11:00 PM</td>
+                <td>4–6 min</td>
+                <td>₹10–₹90</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 8. Alerts & Accordion -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Alert Boxes &amp; FAQ Accordion</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-alert">
+          <svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#info"></use></svg>
+          <div><strong>Smart Card Discount:</strong> Commuters using NCMC or DMRC Smart Cards receive a 10% discount on base fares.</div>
+        </div>
+        <div class="mgi-alert mgi-alert--warning">
+          <svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#warning"></use></svg>
+          <div><strong>Schedule Advisory:</strong> Sunday morning services on Namo Bharat start at 08:00 AM instead of 06:00 AM.</div>
+        </div>
+        <div class="mgi-faq-wrap">
+          <details open>
+            <summary>
+              <span>How do interchange walks work between lines?</span>
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg>
+            </summary>
+            <p>Follow overhead corridor colour signage inside the paid concourse; no second ticket is required for direct metro interchanges.</p>
+          </details>
+          <details>
+            <summary>
+              <span>Are stations accessible for wheelchair users?</span>
+              <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg>
+            </summary>
+            <p>Yes, lifts, tactile paving, and wide AFC gates are available across concourse and platform levels.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 9. Complete SVG Icon Set -->
+      <section class="mgi-card">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title">Unified Icon Set (/assets/icons/sprite.svg)</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <div class="mgi-fac-grid">
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#train"></use></svg></div><span class="mgi-fac-label">train</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#station"></use></svg></div><span class="mgi-fac-label">station</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#interchange"></use></svg></div><span class="mgi-fac-label">interchange</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#gate"></use></svg></div><span class="mgi-fac-label">gate</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#accessibility"></use></svg></div><span class="mgi-fac-label">accessibility</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#clock"></use></svg></div><span class="mgi-fac-label">clock</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#fare"></use></svg></div><span class="mgi-fac-label">fare</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#ticket"></use></svg></div><span class="mgi-fac-label">ticket</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#parking"></use></svg></div><span class="mgi-fac-label">parking</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#bus"></use></svg></div><span class="mgi-fac-label">bus</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#auto"></use></svg></div><span class="mgi-fac-label">auto</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#map-pin"></use></svg></div><span class="mgi-fac-label">map-pin</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#swap"></use></svg></div><span class="mgi-fac-label">swap</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#search"></use></svg></div><span class="mgi-fac-label">search</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#menu"></use></svg></div><span class="mgi-fac-label">menu</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg></div><span class="mgi-fac-label">chevron-down</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></div><span class="mgi-fac-label">chevron-right</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#arrow-left"></use></svg></div><span class="mgi-fac-label">arrow-left</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#arrow-right"></use></svg></div><span class="mgi-fac-label">arrow-right</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#info"></use></svg></div><span class="mgi-fac-label">info</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#warning"></use></svg></div><span class="mgi-fac-label">warning</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#external-link"></use></svg></div><span class="mgi-fac-label">external-link</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#elevator"></use></svg></div><span class="mgi-fac-label">elevator</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#stairs"></use></svg></div><span class="mgi-fac-label">stairs</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#phone"></use></svg></div><span class="mgi-fac-label">phone</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#shield"></use></svg></div><span class="mgi-fac-label">shield</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#leaf"></use></svg></div><span class="mgi-fac-label">leaf</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#help-circle"></use></svg></div><span class="mgi-fac-label">help-circle</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#droplet"></use></svg></div><span class="mgi-fac-label">droplet</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#heart-pulse"></use></svg></div><span class="mgi-fac-label">heart-pulse</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#utensils"></use></svg></div><span class="mgi-fac-label">utensils</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#restroom"></use></svg></div><span class="mgi-fac-label">restroom</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#camera-off"></use></svg></div><span class="mgi-fac-label">camera-off</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#calendar"></use></svg></div><span class="mgi-fac-label">calendar</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#luggage"></use></svg></div><span class="mgi-fac-label">luggage</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#plus"></use></svg></div><span class="mgi-fac-label">plus</span></div>
+          <div class="mgi-fac-card"><div class="mgi-icon-wrap"><svg class="mgi-icon"><use href="/assets/icons/sprite.svg#minus"></use></svg></div><span class="mgi-fac-label">minus</span></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="mgi-footer">
+    <div class="site-footer-inner">
+      <div class="foot-logo">
+        <svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg>
+        MetroGuideIndia
+      </div>
+      <p class="foot-desc">Independent transit utility for Namo Bharat RRTS, Delhi Metro, and Bengaluru Namma Metro.</p>
+      <div class="foot-links">
+        <a href="/">Home</a><span>·</span>
+        <a href="/delhi-metro/">Delhi Metro</a><span>·</span>
+        <a href="/bengaluru-metro/">Bengaluru Metro</a><span>·</span>
+        <a href="/blog">Blog</a><span>·</span>
+        <a href="/stations">Stations</a><span>·</span>
+        <a href="/about.html">About</a>
+      </div>
+      <p class="foot-copy">© 2026 MetroGuideIndia. Independent Transit Resource.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var btn = document.querySelector('.mgi-menu-btn');
+      var drawer = document.getElementById('mgi-mobile-nav');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var open = drawer.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', String(open));
+        });
+      }
+      document.querySelectorAll('.mgi-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.mgi-tab').forEach(function (t) {
+            t.classList.remove('is-active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('is-active');
+          tab.setAttribute('aria-selected', 'true');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

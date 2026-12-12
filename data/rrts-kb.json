@@ -1,0 +1,3562 @@
+{
+  "schema_version": "1.0",
+  "system": "Namo Bharat RRTS (Delhi–Ghaziabad–Meerut)",
+  "operator": "National Capital Region Transport Corporation (NCRTC) / DB RRTS Operations India Pvt. Ltd.",
+  "as_of": "2026-12-11",
+  "helpline": {
+    "ncrtc": "08069651515",
+    "email": "customercare@ncrtc.in",
+    "website": "https://namobharat.ncrtc.in/"
+  },
+  "corridor": {
+    "corridor_id": "DELHI_MEERUT_RRTS",
+    "name": "Delhi–Ghaziabad–Meerut RRTS",
+    "length_km": 82.15,
+    "max_operating_speed_kmph": 160,
+    "average_speed_kmph": 100,
+    "total_stations": 16,
+    "operational_stations": 15,
+    "under_construction_stations": 1,
+    "full_corridor_opened_on": "2026-02-22",
+    "depots": [
+      "Duhai",
+      "Modipuram",
+      "Jangpura (under construction)"
+    ],
+    "shared_meerut_metro_note": "Meerut Metro shares the 23 km Meerut corridor from Meerut South (A10) to Modipuram (A21) with 13 stations (interchanges at Meerut South, Shatabdi Nagar, Begumpul, Modipuram)."
+  },
+  "timings": {
+    "regular_trains": {
+      "frequency_min": 10,
+      "mon_sat": {
+        "first_train": "06:00",
+        "last_train": "22:00"
+      },
+      "sunday": {
+        "first_train": "08:00",
+        "last_train": "22:00"
+      },
+      "end_to_end_duration_min": 64
+    },
+    "superfast_trains": {
+      "launched_on": "2026-11-16",
+      "services_per_day": 8,
+      "departures_from_both_termini": [
+        "08:00",
+        "08:30",
+        "18:00",
+        "18:30"
+      ],
+      "stops": [
+        "Sarai Kale Khan",
+        "Anand Vihar",
+        "Ghaziabad",
+        "Begumpul",
+        "Modipuram"
+      ],
+      "end_to_end_duration_min": 50
+    }
+  },
+  "fares": {
+    "currency": "INR",
+    "min_fare": 20,
+    "max_standard_fare": 210,
+    "max_premium_fare": 250,
+    "premium_coach_note": "Premium coach fares are ~20% higher than Standard coach fares and include reclining seats, footrests, and Premium Lounge access.",
+    "ticketing_options": [
+      "Namo Bharat Connect App (eQR ticket, same-day validity, scan within 240 minutes; 1 loyalty point per ₹1 spent worth ₹0.10, redeemable from 300 points)",
+      "Paper QR ticket at station counters / TVMs",
+      "NCMC (National Common Mobility Card)"
+    ],
+    "child_policy": "Children under 90 cm travel free with an adult.",
+    "standard_matrix": {
+      "Sarai Kale Khan": {
+        "New Ashok Nagar": 30,
+        "Anand Vihar": 50,
+        "Sahibabad": 60,
+        "Ghaziabad": 80,
+        "Guldhar": 90,
+        "Duhai": 100,
+        "Muradnagar": 120,
+        "Modi Nagar South": 140,
+        "Modi Nagar North": 140,
+        "Meerut South": 160,
+        "Shatabdi Nagar": 180,
+        "Begumpul": 200,
+        "Modipuram": 210
+      },
+      "New Ashok Nagar": {
+        "Sarai Kale Khan": 30,
+        "Anand Vihar": 30,
+        "Sahibabad": 50,
+        "Ghaziabad": 60,
+        "Guldhar": 70,
+        "Duhai": 80,
+        "Muradnagar": 100,
+        "Modi Nagar South": 120,
+        "Modi Nagar North": 130,
+        "Meerut South": 150,
+        "Shatabdi Nagar": 160,
+        "Begumpul": 180,
+        "Modipuram": 200
+      },
+      "Anand Vihar": {
+        "Sarai Kale Khan": 50,
+        "New Ashok Nagar": 30,
+        "Sahibabad": 30,
+        "Ghaziabad": 40,
+        "Guldhar": 50,
+        "Duhai": 60,
+        "Muradnagar": 80,
+        "Modi Nagar South": 100,
+        "Modi Nagar North": 100,
+        "Meerut South": 130,
+        "Shatabdi Nagar": 140,
+        "Begumpul": 160,
+        "Modipuram": 180
+      },
+      "Sahibabad": {
+        "Sarai Kale Khan": 60,
+        "New Ashok Nagar": 50,
+        "Anand Vihar": 30,
+        "Ghaziabad": 30,
+        "Guldhar": 30,
+        "Duhai": 40,
+        "Muradnagar": 60,
+        "Modi Nagar South": 80,
+        "Modi Nagar North": 90,
+        "Meerut South": 110,
+        "Shatabdi Nagar": 130,
+        "Begumpul": 140,
+        "Modipuram": 160
+      },
+      "Ghaziabad": {
+        "Sarai Kale Khan": 80,
+        "New Ashok Nagar": 60,
+        "Anand Vihar": 40,
+        "Sahibabad": 30,
+        "Guldhar": 20,
+        "Duhai": 30,
+        "Muradnagar": 40,
+        "Modi Nagar South": 60,
+        "Modi Nagar North": 80,
+        "Meerut South": 90,
+        "Shatabdi Nagar": 110,
+        "Begumpul": 120,
+        "Modipuram": 140
+      },
+      "Guldhar": {
+        "Sarai Kale Khan": 90,
+        "New Ashok Nagar": 70,
+        "Anand Vihar": 50,
+        "Sahibabad": 30,
+        "Ghaziabad": 20,
+        "Duhai": 20,
+        "Muradnagar": 30,
+        "Modi Nagar South": 50,
+        "Modi Nagar North": 60,
+        "Meerut South": 80,
+        "Shatabdi Nagar": 100,
+        "Begumpul": 120,
+        "Modipuram": 130
+      },
+      "Duhai": {
+        "Sarai Kale Khan": 100,
+        "New Ashok Nagar": 80,
+        "Anand Vihar": 60,
+        "Sahibabad": 40,
+        "Ghaziabad": 30,
+        "Guldhar": 20,
+        "Muradnagar": 20,
+        "Modi Nagar South": 40,
+        "Modi Nagar North": 50,
+        "Meerut South": 70,
+        "Shatabdi Nagar": 90,
+        "Begumpul": 100,
+        "Modipuram": 120
+      },
+      "Muradnagar": {
+        "Sarai Kale Khan": 120,
+        "New Ashok Nagar": 100,
+        "Anand Vihar": 80,
+        "Sahibabad": 60,
+        "Ghaziabad": 40,
+        "Guldhar": 30,
+        "Duhai": 20,
+        "Modi Nagar South": 20,
+        "Modi Nagar North": 30,
+        "Meerut South": 60,
+        "Shatabdi Nagar": 70,
+        "Begumpul": 90,
+        "Modipuram": 110
+      },
+      "Modi Nagar South": {
+        "Sarai Kale Khan": 140,
+        "New Ashok Nagar": 120,
+        "Anand Vihar": 100,
+        "Sahibabad": 80,
+        "Ghaziabad": 60,
+        "Guldhar": 50,
+        "Duhai": 40,
+        "Muradnagar": 20,
+        "Modi Nagar North": 20,
+        "Meerut South": 40,
+        "Shatabdi Nagar": 60,
+        "Begumpul": 70,
+        "Modipuram": 90
+      },
+      "Modi Nagar North": {
+        "Sarai Kale Khan": 140,
+        "New Ashok Nagar": 130,
+        "Anand Vihar": 100,
+        "Sahibabad": 90,
+        "Ghaziabad": 80,
+        "Guldhar": 60,
+        "Duhai": 50,
+        "Muradnagar": 30,
+        "Modi Nagar South": 20,
+        "Meerut South": 30,
+        "Shatabdi Nagar": 50,
+        "Begumpul": 60,
+        "Modipuram": 80
+      },
+      "Meerut South": {
+        "Sarai Kale Khan": 160,
+        "New Ashok Nagar": 150,
+        "Anand Vihar": 130,
+        "Sahibabad": 110,
+        "Ghaziabad": 90,
+        "Guldhar": 80,
+        "Duhai": 70,
+        "Muradnagar": 60,
+        "Modi Nagar South": 40,
+        "Modi Nagar North": 30,
+        "Shatabdi Nagar": 20,
+        "Begumpul": 40,
+        "Modipuram": 60
+      },
+      "Shatabdi Nagar": {
+        "Sarai Kale Khan": 180,
+        "New Ashok Nagar": 160,
+        "Anand Vihar": 140,
+        "Sahibabad": 130,
+        "Ghaziabad": 110,
+        "Guldhar": 100,
+        "Duhai": 90,
+        "Muradnagar": 70,
+        "Modi Nagar South": 60,
+        "Modi Nagar North": 50,
+        "Meerut South": 20,
+        "Begumpul": 20,
+        "Modipuram": 30
+      },
+      "Begumpul": {
+        "Sarai Kale Khan": 200,
+        "New Ashok Nagar": 180,
+        "Anand Vihar": 160,
+        "Sahibabad": 140,
+        "Ghaziabad": 120,
+        "Guldhar": 120,
+        "Duhai": 100,
+        "Muradnagar": 90,
+        "Modi Nagar South": 70,
+        "Modi Nagar North": 60,
+        "Meerut South": 40,
+        "Shatabdi Nagar": 20,
+        "Modipuram": 20
+      },
+      "Modipuram": {
+        "Sarai Kale Khan": 210,
+        "New Ashok Nagar": 200,
+        "Anand Vihar": 180,
+        "Sahibabad": 160,
+        "Ghaziabad": 140,
+        "Guldhar": 130,
+        "Duhai": 120,
+        "Muradnagar": 110,
+        "Modi Nagar South": 90,
+        "Modi Nagar North": 80,
+        "Meerut South": 60,
+        "Shatabdi Nagar": 30,
+        "Begumpul": 20
+      }
+    }
+  },
+  "parking_tariffs": {
+    "standard_up_and_skk": {
+      "four_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 30,
+        "6_to_12_hrs": 60,
+        "12_to_16_hrs": 80,
+        "16_hrs_to_close": 100,
+        "night_00_05": 200,
+        "monthly": 2000
+      },
+      "two_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 10,
+        "6_to_12_hrs": 25,
+        "12_to_16_hrs": 30,
+        "16_hrs_to_close": 30,
+        "night_00_05": 60,
+        "monthly": 600
+      },
+      "bicycle": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_12_hrs": 5,
+        "12_hrs_to_close": 10,
+        "night_00_05": 20
+      },
+      "helmet": {
+        "up_to_12_hrs": 5,
+        "12_to_24_hrs": 10
+      }
+    },
+    "anand_vihar": {
+      "four_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 50,
+        "6_to_12_hrs": 80,
+        "12_to_16_hrs": 90,
+        "16_hrs_to_close": 100,
+        "night_00_05": 200,
+        "monthly_5am_11pm": 2000,
+        "monthly_24x7": 3000
+      },
+      "two_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 20,
+        "6_to_12_hrs": 30,
+        "12_to_16_hrs": 40,
+        "16_hrs_to_close": 50,
+        "night_00_05": 60,
+        "monthly_5am_11pm": 600,
+        "monthly_24x7": 1000
+      },
+      "helmet": {
+        "up_to_12_hrs": 5,
+        "12_to_24_hrs": 10
+      }
+    }
+  },
+  "stations": [
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_JANGPURA",
+      "code": null,
+      "slug": "jangpura-rrts",
+      "status": "under_construction",
+      "names": {
+        "en": "Jangpura",
+        "hi": "जंगपुरा",
+        "former": []
+      },
+      "location": {
+        "lat": null,
+        "lng": null,
+        "address": "Jangpura, South East Delhi, Delhi",
+        "pincode": null,
+        "district": "South East Delhi",
+        "zone": "South Delhi"
+      },
+      "structure": {
+        "type": "at-grade",
+        "levels": null,
+        "total_platforms": null,
+        "opened_on": null,
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 0,
+          "superfast_stop": false,
+          "platforms": [],
+          "previous_station": null,
+          "next_station": "Sarai Kale Khan",
+          "distance_from_previous_km": null,
+          "opened_on": null
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [],
+      "facilities": {
+        "toilets": null,
+        "drinking_water": null,
+        "first_aid": null,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": null,
+          "two_wheeler_capacity": null,
+          "four_wheeler_capacity": null,
+          "charges_note": "Stabling yard and station under construction (tender opened Feb 2026)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": null,
+        "station_control_room_phone": null,
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": null,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Delhi%E2%80%93Meerut_Regional_Rapid_Transit_System",
+          "https://www.magicbricks.com/news/big-upgrade-for-delhi-jangpura-rrts-station-work-resumes-with-focus-on-fast-and-reliable-services-check-details-rbmb/148069.html"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_SARAI_KALE_KHAN",
+      "code": "Z00",
+      "slug": "sarai-kale-khan-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Sarai Kale Khan",
+        "hi": "सराय काले खाँ",
+        "former": []
+      },
+      "location": {
+        "lat": 28.588512,
+        "lng": 77.258407,
+        "address": "Sarai Kale Khan, South East Delhi, New Delhi",
+        "pincode": "110013",
+        "district": "South East Delhi",
+        "zone": "South Delhi"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 6,
+        "opened_on": "2026-02-22",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 1,
+          "superfast_stop": true,
+          "platforms": [
+            {
+              "platform_no": 2,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": "06:00",
+              "last_train": "22:00"
+            },
+            {
+              "platform_no": 3,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": "06:00",
+              "last_train": "22:00"
+            },
+            {
+              "platform_no": 4,
+              "towards": "Modipuram / Terminating",
+              "direction": "up",
+              "type": "island",
+              "first_train": "06:00",
+              "last_train": "22:00"
+            }
+          ],
+          "previous_station": "Jangpura (under construction)",
+          "next_station": "New Ashok Nagar",
+          "distance_from_previous_km": null,
+          "opened_on": "2026-02-22"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Delhi Metro",
+            "with_line_id": "PINK",
+            "station_name": "Sarai Kale Khan - Nizamuddin",
+            "walking_time_min": 3,
+            "directions_text": "Direct pedestrian/FOB connectivity (~150 m) to Pink Line Metro.",
+            "step_free": true
+          },
+          {
+            "with_system": "Indian Railways",
+            "with_line_id": "NR",
+            "station_name": "Hazrat Nizamuddin",
+            "walking_time_min": 4,
+            "directions_text": "Connected via foot overbridge (~200 m) with moving walkways.",
+            "step_free": true
+          },
+          {
+            "with_system": "ISBT",
+            "with_line_id": "ISBT",
+            "station_name": "Vir Haqiqat Rai ISBT Sarai Kale Khan",
+            "walking_time_min": 5,
+            "directions_text": "Direct multi-modal hub access (~300 m).",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "On road going to Meerut",
+          "landmarks": [
+            "Parking Gate 1",
+            "Sarai Kale Khan"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "On road going to Meerut",
+          "landmarks": [
+            "Hazrat Nizamuddin Side"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "On road going to Meerut",
+          "landmarks": [
+            "ISBT Sarai Kale Khan"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": "On road going to Delhi",
+          "landmarks": [
+            "Delhi Metro Pink Line Link"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 5,
+          "label": "Gate 5",
+          "side": "On road going to Delhi",
+          "landmarks": [],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": null,
+          "status": "closed",
+          "status_note": "Closed / Yet to open per NCRTC",
+          "effective_from": null
+        },
+        {
+          "gate_no": 6,
+          "label": "Gate 6",
+          "side": "Yet to Open",
+          "landmarks": [],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": null,
+          "status": "closed",
+          "status_note": "Closed / Yet to open per NCRTC",
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 100,
+          "four_wheeler_capacity": 50,
+          "charges_note": "NCRTC standard parking rates at Gate 1 (4W: ₹30/6h, ₹60/12h, ₹100/day; 2W: ₹10/6h, ₹25/12h, ₹30/day)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928744",
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "Sarai Kale Khan ISBT",
+            "distance_m": 300,
+            "routes": [
+              "DTC",
+              "UPSRTC",
+              "Haryana Roadways"
+            ]
+          }
+        ],
+        "railway_station": {
+          "name": "Hazrat Nizamuddin",
+          "distance_km": 0.2,
+          "via": "Foot Overbridge"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Vir Haqiqat Rai ISBT",
+          "category": "bus_terminal",
+          "nearest_gate": 3,
+          "distance_m": 300
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=12",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Sarai_Kale_Khan_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_NEW_ASHOK_NAGAR",
+      "code": "A01",
+      "slug": "new-ashok-nagar-rrts",
+      "status": "operational",
+      "names": {
+        "en": "New Ashok Nagar",
+        "hi": "न्यू अशोक नगर",
+        "former": []
+      },
+      "location": {
+        "lat": 28.590734,
+        "lng": 77.302104,
+        "address": "New Ashok Nagar, East Delhi, New Delhi",
+        "pincode": "110096",
+        "district": "East Delhi",
+        "zone": "East Delhi"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2025-01-05",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 2,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": "06:06",
+              "last_train": "22:06"
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Sarai Kale Khan",
+          "next_station": "Anand Vihar",
+          "distance_from_previous_km": 5.29,
+          "opened_on": "2025-01-05"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Delhi Metro",
+            "with_line_id": "BLUE",
+            "station_name": "New Ashok Nagar",
+            "walking_time_min": 2,
+            "directions_text": "Direct concourse/FOB link to Delhi Metro Blue Line station.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "North-Western Side",
+          "landmarks": [
+            "Parking Gate 1",
+            "New Ashok Nagar Metro"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "East / Noida Link Side",
+          "landmarks": [
+            "Parking Gate 2",
+            "DND / Noida Border"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "New Ashok Nagar Block Side",
+          "landmarks": [
+            "New Ashok Nagar Market"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 284,
+          "four_wheeler_capacity": 73,
+          "charges_note": "Parking at Gates 1 & 2 (4W: 20+53=73 spaces; 2W: 97+187=284 spaces). EV charging available."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "New Ashok Nagar Metro / Border",
+            "distance_m": 150,
+            "routes": [
+              "D035",
+              "D039"
+            ]
+          }
+        ],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "New Ashok Nagar Market",
+          "category": "market",
+          "nearest_gate": 3,
+          "distance_m": 250
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/New_Ashok_Nagar_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_ANAND_VIHAR",
+      "code": "A02",
+      "slug": "anand-vihar-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Anand Vihar",
+        "hi": "आनंद विहार",
+        "former": []
+      },
+      "location": {
+        "lat": 28.64772,
+        "lng": 77.317714,
+        "address": "Anand Vihar, East Delhi, Delhi",
+        "pincode": "110092",
+        "district": "East Delhi",
+        "zone": "East Delhi"
+      },
+      "structure": {
+        "type": "underground",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2025-01-05",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 3,
+          "superfast_stop": true,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": "06:12",
+              "last_train": "22:12"
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "New Ashok Nagar",
+          "next_station": "Sahibabad",
+          "distance_from_previous_km": 7.12,
+          "opened_on": "2025-01-05"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Delhi Metro",
+            "with_line_id": "BLUE",
+            "station_name": "Anand Vihar",
+            "walking_time_min": 4,
+            "directions_text": "Connected via FOB towards DMRC Blue & Pink Lines.",
+            "step_free": true
+          },
+          {
+            "with_system": "Delhi Metro",
+            "with_line_id": "PINK",
+            "station_name": "Anand Vihar",
+            "walking_time_min": 4,
+            "directions_text": "Connected via FOB towards DMRC Blue & Pink Lines.",
+            "step_free": true
+          },
+          {
+            "with_system": "Indian Railways",
+            "with_line_id": "NR",
+            "station_name": "Anand Vihar Terminal",
+            "walking_time_min": 4,
+            "directions_text": "Direct access towards Anand Vihar Terminal Railway Station.",
+            "step_free": true
+          },
+          {
+            "with_system": "ISBT",
+            "with_line_id": "ISBT",
+            "station_name": "Anand Vihar ISBT",
+            "walking_time_min": 5,
+            "directions_text": "Connected via FOB towards Anand Vihar ISBT.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Chaudhary Charan Singh Marg",
+          "landmarks": [
+            "Chaudhary Charan Singh Marg",
+            "EV Charging",
+            "Parking Gate 1"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Anand Vihar Terminal Railway Station Side",
+          "landmarks": [
+            "Anand Vihar Terminal",
+            "Cab Pickup Zone"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "FOB towards DMRC & Anand Vihar ISBT",
+          "landmarks": [
+            "Anand Vihar Metro",
+            "Anand Vihar ISBT",
+            "Pacific Mall"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 105,
+          "four_wheeler_capacity": 20,
+          "charges_note": "Anand Vihar special NCRTC parking rates (4W: ₹50/6h, ₹80/12h, ₹100/day; 2W: ₹20/6h, ₹30/12h, ₹50/day)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "Anand Vihar ISBT",
+            "distance_m": 250,
+            "routes": [
+              "D035",
+              "D039",
+              "UPSRTC"
+            ]
+          }
+        ],
+        "railway_station": {
+          "name": "Anand Vihar Terminal",
+          "distance_km": 0.3,
+          "via": "Foot Overbridge"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Pacific Mall",
+          "category": "mall",
+          "nearest_gate": 3,
+          "distance_m": 400
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=11",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Anand_Vihar_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_SAHIBABAD",
+      "code": "A03",
+      "slug": "sahibabad-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Sahibabad",
+        "hi": "साहिबाबाद",
+        "former": []
+      },
+      "location": {
+        "lat": 28.66754,
+        "lng": 77.365493,
+        "address": "Madan Mohan Malviya Marg, Sahibabad Industrial Area Site 4, Vasundhara, Ghaziabad, Uttar Pradesh",
+        "pincode": "201010",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2023-10-20",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 4,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Anand Vihar",
+          "next_station": "Ghaziabad",
+          "distance_from_previous_km": 6.13,
+          "opened_on": "2023-10-20"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Delhi end on road going to Mohan Nagar",
+          "landmarks": [
+            "Sahibabad Bus Depot",
+            "EV Charging",
+            "Parking Gate 1"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Meerut end on road going to Mohan Nagar",
+          "landmarks": [
+            "Vasundhara Sectors 1-18"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "Delhi side, Madan Mohan Malviya Marg",
+          "landmarks": [
+            "Shri Digambar Jain Mandir",
+            "Sardar Patel Udyan",
+            "Parking Gate 3"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 100,
+          "four_wheeler_capacity": 81,
+          "charges_note": "Parking at Gates 1 & 3 (4W: 31+50=81 spaces; 2W: 100 spaces at Gate 3). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "Sahibabad Bus Depot",
+            "distance_m": 200,
+            "routes": [
+              "UPSRTC"
+            ]
+          }
+        ],
+        "railway_station": {
+          "name": "Sahibabad Junction",
+          "distance_km": 1.3,
+          "via": "Road / Auto"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Naveen Fruits & Vegetable Market",
+          "category": "market",
+          "nearest_gate": 1,
+          "distance_m": 500
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=1",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Sahibabad_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_GHAZIABAD",
+      "code": "A04",
+      "slug": "ghaziabad-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Ghaziabad",
+        "hi": "ग़ाज़ियाबाद",
+        "former": []
+      },
+      "location": {
+        "lat": 28.672365,
+        "lng": 77.41132,
+        "address": "Meerut Trisection, Sector 7, Patel Nagar, Ghaziabad, Uttar Pradesh",
+        "pincode": "201003",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 4,
+        "total_platforms": 4,
+        "opened_on": "2023-10-20",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 5,
+          "superfast_stop": true,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Sahibabad",
+          "next_station": "Guldhar",
+          "distance_from_previous_km": 5.05,
+          "opened_on": "2023-10-20"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Delhi Metro",
+            "with_line_id": "RED",
+            "station_name": "Shaheed Sthal (New Bus Adda)",
+            "walking_time_min": 4,
+            "directions_text": "Approx. 250 m walk via Gate 3 / Meerut Mod Gol Chakkar.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Delhi end on road going to Meerut",
+          "landmarks": [
+            "Traffic Police Training Centre"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Meerut end on road going to Meerut",
+          "landmarks": [
+            "Patel Nagar"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "Meerut end, Meerut Mod Gol Chakkar",
+          "landmarks": [
+            "Shaheed Sthal Metro Station"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": "Delhi end",
+          "landmarks": [
+            "Mahamaya Stadium",
+            "Parking Gate 4&5"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 5,
+          "label": "Gate 5",
+          "side": "Meerut end",
+          "landmarks": [
+            "Arya Nagar",
+            "Parking Gate 4&5"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 162,
+          "four_wheeler_capacity": 60,
+          "charges_note": "Parking at Gate 4&5 (4W: 60 spaces; 2W: 162 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928705",
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "Meerut Trisection / Shaheed Sthal",
+            "distance_m": 250,
+            "routes": [
+              "UPSRTC"
+            ]
+          }
+        ],
+        "railway_station": {
+          "name": "Ghaziabad Junction",
+          "distance_km": 3.0,
+          "via": "Road / Auto"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Mahamaya Stadium",
+          "category": "stadium",
+          "nearest_gate": 4,
+          "distance_m": 350
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=2",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Ghaziabad_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_GULDHAR",
+      "code": "A05",
+      "slug": "guldhar-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Guldhar",
+        "hi": "गुलधर",
+        "former": []
+      },
+      "location": {
+        "lat": 28.69956,
+        "lng": 77.44582,
+        "address": "Delhi-Meerut Road, Meerut Road Industrial Area, Ghaziabad, Uttar Pradesh",
+        "pincode": "201017",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2023-10-20",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 6,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Ghaziabad",
+          "next_station": "Duhai",
+          "distance_from_previous_km": 4.0,
+          "opened_on": "2023-10-20"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Meerut end on road going to Meerut",
+          "landmarks": [
+            "Raj Kumar Goel Institute of Technology (RKGIT)",
+            "Raj Nagar Extension"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Delhi end on road going to Delhi",
+          "landmarks": [
+            "EV Charging",
+            "Parking Gate 2",
+            "Sanjay Nagar"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 250,
+          "four_wheeler_capacity": 70,
+          "charges_note": "Parking at Gate 2 (4W: 70 spaces; 2W: 250 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928706",
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": {
+          "name": "Guldhar",
+          "distance_km": 1.3,
+          "via": "Road / Auto"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Raj Kumar Goel Institute of Technology",
+          "category": "education",
+          "nearest_gate": 1,
+          "distance_m": 300
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=3",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Guldhar_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_DUHAI",
+      "code": "A06",
+      "slug": "duhai-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Duhai",
+        "hi": "दुहाई",
+        "former": []
+      },
+      "location": {
+        "lat": 28.72734,
+        "lng": 77.47179,
+        "address": "Delhi-Meerut Road, Duhai, Basantpur Saitli, Ghaziabad, Uttar Pradesh",
+        "pincode": "201003",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 3,
+        "opened_on": "2023-10-20",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 7,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": "05:57",
+              "last_train": "22:38"
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": "05:50",
+              "last_train": "22:29"
+            },
+            {
+              "platform_no": 3,
+              "towards": "Duhai Depot (Spur)",
+              "direction": "spur",
+              "type": "side",
+              "first_train": "06:07",
+              "last_train": "22:07"
+            }
+          ],
+          "previous_station": "Guldhar",
+          "next_station": "Muradnagar",
+          "distance_from_previous_km": 3.97,
+          "opened_on": "2023-10-20"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Delhi end on road going to Meerut",
+          "landmarks": [
+            "Drizzling Land Water Park"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Meerut end on road going to Meerut",
+          "landmarks": [
+            "Babu Banarasi Das Institute of Technology"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": null,
+          "status": "closed",
+          "status_note": "Closed / Yet to open per NCRTC",
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "Meerut end on road going to Delhi",
+          "landmarks": [
+            "IAMR Group of Institutions",
+            "Parking Gate 3"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": "Delhi end on road going to Delhi",
+          "landmarks": [
+            "EV Charging"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 180,
+          "four_wheeler_capacity": 32,
+          "charges_note": "Parking at Gate 3 (4W: 32 spaces; 2W: 180 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928707",
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Drizzling Land Water Park",
+          "category": "park",
+          "nearest_gate": 1,
+          "distance_m": 400
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=4",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Duhai_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_DUHAI_DEPOT",
+      "code": "AS2",
+      "slug": "duhai-depot-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Duhai Depot",
+        "hi": "दुहाई डिपो",
+        "former": []
+      },
+      "location": {
+        "lat": 28.74208,
+        "lng": 77.46794,
+        "address": "Duhai-Bhikanpur Road, Basantpur Saitli, Ghaziabad, Uttar Pradesh",
+        "pincode": "201003",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "at-grade",
+        "levels": 2,
+        "total_platforms": 2,
+        "opened_on": "2023-10-20",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 8,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Delhi (via Duhai)",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Delhi (via Duhai)",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Duhai (Spur Line)",
+          "next_station": null,
+          "distance_from_previous_km": 2.13,
+          "opened_on": "2023-10-20"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Eastern Peripheral Expressway (EPE) Side",
+          "landmarks": [
+            "Eastern Peripheral Expressway"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Eastern Peripheral Expressway (EPE) Side",
+          "landmarks": [
+            "Eastern Peripheral Expressway"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "Duhai Depot & Bhikanpur Side",
+          "landmarks": [
+            "Duhai Depot",
+            "Village Bhikanpur"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": null,
+          "four_wheeler_capacity": null,
+          "charges_note": "At-grade parking available with NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928708",
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Eastern Peripheral Expressway",
+          "category": "highway",
+          "nearest_gate": 1,
+          "distance_m": 500
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=5",
+          "https://en.wikipedia.org/wiki/Duhai_Depot_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_MURADNAGAR",
+      "code": "A07",
+      "slug": "muradnagar-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Muradnagar",
+        "hi": "मुरादनगर",
+        "former": []
+      },
+      "location": {
+        "lat": 28.77046,
+        "lng": 77.51076,
+        "address": "187, NH 34 (Delhi-Meerut Road), Brij Vihar Colony, Muradnagar, Uttar Pradesh",
+        "pincode": "201206",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2024-03-06",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 9,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Duhai",
+          "next_station": "Modi Nagar South",
+          "distance_from_previous_km": 4.03,
+          "opened_on": "2024-03-06"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Meerut end on road going to Meerut",
+          "landmarks": [
+            "EV Charging",
+            "Parking Gate 1",
+            "Muradnagar"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Delhi end on road going to Delhi",
+          "landmarks": [
+            "Ordnance Factory Complex Side"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 175,
+          "four_wheeler_capacity": 70,
+          "charges_note": "Parking at Gate 1 (4W: 70 spaces; 2W: 175 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9311040541",
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": {
+          "name": "Muradnagar",
+          "distance_km": 1.6,
+          "via": "Road / Auto"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Ordnance Factory Complex",
+          "category": "industrial",
+          "nearest_gate": 2,
+          "distance_m": 1600
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=6",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Murad_Nagar_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_MODI_NAGAR_SOUTH",
+      "code": "A08",
+      "slug": "modi-nagar-south-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Modi Nagar South",
+        "hi": "मोदीनगर साउथ",
+        "former": []
+      },
+      "location": {
+        "lat": 28.81754,
+        "lng": 77.5566,
+        "address": "NH 34 (Delhi-Meerut Road), Modinagar, Uttar Pradesh",
+        "pincode": "201204",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2024-03-06",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 10,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Muradnagar",
+          "next_station": "Modi Nagar North",
+          "distance_from_previous_km": 7.0,
+          "opened_on": "2024-03-06"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Meerut end on road going to Meerut",
+          "landmarks": [
+            "Parking Gate 1",
+            "Modinagar"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Delhi end on road going to Delhi",
+          "landmarks": [
+            "EV Charging",
+            "SRM University Approach"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 88,
+          "four_wheeler_capacity": 20,
+          "charges_note": "Parking at Gate 1 (4W: 20 spaces; 2W: 88 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289928722",
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": {
+          "name": "Modinagar",
+          "distance_km": 2.1,
+          "via": "Road / Auto"
+        },
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Modi Sugar Mill",
+          "category": "landmark",
+          "nearest_gate": 1,
+          "distance_m": 1500
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=7",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Modinagar_South_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_MODI_NAGAR_NORTH",
+      "code": "A09",
+      "slug": "modi-nagar-north-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Modi Nagar North",
+        "hi": "मोदीनगर नॉर्थ",
+        "former": []
+      },
+      "location": {
+        "lat": 28.84373,
+        "lng": 77.58345,
+        "address": "GT Road (NH 34), near ICICI Bank Branch, Modinagar, Uttar Pradesh",
+        "pincode": "201204",
+        "district": "Ghaziabad",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2024-03-06",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 11,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Modi Nagar South",
+          "next_station": "Meerut South",
+          "distance_from_previous_km": 4.0,
+          "opened_on": "2024-03-06"
+        }
+      ],
+      "interchange": {
+        "is_interchange": false,
+        "connections": []
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Meerut Side",
+          "landmarks": [
+            "Parking Gate 1",
+            "Modinagar North"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Delhi Side",
+          "landmarks": [
+            "GT Road"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 136,
+          "four_wheeler_capacity": 60,
+          "charges_note": "Parking at Gate 1 (4W: 60 spaces; 2W: 136 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Modinagar_North_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_MEERUT_SOUTH",
+      "code": "A10",
+      "slug": "meerut-south-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Meerut South",
+        "hi": "मेरठ साउथ",
+        "former": []
+      },
+      "location": {
+        "lat": 28.90388,
+        "lng": 77.63203,
+        "address": "NH 34 (Delhi-Meerut Road), Bhood Baral, Meerut, Uttar Pradesh",
+        "pincode": "250103",
+        "district": "Meerut",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 3,
+        "opened_on": "2024-08-18",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 12,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 3,
+              "towards": "Meerut Metro Terminus / Delhi",
+              "direction": "down",
+              "type": "side",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Modi Nagar North",
+          "next_station": "Shatabdi Nagar",
+          "distance_from_previous_km": 8.0,
+          "opened_on": "2024-08-18"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Meerut Metro",
+            "with_line_id": "MEERUT_METRO",
+            "station_name": "Meerut South",
+            "walking_time_min": 1,
+            "directions_text": "Same-station cross-platform interchange with Meerut Metro.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "On road going to Meerut",
+          "landmarks": [
+            "EV Charging",
+            "Parking Gate 1",
+            "Meerut Bypass"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "On road going to Delhi",
+          "landmarks": [
+            "Parking Gate 2",
+            "Delhi-Meerut Expressway"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 752,
+          "four_wheeler_capacity": 232,
+          "charges_note": "Multi-level + surface parking at Gates 1 & 2 (4W: 60+172=232 spaces; 2W: 370+382=752 spaces)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "7428307121",
+        "ev_charging": true,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Delhi-Meerut Expressway Start",
+          "category": "highway",
+          "nearest_gate": 2,
+          "distance_m": 300
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=9",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Meerut_South_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_SHATABDI_NAGAR",
+      "code": "A13",
+      "slug": "shatabdi-nagar-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Shatabdi Nagar",
+        "hi": "शताब्दी नगर",
+        "former": []
+      },
+      "location": {
+        "lat": 28.94761,
+        "lng": 77.67359,
+        "address": "NH 58, Shatabdi Nagar, Sector 5, MDA, Meerut, Uttar Pradesh",
+        "pincode": "250002",
+        "district": "Meerut",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 4,
+        "opened_on": "2026-02-22",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 13,
+          "superfast_stop": false,
+          "platforms": [
+            {
+              "platform_no": 2,
+              "towards": "Modipuram (Namo Bharat)",
+              "direction": "up",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 3,
+              "towards": "Sarai Kale Khan (Namo Bharat)",
+              "direction": "down",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Meerut South",
+          "next_station": "Begumpul",
+          "distance_from_previous_km": 6.0,
+          "opened_on": "2026-02-22"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Meerut Metro",
+            "with_line_id": "MEERUT_METRO",
+            "station_name": "Shatabdi Nagar",
+            "walking_time_min": 1,
+            "directions_text": "Shared station with Meerut Metro (Platforms 1 & 4).",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "On road going to Meerut",
+          "landmarks": [
+            "Parking Gate 1",
+            "Shopprix Mall",
+            "Dainik Jagran"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "On road going to Delhi",
+          "landmarks": [
+            "Shatabdi Nagar Sector 5"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 253,
+          "four_wheeler_capacity": 26,
+          "charges_note": "Parking at Gate 1 (4W: 26 spaces; 2W: 253 spaces). NCRTC standard UP rates."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": "9289269611",
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Shopprix Mall",
+          "category": "mall",
+          "nearest_gate": 1,
+          "distance_m": 300
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/station-facilities?stationId=16",
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Shatabdi_Nagar_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_BEGUMPUL",
+      "code": "A17",
+      "slug": "begumpul-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Begumpul",
+        "hi": "बेगमपुल",
+        "former": []
+      },
+      "location": {
+        "lat": 28.99672,
+        "lng": 77.70571,
+        "address": "Begum Pul, Meerut, Uttar Pradesh",
+        "pincode": "250001",
+        "district": "Meerut",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "underground",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2026-02-22",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 14,
+          "superfast_stop": true,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Modipuram",
+              "direction": "up",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            }
+          ],
+          "previous_station": "Shatabdi Nagar",
+          "next_station": "Modipuram",
+          "distance_from_previous_km": 7.0,
+          "opened_on": "2026-02-22"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Meerut Metro",
+            "with_line_id": "MEERUT_METRO",
+            "station_name": "Begumpul",
+            "walking_time_min": 1,
+            "directions_text": "Shared underground interchange with Meerut Metro.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Gate 1 Side",
+          "landmarks": [
+            "Parking Gate 1",
+            "Begum Pul Market"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Gate 2 Side",
+          "landmarks": [
+            "Sadar Bazaar Side"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 3,
+          "label": "Gate 3",
+          "side": "Gate 3 Side",
+          "landmarks": [
+            "Parking Gate 3"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 4,
+          "label": "Gate 4",
+          "side": "Gate 4 Side",
+          "landmarks": [
+            "Parking Gate 4"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 400,
+          "four_wheeler_capacity": 0,
+          "charges_note": "Two-wheeler parking at Gates 1, 3, and 4 (200+100+100=400 spaces)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [
+        {
+          "name": "Begum Pul Commercial Hub",
+          "category": "market",
+          "nearest_gate": 1,
+          "distance_m": 100
+        }
+      ],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Begumpul_RRTS_station"
+        ]
+      },
+      "changelog": []
+    },
+    {
+      "schema_version": "1.0",
+      "station_id": "RRTS_MODIPURAM",
+      "code": "A21",
+      "slug": "modipuram-rrts",
+      "status": "operational",
+      "names": {
+        "en": "Modipuram",
+        "hi": "मोदीपुरम",
+        "former": []
+      },
+      "location": {
+        "lat": 29.07214,
+        "lng": 77.7088,
+        "address": "NH 58, Modipuram, Meerut, Uttar Pradesh",
+        "pincode": "250110",
+        "district": "Meerut",
+        "zone": "NCR / UP"
+      },
+      "structure": {
+        "type": "elevated",
+        "levels": 3,
+        "total_platforms": 2,
+        "opened_on": "2026-02-22",
+        "last_renovated": null
+      },
+      "lines": [
+        {
+          "line_id": "DELHI_MEERUT_RRTS",
+          "line_name": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+          "sequence_no": 15,
+          "superfast_stop": true,
+          "platforms": [
+            {
+              "platform_no": 1,
+              "towards": "Terminating / Depot",
+              "direction": "up",
+              "type": "island",
+              "first_train": null,
+              "last_train": null
+            },
+            {
+              "platform_no": 2,
+              "towards": "Sarai Kale Khan",
+              "direction": "down",
+              "type": "island",
+              "first_train": "06:00",
+              "last_train": "22:00"
+            }
+          ],
+          "previous_station": "Begumpul",
+          "next_station": null,
+          "distance_from_previous_km": 8.0,
+          "opened_on": "2026-02-22"
+        }
+      ],
+      "interchange": {
+        "is_interchange": true,
+        "connections": [
+          {
+            "with_system": "Meerut Metro",
+            "with_line_id": "MEERUT_METRO",
+            "station_name": "Modipuram",
+            "walking_time_min": 1,
+            "directions_text": "Northern terminus shared with Meerut Metro.",
+            "step_free": true
+          }
+        ]
+      },
+      "exits": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "Gate 1 Side",
+          "landmarks": [
+            "Parking Gate 1",
+            "NH 58"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "Gate 2 Side",
+          "landmarks": [
+            "Parking Gate 2",
+            "Modipuram"
+          ],
+          "facilities": [
+            "lift",
+            "escalator",
+            "stairs"
+          ],
+          "step_free": true,
+          "open_hours": {
+            "from": "06:00",
+            "to": "22:00"
+          },
+          "status": "open",
+          "status_note": null,
+          "effective_from": null
+        }
+      ],
+      "facilities": {
+        "toilets": true,
+        "drinking_water": true,
+        "first_aid": true,
+        "atm": null,
+        "lifts": null,
+        "escalators": null,
+        "tactile_path": true,
+        "baby_care_room": null,
+        "cloak_room": null,
+        "parking": {
+          "available": true,
+          "two_wheeler_capacity": 420,
+          "four_wheeler_capacity": 440,
+          "charges_note": "Multi-level + surface parking at Gates 1 & 2 (4W: 240+200=440 spaces; 2W: 300+120=420 spaces)."
+        },
+        "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
+        "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
+        "helpdesk": true,
+        "station_control_room_phone": null,
+        "ev_charging": null,
+        "wifi": null
+      },
+      "connectivity": {
+        "bus_stops": [
+          {
+            "name": "Modipuram Bus Stop",
+            "distance_m": 150,
+            "routes": [
+              "UPSRTC",
+              "Meerut City Bus"
+            ]
+          }
+        ],
+        "railway_station": null,
+        "airport_link": false,
+        "e_rickshaw_stand": true,
+        "last_mile_note": "Auto-rickshaws, e-rickshaws, and dedicated NMT/pedestrian access available."
+      },
+      "nearby_places": [],
+      "fares": {
+        "note": "Distance-based Standard and Premium (~20% higher) fares; see top-level fares.matrix.",
+        "fare_reference": "fares.matrix"
+      },
+      "timings_override": [
+        {
+          "reason": "Sunday schedule",
+          "day": "Sunday",
+          "first_train": "08:00",
+          "last_train": "22:00"
+        }
+      ],
+      "alerts": [],
+      "media": {
+        "map_image": null,
+        "photos": []
+      },
+      "meta": {
+        "created_at": "2026-12-11",
+        "last_updated": "2026-12-11",
+        "last_verified": "2026-12-11",
+        "verified_by": "MetroGuideIndia Research",
+        "sources": [
+          "https://namobharat.ncrtc.in/web/live-parking",
+          "https://en.wikipedia.org/wiki/Modipuram_RRTS_station"
+        ]
+      },
+      "changelog": []
+    }
+  ]
+}
