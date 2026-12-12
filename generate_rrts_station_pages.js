@@ -275,6 +275,8 @@ function buildAboutSection(rec) {
     if (p2 != null || p4 != null) {
       metrics.push({ lbl: 'Parking Slots', val: `2W: ${p2 ?? 0} · 4W: ${p4 ?? 0}` });
     }
+  } else if (rec.file === 'mes-colony.html') {
+    metrics.push({ lbl: 'Parking', val: 'Not available (Uttar Pradesh)' });
   }
   if (ctrlPhone || helplineVer) {
     const parts = [];
@@ -366,19 +368,39 @@ function buildTimingsSection(rec, base) {
 
   let liveMonSatFirst = '';
   let liveSunFirst = '';
+  let liveFirstUp = '';
+  let liveFirstDown = '';
   if (liveFirst && !/not listed/i.test(liveFirst)) {
-    const wdM = liveFirst.match(/Weekday:\s*([^|]+)/i);
-    const suM = liveFirst.match(/Sunday:\s*([^|]+)/i);
-    liveMonSatFirst = wdM ? wdM[1].trim() : liveFirst;
+    const wdM = liveFirst.match(/Weekday(?:\s+Delhi)?:\s*([^|]+)/i);
+    const suM = liveFirst.match(/Sunday(?:\s+Delhi)?:\s*([^|]+)/i);
+    const upM = liveFirst.match(/Towards Meerut:\s*([^|]+)/i);
+    const dnM = liveFirst.match(/Towards Delhi:\s*([^|]+)/i);
+    liveFirstUp = upM ? upM[1].trim() : '';
+    liveFirstDown = dnM ? dnM[1].trim() : '';
+    liveMonSatFirst = wdM ? wdM[1].trim() : (!liveFirstUp && !liveFirstDown ? liveFirst : '');
     liveSunFirst = suM ? suM[1].trim() : '';
+  }
+  let liveLastUp = '';
+  let liveLastDown = '';
+  let liveLastGen = '';
+  if (liveLast && !/not listed/i.test(liveLast)) {
+    const upM = liveLast.match(/Towards Meerut:\s*([^|]+)/i);
+    const dnM = liveLast.match(/Towards Delhi:\s*([^|]+)/i);
+    liveLastUp = upM ? upM[1].trim() : '';
+    liveLastDown = dnM ? dnM[1].trim() : '';
+    if (!liveLastUp && !liveLastDown) liveLastGen = liveLast;
   }
 
   let rows = [];
   if (rec.isRrts && rec.rrts?.lines?.[0]?.platforms?.length) {
     for (const p of rec.rrts.lines[0].platforms) {
-      const monSatFirst = p.first_train ? formatTime12(p.first_train) : (liveMonSatFirst || `${formatTime12(reg.mon_sat.first_train)} (Corridor)`);
+      const isUp = /Modipuram/i.test(p.towards || '') || p.direction === 'up';
+      const isDown = /Sarai Kale Khan|Delhi/i.test(p.towards || '') || p.direction === 'down';
+      const fallbackFirst = (isUp && liveFirstUp) ? liveFirstUp : ((isDown && liveFirstDown) ? liveFirstDown : (liveMonSatFirst || `${formatTime12(reg.mon_sat.first_train)} (Corridor)`));
+      const fallbackLast = (isUp && liveLastUp) ? liveLastUp : ((isDown && liveLastDown) ? liveLastDown : (liveLastGen || `${formatTime12(reg.mon_sat.last_train)} (Corridor)`));
+      const monSatFirst = p.first_train ? formatTime12(p.first_train) : fallbackFirst;
       const sunFirst = sunOver?.first_train ? formatTime12(sunOver.first_train) : (liveSunFirst || `${formatTime12(reg.sunday.first_train)} (Corridor)`);
-      const lastT = p.last_train ? formatTime12(p.last_train) : (liveLast && !/not listed/i.test(liveLast) ? liveLast : `${formatTime12(reg.mon_sat.last_train)} (Corridor)`);
+      const lastT = p.last_train ? formatTime12(p.last_train) : fallbackLast;
       let coachNote = 'Standard &amp; Premium Coach';
       if (/Modipuram/i.test(p.towards || '')) {
         coachNote = 'Premium Lounge at Meerut end (1st coach towards Modipuram)';
@@ -791,11 +813,21 @@ function buildExitGatesSection(rec, base) {
     }));
   }
 
-  if (!gates.length) return '';
-
   const hasBlueprintSub = base.headings?.some(h => h.text === 'Exit Gate Blueprint');
+  if (!gates.length && !hasBlueprintSub) return '';
+
   const subH3 = hasBlueprintSub ? `<h3 class="st-sub-heading">Exit Gate Blueprint</h3>\n        ` : '';
   const headingText = base.headings?.find(h => /^Exit Gates/i.test(h.text))?.text || `Exit Gates — ${name} Station`;
+  if (!gates.length) {
+    return `<section class="mgi-card" aria-label="Exit gates">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">${esc(headingText)}</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        ${subH3}<p class="st-lead">Exit gate details are currently not listed in the verified NCRTC station directory for ${esc(name)}.</p>
+      </section>`;
+  }
 
   return `<section class="mgi-card" aria-label="Exit gates">
         <div class="mgi-sec-head">
@@ -1012,6 +1044,12 @@ function buildFaqs(rec, base) {
     }
     if (rec.file === 'anand-vihar.html' && /Is parking available at Anand Vihar/i.test(item.q)) {
       a = 'Yes, parking is available at Anand Vihar station. Available | Zone: Delhi | Capacity: Gate 1 Four Wheelers 20, Gate 1 Two Wheelers 105 | Tariff: Daily ₹100 (4W), ₹50 (2W); Monthly ₹2000–₹3000 (4W), ₹600–₹1000 (2W).';
+    }
+    if (rec.file === 'new-ashok-nagar.html' && /Is parking available at New Ashok Nagar/i.test(item.q)) {
+      a = 'Yes, parking is available at New Ashok Nagar station. Available | Zone: Delhi | Capacity: Gate 1 Four Wheelers 20, Gate 1 Two Wheelers 97, Gate 2 Two Wheelers 187 | Tariff: Daily ₹100 (4W), ₹50 (2W); Monthly ₹2000–₹3000 (4W), ₹600–₹1000 (2W).';
+    }
+    if (rec.file === 'shatabdi-nagar.html' && /What facilities are available at Shatabdi Nagar/i.test(item.q)) {
+      a = a.replace('ofpaid concourse', 'of paid concourse');
     }
     if (rec.corr.system === 'meerut' && /What facilities are available/i.test(item.q)) {
       a = a.replace(/Premium Lounge,?\s*/gi, '');
