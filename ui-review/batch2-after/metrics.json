@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "millennium-city-centre-gurugram",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 168,
+    "lcpMs": 168,
+    "cls": 0
+  },
+  {
+    "slug": "millennium-city-centre-gurugram",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 92,
+    "lcpMs": 92,
+    "cls": 0
+  },
+  {
+    "slug": "shivaji-stadium",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 100,
+    "lcpMs": 100,
+    "cls": 0
+  },
+  {
+    "slug": "shivaji-stadium",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 88,
+    "lcpMs": 88,
+    "cls": 0
+  },
+  {
+    "slug": "greater-kailash",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 100,
+    "lcpMs": 100,
+    "cls": 0
+  },
+  {
+    "slug": "greater-kailash",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 88,
+    "lcpMs": 88,
+    "cls": 0
+  },
+  {
+    "slug": "escorts-mujesar",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 76,
+    "lcpMs": 76,
+    "cls": 0
+  },
+  {
+    "slug": "escorts-mujesar",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 88,
+    "lcpMs": 88,
+    "cls": 0
+  },
+  {
+    "slug": "najafgarh",
+    "width": 375,
+    "scrollWidth": 375,
+    "innerWidth": 375,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 88,
+    "lcpMs": 88,
+    "cls": 0
+  },
+  {
+    "slug": "najafgarh",
+    "width": 1280,
+    "scrollWidth": 1265,
+    "innerWidth": 1280,
+    "horizontalOverflow": false,
+    "smallTargets": 0,
+    "inlineStyleEls": 0,
+    "fcpMs": 84,
+    "lcpMs": 84,
+    "cls": 0
+  }
+]

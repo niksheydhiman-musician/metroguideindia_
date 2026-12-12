@@ -430,6 +430,7 @@ function buildTitle(name, opts) {
     candidates.push(`${base}: Lines & Routes | MGI`);
   } else {
     candidates.push(`${base}: ${opts.lineShort} Guide`);
+    candidates.push(`${base}: ${opts.lineShort} Station Guide`);
     candidates.push(`${base}: Lines & Station Info`);
   }
   candidates.push(`${base}: Lines & Routes`);
@@ -437,9 +438,12 @@ function buildTitle(name, opts) {
   candidates.push(`${base} – Delhi Metro`);
   candidates.push(base);
 
-  // Pick first candidate between 45 and 60 chars, or <= 60 chars
+  // Pick first candidate between 45 and 60 chars, else 40 to 60 chars, else <= 60 chars
   for (const c of candidates) {
     if (c.length >= 45 && c.length <= 60) return c;
+  }
+  for (const c of candidates) {
+    if (c.length >= 40 && c.length <= 60) return c;
   }
   for (const c of candidates) {
     if (c.length <= 60) return c;

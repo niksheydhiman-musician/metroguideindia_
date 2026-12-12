@@ -58,3 +58,10 @@ Static route pages (`/delhi-metro/routes/*.html`) and the live JS route engine (
 | **Noida Sector 15** (`noida-sector-15`) | `location.pincode` | Prior KB: missing / Noida (Uttar Pradesh, `201301` series) | OSM Nominatim boundary reverse geocode: `110096` (East Delhi) | Marked `verified: false` and omitted PIN from page |
 | **Indraprastha** (`indraprastha`) | `location.pincode` | OSM Nominatim reverse geocode: `110503` (non-standard / mismatching local Delhi delivery zone) | Delhi postal zone rules | Marked `verified: false` and omitted PIN from page |
 | **All Batch 1 stations with `lines[].platforms`** | `lines[].platforms` & `first_last_train` | Prior third-party KB (`delhimetrorail.info` / unverified strings) | `backend.delhimetrorail.com` API unavailable (HTTP 403 Cloudflare block) | Marked `verified: false`; per-line platform/timing table omitted on all 100 Batch 1 pages |
+
+---
+
+## 5. Stage B Batch 2 Conflicts (99 Stations)
+
+- **New KB field conflicts in Batch 2:** **0** (all 23 Nominatim PIN lookups matched expected Delhi / Haryana / UP postal circles without cross-border bleed, and no broken Hindi `लाइन`/`मेट्रो` strings occurred in Batch 2 HTML stations).
+- **Unverified third-party timings/platforms policy carried forward:** `backend.delhimetrorail.com` API remained unavailable (HTTP 403 Cloudflare protection), so official platform numbers and first/last train timings remain omitted on Batch 2 pages.

@@ -231,3 +231,188 @@ Recommend manual review or DMRC official data supply for these stations:
 | `dwarka-sector-14` | Standard | 0 | 2 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
 | `dwarka-sector-8` | Standard | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
 | `dwarka-sector-9` | Standard | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+
+---
+
+## 7. Stage B Batch 2 (99 Remaining Stations) — Post-Research Coverage & Omitted Sections
+
+### Network-Wide KB Coverage After Batch 2 OSM Research (244 KB Stations)
+- `location.address` (cleaned): **222** / 244
+- `location.pincode` (verified): **216** / 244 (1 conflicting/unverified, 27 missing)
+- `location.district`: **72** / 244
+- `structure.total_platforms` (verified): **238** / 244 (6 conflicting/unverified)
+- `exits` (entry/exit gates): **143** / 244
+- `connectivity.bus_stops`: **132** / 244
+- `nearby_places`: **80** / 244
+- `lines[].platforms` & `first_last_train` (verified): **0** / 244 (official DMRC API HTTP 403 Cloudflare block)
+
+### Omitted Sections Across Batch 2 (99 Regenerated Pages)
+- **Platforms & First/Last Train Timings table:** Omitted on all **99** Batch 2 stations (no verified official first/last train or per-platform direction entries).
+- **Popular Routes section:** Omitted on **99** stations (0 outgoing static route HTML guides in `delhi-metro/routes/`).
+- **Entry & Exit Gates section:** Omitted on **43** stations lacking verified OSM/DMRC gate records.
+- **Nearby Places & Bus Stops section:** Omitted on **33** stations lacking verified OSM nearby POIs or bus stops.
+- **PIN code:** Omitted on **0** stations due to missing or state-boundary conflicting Nominatim PIN.
+
+### Thin Pages in Batch 2 (55 Stations with 0 Route Guides AND Missing Gates or Nearby Places)
+
+| Station | Routes | Gates | Nearby Places / Bus Stops | Verified PIN | Note |
+|---|---:|---|---|---|---|
+| `escorts-mujesar` (Escorts Mujesar) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `ghevra` (Ghevra) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `golf-course` (Golf Course) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `harkesh-nagar-okhla` (Harkesh Nagar Okhla) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `jamia-millia-islamia` (Jamia Millia Islamia) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `janakpuri-east` (Janakpuri East) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `jangpura` (Jangpura) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `jasola-apollo` (Jasola Apollo) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `johri-enclave` (Johri Enclave) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `kalindi-kunj` (Kalindi Kunj) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `karkarduma-court` (Karkarduma Court) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `kaushambi` (Kaushambi) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `kohat-enclave` (Kohat Enclave) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `madipur` (Madipur) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `maharaja-surajmal-stadium` (Maharaja Surajmal Stadium) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `major-mohit-sharma-rajendra-nagar` (Major Mohit Sharma Rajendra Nagar) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `mayur-vihar-extension` (Mayur Vihar Extension) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `mohan-nagar` (Mohan Nagar) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `moolchand` (Moolchand) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `mundka` (Mundka) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `mundka-industrial-area` (Mundka Industrial Area) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `nangloi` (Nangloi) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `nangloi-railway-station` (Nangloi Railway Station) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `nawada` (Nawada) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `neelam-chowk-ajronda` (Neelam Chowk Ajronda) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `nhpc-chowk` (NHPC Chowk) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `okhla-bird-sanctuary` (Okhla Bird Sanctuary) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `old-faridabad` (Old Faridabad) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `panchsheel-park` (Panchsheel Park) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `pandit-shree-ram-sharma` (Pandit Shree Ram Sharma) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `paschim-vihar-east` (Paschim Vihar East) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `paschim-vihar-west` (Paschim Vihar West) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `patel-nagar` (Patel Nagar) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `peeragarhi` (Peeragarhi) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `pulbangash` (Pulbangash) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `raj-bagh` (Raj Bagh) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `rajdhani-park` (Rajdhani Park) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `sarai` (Sarai) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `sarita-vihar` (Sarita Vihar) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `sarojini-nagar` (Sarojini Nagar) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `satguru-ram-singh-marg` (Satguru Ram Singh Marg) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `sector-28` (Sector 28) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `shaheed-nagar` (Shaheed Nagar) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `shankar-vihar` (Shankar Vihar) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `shiv-vihar` (Shiv Vihar) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `shivaji-park` (Shivaji Park) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `shivaji-stadium` (Shivaji Stadium) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `shyam-park` (Shyam Park) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `subhash-nagar` (Subhash Nagar) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `tikri-border` (Tikri Border) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `tikri-kalan` (Tikri Kalan) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `tilak-nagar` (Tilak Nagar) | 0 | Yes | Omitted | Yes | Missing route guides and one of Gates / Nearby Places |
+| `udyog-nagar` (Udyog Nagar) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+| `uttam-nagar-west` (Uttam Nagar West) | 0 | Omitted | Yes | Yes | Missing route guides and one of Gates / Nearby Places |
+| `yashobhoomi-dwarka-sector-25` (Yashobhoomi Dwarka Sector - 25) | 0 | Omitted | Omitted | Yes | Thinnest tier (Quick Facts + Neighbor links + Planner + 2 FAQs only) |
+
+### Per-Station Missing / Omitted Sections List (All 99 Batch 2 Stations)
+
+| Station | Route Guides | Gates | Places | Bus Stops | Omitted Sections |
+|---|---:|---:|---:|---:|---|
+| `east-azad-nagar` | 0 | 2 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `east-vinod-nagar-mayur-vihar-ii` | 0 | 2 | 2 | 1 | Platforms & Timings section; Popular Routes |
+| `escorts-mujesar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `esi-basaidarapur` | 0 | 2 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `ghevra` | 0 | 0 | 0 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `gokulpuri` | 0 | 1 | 1 | 1 | Platforms & Timings section; Popular Routes |
+| `golf-course` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `greater-kailash` | 0 | 3 | 0 | 3 | Platforms & Timings section; Popular Routes |
+| `harkesh-nagar-okhla` | 0 | 4 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `iit` | 0 | 3 | 2 | 3 | Platforms & Timings section; Popular Routes |
+| `ito` | 0 | 6 | 4 | 4 | Platforms & Timings section; Popular Routes |
+| `jamia-millia-islamia` | 0 | 3 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `janakpuri-east` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `jangpura` | 0 | 0 | 0 | 2 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `janpath` | 0 | 3 | 1 | 4 | Platforms & Timings section; Popular Routes |
+| `jasola-apollo` | 0 | 0 | 2 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `jasola-vihar-shaheen-bagh` | 0 | 5 | 3 | 0 | Platforms & Timings section; Popular Routes |
+| `johri-enclave` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `kailash-colony` | 0 | 3 | 2 | 1 | Platforms & Timings section; Popular Routes |
+| `kalindi-kunj` | 0 | 4 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `karkarduma-court` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `kaushambi` | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `khan-market` | 0 | 4 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `kohat-enclave` | 0 | 0 | 1 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `krishna-nagar` | 0 | 1 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `madipur` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `maharaja-surajmal-stadium` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `major-mohit-sharma-rajendra-nagar` | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `mandawali-west-vinod-nagar` | 0 | 1 | 2 | 3 | Platforms & Timings section; Popular Routes |
+| `mayapuri` | 0 | 2 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `mayur-vihar-extension` | 0 | 0 | 0 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `millennium-city-centre-gurugram` | 0 | 4 | 1 | 3 | Platforms & Timings section; Popular Routes |
+| `mohan-estate` | 0 | 2 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `mohan-nagar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `moolchand` | 0 | 0 | 0 | 2 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `mundka` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `mundka-industrial-area` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `munirka` | 0 | 3 | 0 | 4 | Platforms & Timings section; Popular Routes |
+| `najafgarh` | 0 | 1 | 3 | 2 | Platforms & Timings section; Popular Routes |
+| `nangli` | 0 | 2 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `nangloi` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `nangloi-railway-station` | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `naraina-vihar` | 0 | 2 | 1 | 2 | Platforms & Timings section; Popular Routes |
+| `nawada` | 0 | 0 | 3 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `neelam-chowk-ajronda` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `nehru-enclave` | 0 | 5 | 2 | 3 | Platforms & Timings section; Popular Routes |
+| `nehru-place` | 0 | 3 | 1 | 0 | Platforms & Timings section; Popular Routes |
+| `nhpc-chowk` | 0 | 3 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `okhla-bird-sanctuary` | 0 | 3 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `okhla-nsic` | 0 | 2 | 0 | 4 | Platforms & Timings section; Popular Routes |
+| `okhla-vihar` | 0 | 3 | 1 | 1 | Platforms & Timings section; Popular Routes |
+| `old-faridabad` | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `palam` | 0 | 3 | 0 | 2 | Platforms & Timings section; Popular Routes |
+| `panchsheel-park` | 0 | 3 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `pandit-shree-ram-sharma` | 0 | 0 | 2 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `paschim-vihar-east` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `paschim-vihar-west` | 0 | 0 | 4 | 2 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `patel-nagar` | 0 | 0 | 1 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `peeragarhi` | 0 | 0 | 0 | 2 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `preet-vihar` | 0 | 3 | 1 | 0 | Platforms & Timings section; Popular Routes |
+| `pulbangash` | 0 | 0 | 0 | 3 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `qutab-minar` | 0 | 1 | 0 | 1 | Platforms & Timings section; Popular Routes |
+| `r-k-puram` | 0 | 5 | 0 | 4 | Platforms & Timings section; Popular Routes |
+| `raj-bagh` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `rajdhani-park` | 0 | 2 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `ramesh-nagar` | 0 | 5 | 2 | 1 | Platforms & Timings section; Popular Routes |
+| `sadar-bazar-cantonment` | 0 | 2 | 0 | 1 | Platforms & Timings section; Popular Routes |
+| `sarai` | 0 | 3 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `sarita-vihar` | 0 | 0 | 0 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `sarojini-nagar` | 0 | 2 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `satguru-ram-singh-marg` | 0 | 0 | 0 | 1 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `sector-28` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `shadipur` | 0 | 7 | 1 | 2 | Platforms & Timings section; Popular Routes |
+| `shaheed-nagar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `shakurpur` | 0 | 2 | 1 | 2 | Platforms & Timings section; Popular Routes |
+| `shalimar-bagh` | 0 | 5 | 0 | 3 | Platforms & Timings section; Popular Routes |
+| `shankar-vihar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `shiv-vihar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `shivaji-park` | 0 | 0 | 2 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `shivaji-stadium` | 0 | 0 | 1 | 4 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `shyam-park` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `sir-m-vishweshwaraiah-moti-bagh` | 0 | 2 | 1 | 4 | Platforms & Timings section; Popular Routes |
+| `south-extension` | 0 | 4 | 2 | 1 | Platforms & Timings section; Popular Routes |
+| `subhash-nagar` | 0 | 2 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `sukhdev-vihar` | 0 | 4 | 0 | 1 | Platforms & Timings section; Popular Routes |
+| `tagore-garden` | 0 | 4 | 0 | 1 | Platforms & Timings section; Popular Routes |
+| `terminal-1-igi-airport` | 0 | 5 | 0 | 3 | Platforms & Timings section; Popular Routes |
+| `tikri-border` | 0 | 1 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `tikri-kalan` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `tilak-nagar` | 0 | 4 | 0 | 0 | Platforms & Timings section; Popular Routes; Nearby Places & Bus Stops |
+| `tis-hazari` | 0 | 3 | 2 | 2 | Platforms & Timings section; Popular Routes |
+| `trilokpuri-sanjay-lake` | 0 | 1 | 0 | 3 | Platforms & Timings section; Popular Routes |
+| `tughlakabad-station` | 0 | 2 | 0 | 1 | Platforms & Timings section; Popular Routes |
+| `udyog-nagar` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
+| `uttam-nagar-east` | 0 | 2 | 0 | 3 | Platforms & Timings section; Popular Routes |
+| `uttam-nagar-west` | 0 | 0 | 1 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates |
+| `vasant-vihar` | 0 | 4 | 1 | 4 | Platforms & Timings section; Popular Routes |
+| `vinobapuri` | 0 | 2 | 2 | 5 | Platforms & Timings section; Popular Routes |
+| `yashobhoomi-dwarka-sector-25` | 0 | 0 | 0 | 0 | Platforms & Timings section; Popular Routes; Entry & Exit Gates; Nearby Places & Bus Stops |
