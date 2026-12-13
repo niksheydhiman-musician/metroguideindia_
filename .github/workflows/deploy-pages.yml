@@ -51,6 +51,9 @@ jobs:
             --exclude='/.github/' \
             --exclude='/.gitignore' \
             --exclude='/node_modules/' \
+            --exclude='/brand-source/' \
+            --exclude='/assets/icons/logo-*.png.png' \
+            --exclude='/assets/fonts/logo-*.png.png' \
             --exclude='/seo-baseline/' \
             --exclude='/ui-review/' \
             --exclude='/tests/' \
@@ -75,6 +78,8 @@ jobs:
           test -f _site/CNAME
           test -f _site/robots.txt
           test -f _site/sitemap.xml
+          test -d _site/assets/brand
+          test ! -e _site/brand-source
           test ! -e _site/seo-baseline
           test ! -e _site/ui-review
           test ! -e _site/tests

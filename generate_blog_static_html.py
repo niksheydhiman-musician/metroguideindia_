@@ -268,6 +268,7 @@ def render_post_html(slug: str, post: dict) -> str:
   <meta charset="UTF-8"/>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_ID}" crossorigin="anonymous"></script>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png"/>
+  <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <base href="/"/>
   <title>{escape_html(page_title)}</title>
@@ -303,7 +304,7 @@ def render_post_html(slug: str, post: dict) -> str:
 <body>
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/" class="logo"><div class="logo-icon">🚄</div>MetroGuideIndia</a>
+    <a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="38" height="38" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a>
     <div class="nav-right">
       <a href="/blog" style="font-size:.8rem;color:var(--muted);padding:6px 10px;border-radius:8px;border:1px solid var(--border2)">← Blog</a>
     </div>
@@ -311,6 +312,13 @@ def render_post_html(slug: str, post: dict) -> str:
 </nav>
 <main>
 <div class="post-wrap">
+  <nav class="mgi-breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+    <a href="/blog">Blog</a>
+    <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+    <span class="mgi-breadcrumb-current" aria-current="page">{escape_html(title)}</span>
+  </nav>
   <a href="/blog" class="post-back" style="display:inline-flex;gap:6px;font-size:.82rem;color:var(--muted);margin-bottom:20px;text-decoration:none">← Back to all posts</a>
   <div class="post-header">
     <div class="post-tags">{tags_html}</div>
@@ -324,6 +332,7 @@ def render_post_html(slug: str, post: dict) -> str:
 </main>
 <footer>
   <div class="wrap" style="text-align:center;padding:20px;color:var(--muted);font-size:.85rem">
+    <div class="foot-logo"><a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="32" height="32" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a></div>
     <div>© 2026 MetroGuideIndia. Not affiliated with any transit agency.</div>
   </div>
 </footer>

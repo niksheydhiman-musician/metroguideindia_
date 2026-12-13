@@ -13,6 +13,15 @@
 }
 
 @font-face {
+  font-family: 'MGI Brand Poppins';
+  src: url('/assets/fonts/poppins-700-latin.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00FF;
+}
+
+@font-face {
   font-family: 'Inter Fallback';
   src: local('Arial'), local('Helvetica Neue'), local('Segoe UI');
   size-adjust: 107%;
@@ -33,6 +42,12 @@
   --mgi-border: #EDE9E3;
   --mgi-divider: #E8E4DF;
   --mgi-border-strong: #D5CEC4;
+
+  /* Brand palette & typography (sampled from official logo + WCAG AA ink) */
+  --brand-navy: #14365B;
+  --brand-orange: #F2892B;
+  --brand-orange-ink: #B54C00;
+  --font-brand: 'MGI Brand Poppins', 'Inter', 'Inter Fallback', system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* Single primary accent */
   --mgi-accent: #C0392B;
@@ -553,30 +568,68 @@ nav.nav {
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  font-family: var(--font-display);
-  font-size: var(--fs-md);
-  font-weight: 800;
+  gap: 10px;
+  font-family: var(--font-brand);
+  font-size: 1.18rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--mgi-text);
+  color: var(--brand-navy);
   text-decoration: none;
   min-height: 44px;
   white-space: nowrap;
+  flex-shrink: 1;
+  min-width: 0;
 }
 .logo:hover {
-  color: var(--mgi-text);
+  color: var(--brand-navy);
 }
-
-.logo-icon {
-  width: 34px;
-  height: 34px;
-  border-radius: var(--radius-md);
-  background-color: var(--mgi-accent);
-  color: var(--mgi-on-accent);
+.brand-emblem-wrap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+}
+.brand-emblem {
+  display: block;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+.brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-brand);
+  font-weight: 700;
+  font-size: 1.18rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: lowercase;
+  white-space: nowrap;
+}
+.brand-wordmark-navy {
+  color: var(--brand-navy);
+}
+.brand-wordmark-orange {
+  color: var(--brand-orange-ink);
+}
+@media (max-width: 480px) {
+  .logo {
+    gap: 8px;
+  }
+  .brand-emblem {
+    width: 32px;
+    height: 32px;
+  }
+  .brand-wordmark {
+    font-size: 1.04rem;
+    letter-spacing: -0.03em;
+  }
+}
+@media (max-width: 375px) {
+  .brand-wordmark {
+    font-size: 0.96rem;
+    letter-spacing: -0.035em;
+  }
 }
 
 .mgi-nav-links {
@@ -674,9 +727,10 @@ nav.nav {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-1);
-  margin-bottom: var(--space-4);
+  gap: 2px var(--space-1);
+  margin: var(--space-1) 0 var(--space-4);
   font-size: var(--fs-xs);
+  line-height: 1.45;
   color: var(--mgi-muted);
 }
 
@@ -684,27 +738,29 @@ nav.nav {
   display: inline-flex;
   align-items: center;
   gap: var(--space-1);
-  min-height: 44px;
-  padding: 0 var(--space-2);
-  margin-left: calc(-1 * var(--space-2));
-  color: var(--mgi-text-secondary);
+  min-height: 36px;
+  padding: 2px var(--space-1);
+  margin-left: calc(-1 * var(--space-1));
+  color: var(--mgi-muted);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 500;
   border-radius: var(--radius-sm);
 }
 .mgi-breadcrumb a:hover {
-  color: var(--mgi-accent);
+  color: var(--brand-navy);
   background-color: var(--mgi-surface-alt);
 }
 .mgi-breadcrumb-sep {
   color: var(--mgi-border-strong);
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
 }
 .mgi-breadcrumb-current {
   color: var(--mgi-text);
-  font-weight: 600;
-  padding: 0 var(--space-1);
+  font-weight: 700;
+  padding: 2px var(--space-1);
+  overflow-wrap: anywhere;
 }
 
 .back-link, .mgi-back, .post-back {
@@ -2318,10 +2374,36 @@ footer .wrap {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  font-family: var(--font-display);
+  font-family: var(--font-brand);
   font-size: var(--fs-base);
   font-weight: 700;
-  color: var(--mgi-text);
+  color: var(--brand-navy);
+}
+.foot-logo .logo {
+  min-height: 36px;
+}
+.foot-logo .brand-emblem {
+  width: 32px;
+  height: 32px;
+}
+.foot-logo .brand-wordmark {
+  font-size: 1.05rem;
+}
+.mgi-footer--dark {
+  background-color: var(--brand-navy);
+  border-top-color: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+}
+.mgi-footer--dark .brand-wordmark-navy,
+.mgi-footer--dark .foot-links a {
+  color: #FFFFFF;
+}
+.mgi-footer--dark .brand-wordmark-orange {
+  color: var(--brand-orange);
+}
+.mgi-footer--dark .foot-desc,
+.mgi-footer--dark .foot-copy {
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .foot-desc {
