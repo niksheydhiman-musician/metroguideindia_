@@ -472,7 +472,7 @@ async function runBrowserSuite(targetFiles, isStageA, batchNum) {
     const noJsCtx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
     const noJsPage = await noJsCtx.newPage();
     for (const file of targetFiles) {
-      await noJsPage.goto(`http://127.0.0.1:${port}/bengaluru-metro/routes/${file}`, { waitUntil: 'domcontentloaded' });
+      await noJsPage.goto(`http://127.0.0.1:${port}/bengaluru-metro/routes/${file}`, { waitUntil: 'load' });
       const check = await noJsPage.evaluate(() => {
         const h1 = document.querySelector('h1')?.textContent?.trim();
         const hasMetro = document.getElementById('interactive-route-section') !== null;

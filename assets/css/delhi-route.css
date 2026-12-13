@@ -1572,6 +1572,14 @@ body.blr-page .freq-pill-btn.active {
 .mgi-peak-badge { width: fit-content; margin-top: 2px; }
 
 /* Tables */
+body.blr-page .mgi-sections > section,
+.mgi-table-card,
+.mgi-map-outer,
+.mgi-scroll,
+.mgi-map-scroll {
+  min-width: 0;
+  max-width: 100%;
+}
 .mgi-table-card { padding: 16px; }
 .mgi-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .mgi-tbl {
