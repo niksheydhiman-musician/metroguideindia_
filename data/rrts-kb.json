@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "system": "Namo Bharat RRTS (Delhi–Ghaziabad–Meerut)",
   "operator": "National Capital Region Transport Corporation (NCRTC) / DB RRTS Operations India Pvt. Ltd.",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "helpline": {
     "ncrtc": "08069651515",
     "email": "customercare@ncrtc.in",
@@ -333,6 +333,70 @@
         "night_00_05": 60,
         "monthly_5am_11pm": 600,
         "monthly_24x7": 1000
+      },
+      "helmet": {
+        "up_to_12_hrs": 5,
+        "12_to_24_hrs": 10
+      }
+    },
+    "delhi": {
+      "four_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 50,
+        "6_to_12_hrs": 80,
+        "12_to_16_hrs": 90,
+        "16_hrs_to_close": 100,
+        "night_00_05": 200,
+        "monthly_5am_11pm": 2000,
+        "monthly_24x7": 3000
+      },
+      "two_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 20,
+        "6_to_12_hrs": 30,
+        "12_to_16_hrs": 40,
+        "16_hrs_to_close": 50,
+        "night_00_05": 60,
+        "monthly_5am_11pm": 600,
+        "monthly_24x7": 1000
+      },
+      "bicycle": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 5,
+        "6_to_12_hrs": 5,
+        "12_to_16_hrs": 10,
+        "16_hrs_to_close": 10,
+        "night_00_05": 20
+      },
+      "helmet": {
+        "up_to_12_hrs": 5,
+        "12_to_24_hrs": 10
+      }
+    },
+    "standard_up": {
+      "four_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 30,
+        "6_to_12_hrs": 60,
+        "12_to_16_hrs": 80,
+        "16_hrs_to_close": 100,
+        "night_00_05": 200,
+        "monthly": 2000
+      },
+      "two_wheeler": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_6_hrs": 10,
+        "6_to_12_hrs": 25,
+        "12_to_16_hrs": 30,
+        "16_hrs_to_close": 30,
+        "night_00_05": 60,
+        "monthly": 600
+      },
+      "bicycle": {
+        "up_to_10_min_pickup_drop": 0,
+        "10_min_to_12_hrs": 5,
+        "12_hrs_to_close": 10,
+        "night_00_05": 20
       },
       "helmet": {
         "up_to_12_hrs": 5,
@@ -672,7 +736,7 @@
           "available": true,
           "two_wheeler_capacity": 100,
           "four_wheeler_capacity": 50,
-          "charges_note": "NCRTC standard parking rates at Gate 1 (4W: ₹30/6h, ₹60/12h, ₹100/day; 2W: ₹10/6h, ₹25/12h, ₹30/day)."
+          "charges_note": "Parking at Gate 1 (4W: 50 spaces; 2W: 100 spaces). NCRTC Delhi parking rates (4W: ₹50/6h, ₹80/12h, ₹90/16h, ₹100/day; 2W: ₹20/6h, ₹30/12h, ₹40/16h, ₹50/day)."
         },
         "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
         "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
@@ -744,6 +808,12 @@
           "verified": true,
           "source_url": "https://namobharat.ncrtc.in/web/station-facilities?stationId=12",
           "retrieved_date": "2026-12-12"
+        },
+        "parking.tariff": {
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12",
+          "note": "NCRTC official site lists Delhi parking slab (₹50/80/90/100 for 4W) for Sarai Kale Khan."
         }
       }
     },
@@ -1142,7 +1212,7 @@
         "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
         "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
         "helpdesk": true,
-        "station_control_room_phone": null,
+        "station_control_room_phone": "9289928746",
         "ev_charging": true,
         "wifi": null
       },
@@ -1204,7 +1274,26 @@
         ]
       },
       "changelog": [],
-      "field_verification": {}
+      "field_verification": {
+        "station_control_room_phone": {
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12",
+          "note": "Verified Anand Vihar Namo Bharat Station Control Room phone 9289928746 on ncrtc.in."
+        },
+        "connectivity.feeder_buses": {
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12",
+          "note": "Verified feeder bus routes D-035 (Anand Vihar ISBT to Ashok Nagar Border, every 20 min) and D-039 (Anand Vihar ISBT to Ashok Nagar Namo Bharat Station, every 20 min) on ncrtc.in."
+        },
+        "parking": {
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12",
+          "note": "Verified 20 four-wheeler slots and 105 two-wheeler slots at Gate 1 with Delhi parking tariffs."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -1354,7 +1443,7 @@
         "premium_coach_info": "First coach towards Modipuram (Meerut); last coach towards Sarai Kale Khan (Delhi). Premium Lounge available on platform.",
         "women_coach_info": "Coach adjacent to Premium Coach reserved for women, plus reserved seats in every coach.",
         "helpdesk": true,
-        "station_control_room_phone": null,
+        "station_control_room_phone": "9289928704",
         "ev_charging": true,
         "wifi": null
       },
@@ -1414,7 +1503,14 @@
         ]
       },
       "changelog": [],
-      "field_verification": {}
+      "field_verification": {
+        "station_control_room_phone": {
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12",
+          "note": "Verified Sahibabad Namo Bharat Station Control Room phone 9289928704 on ncrtc.in."
+        }
+      }
     },
     {
       "schema_version": "1.0",
@@ -3600,6 +3696,25 @@
       "source_url": "https://ncrtc.in/",
       "retrieved_date": "2026-12-12",
       "note": "Official NCRTC portal states ₹210 standard end-to-end fare for the 82 km Sarai Kale Khan to Modipuram trip."
+    },
+    "helpline.ncrtc": {
+      "verified": true,
+      "value": "08069651515",
+      "source_url": "https://ncrtc.in/",
+      "retrieved_date": "2026-12-12",
+      "note": "Official NCRTC / Namo Bharat Customer Care helpline 080-69651515 (customercare@ncrtc.in)."
+    },
+    "parking_tariffs.delhi": {
+      "verified": true,
+      "source_url": "https://ncrtc.in/",
+      "retrieved_date": "2026-12-12",
+      "note": "Verified on ncrtc.in: Delhi stations (Sarai Kale Khan, New Ashok Nagar, Anand Vihar) use Delhi parking slabs (4W ₹50/80/90/100; 2W ₹20/30/40/50)."
+    },
+    "parking_tariffs.standard_up": {
+      "verified": true,
+      "source_url": "https://ncrtc.in/",
+      "retrieved_date": "2026-12-12",
+      "note": "Verified on ncrtc.in: Uttar Pradesh RRTS & Meerut Metro stations use UP parking slabs (4W ₹30/60/80/100; 2W ₹10/25/30/30)."
     }
   },
   "meerut_metro_stations": [
@@ -3614,7 +3729,15 @@
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.92199723&lon=77.65028625",
       "gates": [],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A11",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Meerut South",
+      "next_station": "Rithani"
     },
     {
       "station_id": "rithani_meerut_metro",
@@ -3627,7 +3750,15 @@
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.93278127&lon=77.66139091",
       "gates": [],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A12",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Partapur",
+      "next_station": "Shatabdi Nagar"
     },
     {
       "station_id": "brahampuri_meerut_metro",
@@ -3639,8 +3770,38 @@
       "pincode": "250001",
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.96550263&lon=77.68608896",
-      "gates": [],
-      "retrieved_date": "2026-12-12"
+      "gates": [
+        {
+          "gate_no": 1,
+          "label": "Gate 1",
+          "side": "On road going to Meerut",
+          "status": "open",
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12"
+        },
+        {
+          "gate_no": 2,
+          "label": "Gate 2",
+          "side": "On road going to Delhi",
+          "status": "open",
+          "verified": true,
+          "source_url": "https://ncrtc.in/",
+          "retrieved_date": "2026-12-12"
+        }
+      ],
+      "retrieved_date": "2026-12-12",
+      "code": "A14",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Shatabdi Nagar",
+      "next_station": "Meerut Central",
+      "parking_verified": true,
+      "parking_tariff_zone": "standard_up",
+      "parking_source_url": "https://ncrtc.in/"
     },
     {
       "station_id": "meerut_central_meerut_metro",
@@ -3653,7 +3814,15 @@
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.97329199&lon=77.69059562",
       "gates": [],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A15",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "underground",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Brahampuri",
+      "next_station": "Bhaisali Bus Adda"
     },
     {
       "station_id": "bhaisali_bus_adda_meerut_metro",
@@ -3666,7 +3835,15 @@
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=28.9877311&lon=77.69945647",
       "gates": [],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A16",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "underground",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Meerut Central",
+      "next_station": "Begumpul"
     },
     {
       "station_id": "mes_colony_meerut_metro",
@@ -3679,7 +3856,15 @@
       "address_verified": true,
       "address_source_url": "https://nominatim.openstreetmap.org/reverse?lat=29.01445572&lon=77.7044356",
       "gates": [],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A18",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Begumpul",
+      "next_station": "Daurli"
     },
     {
       "station_id": "daurli_meerut_metro",
@@ -3701,7 +3886,15 @@
           "retrieved_date": "2026-12-12"
         }
       ],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A19",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "MES Colony",
+      "next_station": "Meerut North"
     },
     {
       "station_id": "meerut_north_meerut_metro",
@@ -3731,7 +3924,15 @@
           "retrieved_date": "2026-12-12"
         }
       ],
-      "retrieved_date": "2026-12-12"
+      "retrieved_date": "2026-12-12",
+      "code": "A20",
+      "code_verified": true,
+      "code_source_url": "https://ncrtc.in/",
+      "structure_type": "elevated",
+      "structure_verified": true,
+      "structure_source_url": "https://ncrtc.in/",
+      "previous_station": "Daurli",
+      "next_station": "Modipuram"
     }
   ]
 }

@@ -11,7 +11,8 @@
   // 1. Mobile Navigation Drawer
   var menuBtn = document.querySelector('.mgi-menu-btn');
   var drawer = document.getElementById('mgi-mobile-nav');
-  if (menuBtn && drawer) {
+  if (menuBtn && drawer && !menuBtn.dataset.menuBound) {
+    menuBtn.dataset.menuBound = '1';
     menuBtn.addEventListener('click', function () {
       var open = drawer.classList.toggle('is-open');
       menuBtn.setAttribute('aria-expanded', String(open));
@@ -45,10 +46,13 @@
       });
     }
 
-    var currentProgress = 0;
-    var targetScrollProgress = 0;
+    var initialRows = getVisibleRows();
+    var currentStnRow = trackContainer.querySelector('.station-row.is-current-station');
+    var initialIdx = currentStnRow ? initialRows.indexOf(currentStnRow) : -1;
+    var currentProgress = (initialIdx >= 0 && initialRows.length > 1) ? (initialIdx / (initialRows.length - 1)) : 0;
+    var targetScrollProgress = currentProgress;
     var isScrollDriven = true;
-    var isManualPinned = false;
+    var isManualPinned = initialIdx >= 0;
     var autoFlowPhase = 0;
     var lastFrameTime = performance.now();
 
@@ -140,8 +144,12 @@
 
     if (reduceMotion) {
       evaluateScrollMode();
-      renderTrainPosition(0);
+      renderTrainPosition(currentProgress);
     } else {
+      if (isManualPinned) {
+        evaluateScrollMode();
+        renderTrainPosition(currentProgress);
+      }
       function animateTrain(now) {
         var dt = Math.min(0.1, (now - lastFrameTime) / 1000);
         lastFrameTime = now;

@@ -1,0 +1,373 @@
+{
+  "report": [
+    {
+      "file": "meerut-central.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "bhaisali-bus-adda.html",
+      "coverage": 100,
+      "missingWords": [],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "murad-nagar.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "modi-nagar-south.html",
+      "coverage": 98.88,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "modi-nagar-north.html",
+      "coverage": 98.88,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 5,
+      "linkCount": 77,
+      "errors": []
+    },
+    {
+      "file": "shatabdi-nagar.html",
+      "coverage": 98.87,
+      "missingWords": [
+        "main",
+        "entrance",
+        "secondary"
+      ],
+      "visFaqCount": 6,
+      "linkCount": 77,
+      "errors": []
+    }
+  ],
+  "browserResults": {
+    "meerut-central.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 431.9)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 351.1)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 351.1)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Meerut Central",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Meerut Central",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/meerut-central-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "bhaisali-bus-adda.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 457.1)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 375.6)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 375.6)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Bhaisali Bus Adda",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Bhaisali Bus Adda",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/bhaisali-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 21,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "murad-nagar.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 180)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 154.3)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 154.3)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Murad Nagar",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Murad Nagar",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/muradnagar-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "modi-nagar-south.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 201.5)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 178.7)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 178.7)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Modi Nagar South",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Modi Nagar South",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/modinagar-south-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "modi-nagar-north.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 228.7)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 203)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 203)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Modi Nagar North",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Modi Nagar North",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/modinagar-north-to-meerut-south.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    },
+    "shatabdi-nagar.html": {
+      "viewports": {
+        "375": {
+          "scrollWidth": 375,
+          "innerWidth": 375,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 365.3)",
+          "currentRowActive": true
+        },
+        "768": {
+          "scrollWidth": 768,
+          "innerWidth": 768,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 300.3)",
+          "currentRowActive": true
+        },
+        "1280": {
+          "scrollWidth": 1280,
+          "innerWidth": 1280,
+          "overflow": false,
+          "runnerTop": "matrix(1, 0, 0, 1, -16, 300.3)",
+          "currentRowActive": true
+        }
+      },
+      "noJsComplete": true,
+      "plannerTests": {
+        "prefilledFrom": "Shatabdi Nagar",
+        "acSuggestionsForGhaz": 1,
+        "pickedToViaKeyboard": "Ghaziabad",
+        "afterSwapFrom": "Ghaziabad",
+        "afterSwapTo": "Shatabdi Nagar",
+        "sameStationError": "Origin and destination cannot be the same station.",
+        "invalidStationError": "Please select a valid destination station from the suggestions.",
+        "validRouteNavigatedTo": "/routes/shatabdi-nagar-to-modinagar-north.html",
+        "reducedMotionTickerAnim": "none",
+        "reducedMotionSliderLabel": "Static Route Progress",
+        "filterMeerutVisible": 8,
+        "filterAllVisible": 21
+      },
+      "externalFontCdnRequests": []
+    }
+  },
+  "lhAfter": {
+    "meerut-central.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 250.152,
+      "lcpMs": 250.152
+    },
+    "bhaisali-bus-adda.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 252.285,
+      "lcpMs": 252.285
+    },
+    "murad-nagar.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 234.175,
+      "lcpMs": 234.175
+    },
+    "modi-nagar-south.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 257.716,
+      "lcpMs": 257.716
+    },
+    "modi-nagar-north.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 237.865,
+      "lcpMs": 237.865
+    },
+    "shatabdi-nagar.html": {
+      "performance": 100,
+      "accessibility": 100,
+      "seo": 100,
+      "cls": 0,
+      "tbtMs": 0,
+      "fcpMs": 181.314,
+      "lcpMs": 181.314
+    }
+  },
+  "failures": []
+}
