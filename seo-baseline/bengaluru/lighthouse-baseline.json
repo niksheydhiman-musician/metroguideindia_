@@ -1,0 +1,82 @@
+{
+  "chickpet-to-south-end-circle.html": {
+    "performance": 82,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 136,
+    "lcp_ms": 3494
+  },
+  "whitefield-to-challaghatta.html": {
+    "performance": 87,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 99,
+    "lcp_ms": 3121
+  },
+  "indiranagar-to-majestic.html": {
+    "performance": 87,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0.0263,
+    "tbt_ms": 96,
+    "lcp_ms": 3152
+  },
+  "silk-board-to-electronic-city.html": {
+    "performance": 87,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 78,
+    "lcp_ms": 3087
+  },
+  "nagasandra-to-silk-institute.html": {
+    "performance": 86,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 108,
+    "lcp_ms": 3177
+  },
+  "kr-puram-to-airport.html": {
+    "performance": 90,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 80,
+    "lcp_ms": 2897
+  },
+  "sandal-soap-factory-to-orion-mall.html": {
+    "performance": 90,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 57,
+    "lcp_ms": 2870
+  },
+  "majestic-to-jayanagar.html": {
+    "performance": 84,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 124,
+    "lcp_ms": 3319
+  },
+  "chickpet-to-electronic-city.html": {
+    "performance": 87,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 141,
+    "lcp_ms": 3005
+  },
+  "baiyappanahalli-to-electronic-city.html": {
+    "performance": 86,
+    "accessibility": 100,
+    "seo": 100,
+    "cls": 0,
+    "tbt_ms": 88,
+    "lcp_ms": 3205
+  }
+}

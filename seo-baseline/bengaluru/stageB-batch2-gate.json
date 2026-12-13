@@ -1,0 +1,3629 @@
+{
+  "timestamp": "2026-12-13T08:05:05.187Z",
+  "mode": "stageB-batch-2",
+  "checkedFiles": 98,
+  "staticFailCount": 0,
+  "dupTitleCount": 0,
+  "dupDescCount": 0,
+  "symmetryIssues": [],
+  "baselineFractionalPagesInBatch": 80,
+  "baselineFractionalSample": [
+    "btm-layout-to-nagasandra.html",
+    "hongasandra-to-banashankari.html",
+    "hongasandra-to-jayanagar.html",
+    "hongasandra-to-jp-nagar.html",
+    "hongasandra-to-lalbagh.html",
+    "hongasandra-to-majestic.html",
+    "hongasandra-to-nagasandra.html",
+    "jayadeva-hospital-to-banashankari.html",
+    "jayadeva-hospital-to-jayanagar.html",
+    "jayadeva-hospital-to-jp-nagar.html",
+    "jayadeva-hospital-to-lalbagh.html",
+    "jayadeva-hospital-to-majestic.html",
+    "kudlu-gate-to-banashankari.html",
+    "kudlu-gate-to-jayanagar.html",
+    "kudlu-gate-to-jp-nagar.html",
+    "kudlu-gate-to-majestic.html",
+    "kudlu-gate-to-nagasandra.html",
+    "ragigudda-to-banashankari.html",
+    "ragigudda-to-jayanagar.html",
+    "ragigudda-to-jp-nagar.html",
+    "ragigudda-to-lalbagh.html",
+    "ragigudda-to-majestic.html",
+    "benniganahalli-to-electronic-city.html",
+    "cubbon-park-to-silk-board.html",
+    "garudacharpalya-to-silk-board.html",
+    "hoodi-to-silk-board.html",
+    "hopefarm-channasandra-to-electronic-city.html",
+    "kundalahalli-to-silk-board.html",
+    "mahadevapura-to-electronic-city.html",
+    "mahadevapura-to-silk-board.html",
+    "mysore-road-to-electronic-city.html",
+    "mysore-road-to-silk-board.html",
+    "pattandur-agrahara-to-electronic-city.html",
+    "pattandur-agrahara-to-silk-board.html",
+    "sri-sathya-sai-hospital-to-electronic-city.html",
+    "sri-sathya-sai-hospital-to-silk-board.html",
+    "trinity-to-electronic-city.html",
+    "trinity-to-silk-board.html",
+    "vidhana-soudha-to-electronic-city.html",
+    "vidhana-soudha-to-silk-board.html",
+    "vijayanagar-to-silk-board.html",
+    "bommanahalli-to-indiranagar.html",
+    "bommanahalli-to-kr-puram.html",
+    "bommanahalli-to-mg-road.html",
+    "bommasandra-to-mg-road.html",
+    "bommasandra-to-whitefield.html",
+    "btm-layout-to-indiranagar.html",
+    "btm-layout-to-mg-road.html",
+    "hongasandra-to-indiranagar.html",
+    "hongasandra-to-kr-puram.html",
+    "hongasandra-to-mg-road.html",
+    "hongasandra-to-whitefield.html",
+    "jayadeva-hospital-to-indiranagar.html",
+    "jayadeva-hospital-to-kr-puram.html",
+    "jayadeva-hospital-to-mg-road.html",
+    "kudlu-gate-to-kr-puram.html",
+    "kudlu-gate-to-mg-road.html",
+    "kudlu-gate-to-whitefield.html",
+    "ragigudda-to-indiranagar.html",
+    "ragigudda-to-kr-puram.html",
+    "ragigudda-to-whitefield.html",
+    "chickpet-to-banashankari.html",
+    "chickpet-to-jayanagar.html",
+    "chickpet-to-jp-nagar.html",
+    "chickpet-to-kr-market.html",
+    "chickpet-to-lalbagh.html",
+    "chickpet-to-mahalakshmi.html",
+    "chickpet-to-majestic.html",
+    "chickpet-to-nagasandra.html",
+    "chickpet-to-national-college.html",
+    "chickpet-to-peenya.html",
+    "chickpet-to-rajajinagar.html",
+    "chickpet-to-sampige-road.html",
+    "chickpet-to-sandal-soap.html",
+    "chickpet-to-yeshwanthpur.html",
+    "jayanagar-to-nagasandra.html",
+    "jayanagar-to-silk-institute.html",
+    "kr-market-to-banashankari.html",
+    "kr-market-to-chickpet.html",
+    "kr-market-to-jayanagar.html"
+  ],
+  "titleChangedCount": 96,
+  "titleChangedPages": [
+    {
+      "file": "btm-layout-to-majestic.html",
+      "oldTitle": "BTM Layout to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "BTM Layout to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "btm-layout-to-nagasandra.html",
+      "oldTitle": "BTM Layout to Nagasandra Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "BTM Layout to Nagasandra Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hongasandra-to-banashankari.html",
+      "oldTitle": "Hongasandra to Banashankari Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Hongasandra to Banashankari Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "hongasandra-to-jayanagar.html",
+      "oldTitle": "Hongasandra to Jayanagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Hongasandra to Jayanagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "hongasandra-to-jp-nagar.html",
+      "oldTitle": "Hongasandra to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Hongasandra to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hongasandra-to-lalbagh.html",
+      "oldTitle": "Hongasandra to Lalbagh Botanical Garden Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Hongasandra to Lalbagh Botanical Garden Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hongasandra-to-majestic.html",
+      "oldTitle": "Hongasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Hongasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "hongasandra-to-nagasandra.html",
+      "oldTitle": "Hongasandra to Nagasandra Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Hongasandra to Nagasandra Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-banashankari.html",
+      "oldTitle": "Jayadeva Hospital to Banashankari Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Jayadeva Hospital to Banashankari Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-jayanagar.html",
+      "oldTitle": "Jayadeva Hospital to Jayanagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Jayadeva Hospital to Jayanagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-jp-nagar.html",
+      "oldTitle": "Jayadeva Hospital to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Jayadeva Hospital to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-lalbagh.html",
+      "oldTitle": "Jayadeva Hospital to Lalbagh Botanical Garden Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Jayadeva Hospital to Lalbagh Botanical Garden Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-majestic.html",
+      "oldTitle": "Jayadeva Hospital to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Jayadeva Hospital to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-nagasandra.html",
+      "oldTitle": "Jayadeva Hospital to Nagasandra Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Jayadeva Hospital to Nagasandra Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-banashankari.html",
+      "oldTitle": "Kudlu Gate to Banashankari Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Kudlu Gate to Banashankari Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-jayanagar.html",
+      "oldTitle": "Kudlu Gate to Jayanagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Kudlu Gate to Jayanagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-jp-nagar.html",
+      "oldTitle": "Kudlu Gate to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Kudlu Gate to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-lalbagh.html",
+      "oldTitle": "Kudlu Gate to Lalbagh Botanical Garden Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Kudlu Gate to Lalbagh Botanical Garden Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-majestic.html",
+      "oldTitle": "Kudlu Gate to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Kudlu Gate to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-nagasandra.html",
+      "oldTitle": "Kudlu Gate to Nagasandra Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Kudlu Gate to Nagasandra Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "ragigudda-to-banashankari.html",
+      "oldTitle": "Ragigudda to Banashankari Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Ragigudda to Banashankari Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "ragigudda-to-jayanagar.html",
+      "oldTitle": "Ragigudda to Jayanagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Ragigudda to Jayanagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "ragigudda-to-jp-nagar.html",
+      "oldTitle": "Ragigudda to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Ragigudda to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "ragigudda-to-lalbagh.html",
+      "oldTitle": "Ragigudda to Lalbagh Botanical Garden Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Ragigudda to Lalbagh Botanical Garden Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "ragigudda-to-majestic.html",
+      "oldTitle": "Ragigudda to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Ragigudda to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "ragigudda-to-nagasandra.html",
+      "oldTitle": "Ragigudda to Nagasandra Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Ragigudda to Nagasandra Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-electronic-city.html",
+      "oldTitle": "Benniganahalli to Electronic City Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Benniganahalli to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-silk-board.html",
+      "oldTitle": "Benniganahalli to Central Silk Board Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Benniganahalli to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-electronic-city.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Electronic City Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Electronic City Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-silk-board.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Central Silk Board Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Central Silk Board Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-electronic-city.html",
+      "oldTitle": "Garudacharpalya to Electronic City Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Garudacharpalya to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-silk-board.html",
+      "oldTitle": "Garudacharpalya to Central Silk Board Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Garudacharpalya to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hoodi-to-electronic-city.html",
+      "oldTitle": "Hoodi to Electronic City Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Hoodi to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hoodi-to-silk-board.html",
+      "oldTitle": "Hoodi to Central Silk Board Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Hoodi to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-silk-board.html",
+      "oldTitle": "Hopefarm Channasandra to Central Silk Board Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Hopefarm Channasandra to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kundalahalli-to-electronic-city.html",
+      "oldTitle": "Kundalahalli to Electronic City Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Kundalahalli to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kundalahalli-to-silk-board.html",
+      "oldTitle": "Kundalahalli to Central Silk Board Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Kundalahalli to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "mahadevapura-to-electronic-city.html",
+      "oldTitle": "Singayyanapalya (Mahadevapura) to Electronic City Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Singayyanapalya (Mahadevapura) to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "mahadevapura-to-silk-board.html",
+      "oldTitle": "Singayyanapalya (Mahadevapura) to Central Silk Board Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Singayyanapalya (Mahadevapura) to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "mysore-road-to-electronic-city.html",
+      "oldTitle": "Mysuru Road to Electronic City Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Mysuru Road to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "mysore-road-to-silk-board.html",
+      "oldTitle": "Mysuru Road to Central Silk Board Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Mysuru Road to Central Silk Board Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "pattandur-agrahara-to-electronic-city.html",
+      "oldTitle": "Pattanduru Agrahara to Electronic City Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Pattanduru Agrahara to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "pattandur-agrahara-to-silk-board.html",
+      "oldTitle": "Pattanduru Agrahara to Central Silk Board Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Pattanduru Agrahara to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "sri-sathya-sai-hospital-to-electronic-city.html",
+      "oldTitle": "Sri Sathya Sai Hospital to Electronic City Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Sri Sathya Sai Hospital to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "sri-sathya-sai-hospital-to-silk-board.html",
+      "oldTitle": "Sri Sathya Sai Hospital to Central Silk Board Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Sri Sathya Sai Hospital to Central Silk Board Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "trinity-to-electronic-city.html",
+      "oldTitle": "Trinity to Electronic City Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Trinity to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "trinity-to-silk-board.html",
+      "oldTitle": "Trinity to Central Silk Board Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Trinity to Central Silk Board Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-electronic-city.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Electronic City Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Electronic City Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-silk-board.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Central Silk Board Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Central Silk Board Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-electronic-city.html",
+      "oldTitle": "Vijayanagar to Electronic City Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Vijayanagar to Electronic City Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-silk-board.html",
+      "oldTitle": "Vijayanagar to Central Silk Board Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Vijayanagar to Central Silk Board Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "bommanahalli-to-indiranagar.html",
+      "oldTitle": "Bommanahalli to Indiranagar Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Bommanahalli to Indiranagar Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "bommanahalli-to-kr-puram.html",
+      "oldTitle": "Bommanahalli to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Bommanahalli to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "bommanahalli-to-mg-road.html",
+      "oldTitle": "Bommanahalli to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Bommanahalli to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "bommanahalli-to-whitefield.html",
+      "oldTitle": "Bommanahalli to Whitefield (Kadugodi) Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Bommanahalli to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "bommasandra-to-kr-puram.html",
+      "oldTitle": "Delta Electronics Bommasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Delta Electronics Bommasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "bommasandra-to-mg-road.html",
+      "oldTitle": "Delta Electronics Bommasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Delta Electronics Bommasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "btm-layout-to-indiranagar.html",
+      "oldTitle": "BTM Layout to Indiranagar Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "BTM Layout to Indiranagar Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "btm-layout-to-kr-puram.html",
+      "oldTitle": "BTM Layout to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "BTM Layout to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "btm-layout-to-mg-road.html",
+      "oldTitle": "BTM Layout to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "BTM Layout to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "btm-layout-to-whitefield.html",
+      "oldTitle": "BTM Layout to Whitefield (Kadugodi) Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "BTM Layout to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hongasandra-to-indiranagar.html",
+      "oldTitle": "Hongasandra to Indiranagar Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Hongasandra to Indiranagar Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "hongasandra-to-kr-puram.html",
+      "oldTitle": "Hongasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Hongasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hongasandra-to-mg-road.html",
+      "oldTitle": "Hongasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Hongasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "hongasandra-to-whitefield.html",
+      "oldTitle": "Hongasandra to Whitefield (Kadugodi) Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Hongasandra to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-indiranagar.html",
+      "oldTitle": "Jayadeva Hospital to Indiranagar Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Jayadeva Hospital to Indiranagar Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-kr-puram.html",
+      "oldTitle": "Jayadeva Hospital to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Jayadeva Hospital to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-mg-road.html",
+      "oldTitle": "Jayadeva Hospital to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Jayadeva Hospital to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "jayadeva-hospital-to-whitefield.html",
+      "oldTitle": "Jayadeva Hospital to Whitefield (Kadugodi) Metro: Route, Fare (₹80) & Timings",
+      "newTitle": "Jayadeva Hospital to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-indiranagar.html",
+      "oldTitle": "Kudlu Gate to Indiranagar Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Kudlu Gate to Indiranagar Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-kr-puram.html",
+      "oldTitle": "Kudlu Gate to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Kudlu Gate to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-mg-road.html",
+      "oldTitle": "Kudlu Gate to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Kudlu Gate to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "kudlu-gate-to-whitefield.html",
+      "oldTitle": "Kudlu Gate to Whitefield (Kadugodi) Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Kudlu Gate to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "ragigudda-to-indiranagar.html",
+      "oldTitle": "Ragigudda to Indiranagar Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Ragigudda to Indiranagar Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "ragigudda-to-kr-puram.html",
+      "oldTitle": "Ragigudda to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Ragigudda to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "ragigudda-to-mg-road.html",
+      "oldTitle": "Ragigudda to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Ragigudda to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "ragigudda-to-whitefield.html",
+      "oldTitle": "Ragigudda to Whitefield (Kadugodi) Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Ragigudda to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "chickpet-to-banashankari.html",
+      "oldTitle": "Chickpete to Banashankari Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Chickpete to Banashankari Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "chickpet-to-jayanagar.html",
+      "oldTitle": "Chickpete to Jayanagar Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Chickpete to Jayanagar Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "chickpet-to-jp-nagar.html",
+      "oldTitle": "Chickpete to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Chickpete to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "chickpet-to-kr-market.html",
+      "oldTitle": "Chickpete to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Chickpete to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "chickpet-to-lalbagh.html",
+      "oldTitle": "Chickpete to Lalbagh Botanical Garden Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Chickpete to Lalbagh Botanical Garden Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "chickpet-to-mahalakshmi.html",
+      "oldTitle": "Chickpete to Mahalakshmi Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Chickpete to Mahalakshmi Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "chickpet-to-majestic.html",
+      "oldTitle": "Chickpete to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Chickpete to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "chickpet-to-nagasandra.html",
+      "oldTitle": "Chickpete to Nagasandra Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Chickpete to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "chickpet-to-national-college.html",
+      "oldTitle": "Chickpete to National College Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Chickpete to National College Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "chickpet-to-peenya.html",
+      "oldTitle": "Chickpete to Peenya Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Chickpete to Peenya Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "chickpet-to-rajajinagar.html",
+      "oldTitle": "Chickpete to Rajajinagar Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Chickpete to Rajajinagar Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "chickpet-to-sampige-road.html",
+      "oldTitle": "Chickpete to Mantri Square Sampige Road Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Chickpete to Mantri Square Sampige Road Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "chickpet-to-sandal-soap.html",
+      "oldTitle": "Chickpete to Sandal Soap Factory Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Chickpete to Sandal Soap Factory Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "chickpet-to-yeshwanthpur.html",
+      "oldTitle": "Chickpete to Yeshwanthpur Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Chickpete to Yeshwanthpur Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "jayanagar-to-nagasandra.html",
+      "oldTitle": "Jayanagar to Nagasandra Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Jayanagar to Nagasandra Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "jayanagar-to-silk-institute.html",
+      "oldTitle": "Jayanagar to Silk Institute Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Jayanagar to Silk Institute Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kr-market-to-banashankari.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Banashankari Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Banashankari Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "kr-market-to-chickpet.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Chickpete Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Chickpete Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "kr-market-to-jayanagar.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Jayanagar Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Jayanagar Metro: Route, Fare (₹30) & Timings"
+    }
+  ],
+  "scopeUnexpectedFiles": [],
+  "browserErrorCount": 0,
+  "browserErrors": [],
+  "staticResults": [
+    {
+      "file": "btm-layout-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "btm-layout-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 35,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 32,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.43,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 32,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 34,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.51,
+      "internalLinkCount": 37,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 34,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kundalahalli-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 35,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kundalahalli-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 32,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "mahadevapura-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "mahadevapura-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "mysore-road-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "mysore-road-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "pattandur-agrahara-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 37,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "pattandur-agrahara-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 34,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sri-sathya-sai-hospital-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.51,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sri-sathya-sai-hospital-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-electronic-city.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-silk-board.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommanahalli-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommanahalli-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommanahalli-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommanahalli-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 35,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommasandra-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.52,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommasandra-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "bommasandra-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.52,
+      "internalLinkCount": 39,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "btm-layout-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "btm-layout-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "btm-layout-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "btm-layout-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 34,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hongasandra-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayadeva-hospital-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.47,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kudlu-gate-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.5,
+      "internalLinkCount": 37,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.48,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.46,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "ragigudda-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.49,
+      "internalLinkCount": 32,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 98.98,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-kr-market.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.19,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-national-college.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-peenya.html",
+      "pass": true,
+      "coveragePct": 98.92,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-sampige-road.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-sandal-soap.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 98.92,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayanagar-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.22,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "jayanagar-to-silk-institute.html",
+      "pass": true,
+      "coveragePct": 98.94,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-chickpet.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    }
+  ],
+  "browserReport": {
+    "noJs": [
+      {
+        "file": "btm-layout-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "btm-layout-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 27,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 23,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 28,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 29,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 32,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 25,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 33,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 26,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 40,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 33,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kundalahalli-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 35,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kundalahalli-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 28,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "mahadevapura-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 31,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "mahadevapura-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "mysore-road-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 26,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "mysore-road-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 19,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "pattandur-agrahara-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 38,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "pattandur-agrahara-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 31,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sri-sathya-sai-hospital-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 37,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sri-sathya-sai-hospital-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 30,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 17,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-electronic-city.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 23,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-silk-board.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommanahalli-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommanahalli-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommanahalli-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 17,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommanahalli-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 35,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommasandra-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 34,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommasandra-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 27,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "bommasandra-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 45,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "btm-layout-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "btm-layout-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "btm-layout-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "btm-layout-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 33,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 25,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hongasandra-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 36,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 17,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayadeva-hospital-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 32,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 26,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 19,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kudlu-gate-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 37,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "ragigudda-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 31,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-kr-market.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-national-college.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-peenya.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-sampige-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-sandal-soap.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayanagar-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "jayanagar-to-silk-institute.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-chickpet.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      }
+    ],
+    "responsiveAndInteractive": [
+      {
+        "file": "btm-layout-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹60",
+            "peak": "₹57",
+            "offpeak": "₹54"
+          },
+          "2": {
+            "token": "₹120",
+            "peak": "₹114",
+            "offpeak": "₹108"
+          },
+          "12": {
+            "token": "₹720",
+            "peak": "₹684",
+            "offpeak": "₹648"
+          },
+          "48": {
+            "token": "₹2,880",
+            "peak": "₹2,736",
+            "offpeak": "₹2,592"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "btm-layout-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹90",
+            "peak": "₹86",
+            "offpeak": "₹81"
+          },
+          "2": {
+            "token": "₹180",
+            "peak": "₹172",
+            "offpeak": "₹162"
+          },
+          "12": {
+            "token": "₹1,080",
+            "peak": "₹1,032",
+            "offpeak": "₹972"
+          },
+          "48": {
+            "token": "₹4,320",
+            "peak": "₹4,128",
+            "offpeak": "₹3,888"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "hongasandra-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹50",
+            "peak": "₹48",
+            "offpeak": "₹45"
+          },
+          "2": {
+            "token": "₹100",
+            "peak": "₹96",
+            "offpeak": "₹90"
+          },
+          "12": {
+            "token": "₹600",
+            "peak": "₹576",
+            "offpeak": "₹540"
+          },
+          "48": {
+            "token": "₹2,400",
+            "peak": "₹2,304",
+            "offpeak": "₹2,160"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "hongasandra-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹50",
+            "peak": "₹48",
+            "offpeak": "₹45"
+          },
+          "2": {
+            "token": "₹100",
+            "peak": "₹96",
+            "offpeak": "₹90"
+          },
+          "12": {
+            "token": "₹600",
+            "peak": "₹576",
+            "offpeak": "₹540"
+          },
+          "48": {
+            "token": "₹2,400",
+            "peak": "₹2,304",
+            "offpeak": "₹2,160"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "hongasandra-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹60",
+            "peak": "₹57",
+            "offpeak": "₹54"
+          },
+          "2": {
+            "token": "₹120",
+            "peak": "₹114",
+            "offpeak": "₹108"
+          },
+          "12": {
+            "token": "₹720",
+            "peak": "₹684",
+            "offpeak": "₹648"
+          },
+          "48": {
+            "token": "₹2,880",
+            "peak": "₹2,736",
+            "offpeak": "₹2,592"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "hongasandra-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kundalahalli-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kundalahalli-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "mahadevapura-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "mahadevapura-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "mysore-road-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "mysore-road-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "pattandur-agrahara-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "pattandur-agrahara-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sri-sathya-sai-hospital-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sri-sathya-sai-hospital-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "trinity-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "trinity-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-electronic-city.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-silk-board.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommanahalli-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommanahalli-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommanahalli-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommanahalli-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommasandra-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommasandra-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "bommasandra-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "btm-layout-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "btm-layout-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "btm-layout-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "btm-layout-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hongasandra-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayadeva-hospital-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kudlu-gate-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "ragigudda-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-kr-market.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-national-college.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-peenya.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-sampige-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-sandal-soap.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayanagar-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "jayanagar-to-silk-institute.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-chickpet.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      }
+    ],
+    "errors": []
+  }
+}

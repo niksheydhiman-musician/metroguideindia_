@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-12T19:22:25.137Z",
+  "regressions": 4,
+  "results": [
+    {
+      "file": "chickpet-to-south-end-circle.html",
+      "before": {
+        "performance": 82,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 136,
+        "lcp_ms": 3494
+      },
+      "after": {
+        "performance": 86,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "lcp_ms": 3271
+      },
+      "regressed": false
+    },
+    {
+      "file": "indiranagar-to-majestic.html",
+      "before": {
+        "performance": 87,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0.0263,
+        "tbt_ms": 96,
+        "lcp_ms": 3152
+      },
+      "after": {
+        "performance": 84,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "lcp_ms": 3410
+      },
+      "regressed": true
+    },
+    {
+      "file": "silk-board-to-electronic-city.html",
+      "before": {
+        "performance": 87,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 78,
+        "lcp_ms": 3087
+      },
+      "after": {
+        "performance": 85,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "lcp_ms": 3302
+      },
+      "regressed": true
+    },
+    {
+      "file": "baiyappanahalli-to-banashankari.html",
+      "before": null,
+      "after": {
+        "performance": 85,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "lcp_ms": 3327
+      },
+      "regressed": false
+    },
+    {
+      "file": "chickpet-to-electronic-city.html",
+      "before": {
+        "performance": 87,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 141,
+        "lcp_ms": 3005
+      },
+      "after": {
+        "performance": 85,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "lcp_ms": 3340
+      },
+      "regressed": true
+    },
+    {
+      "file": "whitefield-to-challaghatta.html",
+      "before": {
+        "performance": 87,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 99,
+        "lcp_ms": 3121
+      },
+      "after": {
+        "performance": 86,
+        "accessibility": 100,
+        "seo": 100,
+        "cls": 0,
+        "tbt_ms": 4,
+        "lcp_ms": 3275
+      },
+      "regressed": true
+    }
+  ]
+}
