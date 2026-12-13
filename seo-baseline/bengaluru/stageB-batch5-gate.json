@@ -1,0 +1,3603 @@
+{
+  "timestamp": "2026-12-13T08:12:51.433Z",
+  "mode": "stageB-batch-5",
+  "checkedFiles": 97,
+  "staticFailCount": 0,
+  "dupTitleCount": 0,
+  "dupDescCount": 0,
+  "symmetryIssues": [],
+  "baselineFractionalPagesInBatch": 78,
+  "baselineFractionalSample": [
+    "sri-sathya-sai-hospital-to-yeshwanthpur.html",
+    "trinity-to-jp-nagar.html",
+    "trinity-to-lalbagh.html",
+    "trinity-to-nagasandra.html",
+    "trinity-to-rajajinagar.html",
+    "vidhana-soudha-to-banashankari.html",
+    "vidhana-soudha-to-jayanagar.html",
+    "vidhana-soudha-to-lalbagh.html",
+    "vidhana-soudha-to-nagasandra.html",
+    "vidhana-soudha-to-rajajinagar.html",
+    "vidhana-soudha-to-yeshwanthpur.html",
+    "vijayanagar-to-jayanagar.html",
+    "vijayanagar-to-jp-nagar.html",
+    "vijayanagar-to-lalbagh.html",
+    "vijayanagar-to-nagasandra.html",
+    "vijayanagar-to-rajajinagar.html",
+    "baiyappanahalli-to-challaghatta.html",
+    "baiyappanahalli-to-cubbon-park.html",
+    "baiyappanahalli-to-mysore-road.html",
+    "baiyappanahalli-to-sv-road.html",
+    "baiyappanahalli-to-vidhana-soudha.html",
+    "benniganahalli-to-baiyappanahalli.html",
+    "benniganahalli-to-challaghatta.html",
+    "benniganahalli-to-cubbon-park.html",
+    "benniganahalli-to-indiranagar.html",
+    "benniganahalli-to-kr-puram.html",
+    "benniganahalli-to-majestic.html",
+    "benniganahalli-to-mg-road.html",
+    "benniganahalli-to-mysore-road.html",
+    "benniganahalli-to-vidhana-soudha.html",
+    "challaghatta-to-whitefield.html",
+    "city-railway-station-to-challaghatta.html",
+    "city-railway-station-to-cubbon-park.html",
+    "city-railway-station-to-mysore-road.html",
+    "city-railway-station-to-sir-m-v.html",
+    "city-railway-station-to-vidhana-soudha.html",
+    "cubbon-park-to-baiyappanahalli.html",
+    "cubbon-park-to-challaghatta.html",
+    "cubbon-park-to-city-railway-station.html",
+    "cubbon-park-to-indiranagar.html",
+    "cubbon-park-to-kr-puram.html",
+    "cubbon-park-to-majestic.html",
+    "cubbon-park-to-mg-road.html",
+    "cubbon-park-to-mysore-road.html",
+    "cubbon-park-to-trinity.html",
+    "cubbon-park-to-vidhana-soudha.html",
+    "cubbon-park-to-whitefield.html",
+    "garudacharpalya-to-baiyappanahalli.html",
+    "garudacharpalya-to-challaghatta.html",
+    "garudacharpalya-to-city-railway-station.html",
+    "garudacharpalya-to-indiranagar.html",
+    "garudacharpalya-to-kr-puram.html",
+    "garudacharpalya-to-majestic.html",
+    "garudacharpalya-to-mg-road.html",
+    "garudacharpalya-to-whitefield.html",
+    "hoodi-to-baiyappanahalli.html",
+    "hoodi-to-challaghatta.html",
+    "hoodi-to-city-railway-station.html",
+    "hoodi-to-indiranagar.html",
+    "hoodi-to-kr-puram.html",
+    "hoodi-to-majestic.html",
+    "hoodi-to-whitefield.html",
+    "hopefarm-channasandra-to-challaghatta.html",
+    "hopefarm-channasandra-to-cubbon-park.html",
+    "hopefarm-channasandra-to-indiranagar.html",
+    "hopefarm-channasandra-to-mg-road.html",
+    "hopefarm-channasandra-to-mysore-road.html",
+    "hopefarm-channasandra-to-vidhana-soudha.html",
+    "hopefarm-channasandra-to-whitefield.html",
+    "indiranagar-to-cubbon-park.html",
+    "indiranagar-to-kengeri.html",
+    "indiranagar-to-vidhana-soudha.html",
+    "kengeri-to-indiranagar.html",
+    "kengeri-to-jnanabharathi.html",
+    "kengeri-to-kr-puram.html",
+    "kengeri-to-majestic.html",
+    "kengeri-to-mg-road.html",
+    "kengeri-to-mysore-road.html"
+  ],
+  "titleChangedCount": 97,
+  "titleChangedPages": [
+    {
+      "file": "sri-sathya-sai-hospital-to-yeshwanthpur.html",
+      "oldTitle": "Sri Sathya Sai Hospital to Yeshwanthpur Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Sri Sathya Sai Hospital to Yeshwanthpur Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "trinity-to-banashankari.html",
+      "oldTitle": "Trinity to Banashankari Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Trinity to Banashankari Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "trinity-to-jayanagar.html",
+      "oldTitle": "Trinity to Jayanagar Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Trinity to Jayanagar Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "trinity-to-jp-nagar.html",
+      "oldTitle": "Trinity to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Trinity to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "trinity-to-lalbagh.html",
+      "oldTitle": "Trinity to Lalbagh Botanical Garden Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Trinity to Lalbagh Botanical Garden Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "trinity-to-nagasandra.html",
+      "oldTitle": "Trinity to Nagasandra Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Trinity to Nagasandra Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "trinity-to-rajajinagar.html",
+      "oldTitle": "Trinity to Rajajinagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Trinity to Rajajinagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "trinity-to-yeshwanthpur.html",
+      "oldTitle": "Trinity to Yeshwanthpur Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Trinity to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-banashankari.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Banashankari Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Banashankari Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-jayanagar.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Jayanagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Jayanagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-jp-nagar.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-lalbagh.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Lalbagh Botanical Garden Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Lalbagh Botanical Garden Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-nagasandra.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Nagasandra Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-rajajinagar.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Rajajinagar Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Rajajinagar Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "vidhana-soudha-to-yeshwanthpur.html",
+      "oldTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Yeshwanthpur Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Dr. B.R. Ambedkar Station, Vidhana Soudha to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-banashankari.html",
+      "oldTitle": "Vijayanagar to Banashankari Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Vijayanagar to Banashankari Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-jayanagar.html",
+      "oldTitle": "Vijayanagar to Jayanagar Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Vijayanagar to Jayanagar Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-jp-nagar.html",
+      "oldTitle": "Vijayanagar to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Vijayanagar to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-lalbagh.html",
+      "oldTitle": "Vijayanagar to Lalbagh Botanical Garden Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Vijayanagar to Lalbagh Botanical Garden Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-nagasandra.html",
+      "oldTitle": "Vijayanagar to Nagasandra Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Vijayanagar to Nagasandra Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-rajajinagar.html",
+      "oldTitle": "Vijayanagar to Rajajinagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Vijayanagar to Rajajinagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "vijayanagar-to-yeshwanthpur.html",
+      "oldTitle": "Vijayanagar to Yeshwanthpur Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Vijayanagar to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-challaghatta.html",
+      "oldTitle": "Baiyappanahalli to Challaghatta Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Baiyappanahalli to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-cubbon-park.html",
+      "oldTitle": "Baiyappanahalli to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Baiyappanahalli to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-mysore-road.html",
+      "oldTitle": "Baiyappanahalli to Mysuru Road Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Baiyappanahalli to Mysuru Road Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-sv-road.html",
+      "oldTitle": "Baiyappanahalli to Swami Vivekananda Road Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Baiyappanahalli to Swami Vivekananda Road Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-vidhana-soudha.html",
+      "oldTitle": "Baiyappanahalli to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Baiyappanahalli to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-baiyappanahalli.html",
+      "oldTitle": "Benniganahalli to Baiyappanahalli Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Benniganahalli to Baiyappanahalli Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-challaghatta.html",
+      "oldTitle": "Benniganahalli to Challaghatta Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Benniganahalli to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-city-railway-station.html",
+      "oldTitle": "Benniganahalli to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Benniganahalli to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-cubbon-park.html",
+      "oldTitle": "Benniganahalli to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Benniganahalli to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-indiranagar.html",
+      "oldTitle": "Benniganahalli to Indiranagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Benniganahalli to Indiranagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-kr-puram.html",
+      "oldTitle": "Benniganahalli to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Benniganahalli to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-majestic.html",
+      "oldTitle": "Benniganahalli to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Benniganahalli to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-mg-road.html",
+      "oldTitle": "Benniganahalli to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Benniganahalli to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-mysore-road.html",
+      "oldTitle": "Benniganahalli to Mysuru Road Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Benniganahalli to Mysuru Road Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-vidhana-soudha.html",
+      "oldTitle": "Benniganahalli to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Benniganahalli to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "benniganahalli-to-whitefield.html",
+      "oldTitle": "Benniganahalli to Whitefield (Kadugodi) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Benniganahalli to Whitefield (Kadugodi) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "challaghatta-to-whitefield.html",
+      "oldTitle": "Challaghatta to Whitefield (Kadugodi) Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Challaghatta to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "city-railway-station-to-challaghatta.html",
+      "oldTitle": "City Railway Station (KSR Bengaluru) to Challaghatta Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "City Railway Station (KSR Bengaluru) to Challaghatta Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "city-railway-station-to-cubbon-park.html",
+      "oldTitle": "City Railway Station (KSR Bengaluru) to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "City Railway Station (KSR Bengaluru) to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "city-railway-station-to-mysore-road.html",
+      "oldTitle": "City Railway Station (KSR Bengaluru) to Mysuru Road Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "City Railway Station (KSR Bengaluru) to Mysuru Road Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "city-railway-station-to-sir-m-v.html",
+      "oldTitle": "City Railway Station (KSR Bengaluru) to Sir M. Visvesvaraya Station, Central College Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "City Railway Station (KSR Bengaluru) to Sir M. Visvesvaraya Station, Central College Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "city-railway-station-to-vidhana-soudha.html",
+      "oldTitle": "City Railway Station (KSR Bengaluru) to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "City Railway Station (KSR Bengaluru) to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-baiyappanahalli.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Baiyappanahalli Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Baiyappanahalli Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-challaghatta.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Challaghatta Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Challaghatta Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-city-railway-station.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-indiranagar.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Indiranagar Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Indiranagar Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-kr-puram.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-majestic.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-mg-road.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-mysore-road.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Mysuru Road Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Mysuru Road Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-trinity.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Trinity Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Trinity Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-vidhana-soudha.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "cubbon-park-to-whitefield.html",
+      "oldTitle": "Cubbon Park (Sri Chamarajendra Park) to Whitefield (Kadugodi) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Cubbon Park (Sri Chamarajendra Park) to Whitefield (Kadugodi) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-baiyappanahalli.html",
+      "oldTitle": "Garudacharpalya to Baiyappanahalli Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Garudacharpalya to Baiyappanahalli Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-challaghatta.html",
+      "oldTitle": "Garudacharpalya to Challaghatta Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Garudacharpalya to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-city-railway-station.html",
+      "oldTitle": "Garudacharpalya to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Garudacharpalya to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-cubbon-park.html",
+      "oldTitle": "Garudacharpalya to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Garudacharpalya to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-indiranagar.html",
+      "oldTitle": "Garudacharpalya to Indiranagar Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Garudacharpalya to Indiranagar Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-kr-puram.html",
+      "oldTitle": "Garudacharpalya to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Garudacharpalya to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-majestic.html",
+      "oldTitle": "Garudacharpalya to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Garudacharpalya to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-mg-road.html",
+      "oldTitle": "Garudacharpalya to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Garudacharpalya to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-mysore-road.html",
+      "oldTitle": "Garudacharpalya to Mysuru Road Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Garudacharpalya to Mysuru Road Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-vidhana-soudha.html",
+      "oldTitle": "Garudacharpalya to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Garudacharpalya to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "garudacharpalya-to-whitefield.html",
+      "oldTitle": "Garudacharpalya to Whitefield (Kadugodi) Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Garudacharpalya to Whitefield (Kadugodi) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hoodi-to-baiyappanahalli.html",
+      "oldTitle": "Hoodi to Baiyappanahalli Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Hoodi to Baiyappanahalli Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "hoodi-to-challaghatta.html",
+      "oldTitle": "Hoodi to Challaghatta Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Hoodi to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hoodi-to-city-railway-station.html",
+      "oldTitle": "Hoodi to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Hoodi to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "hoodi-to-cubbon-park.html",
+      "oldTitle": "Hoodi to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Hoodi to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hoodi-to-indiranagar.html",
+      "oldTitle": "Hoodi to Indiranagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Hoodi to Indiranagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "hoodi-to-kr-puram.html",
+      "oldTitle": "Hoodi to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Hoodi to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "hoodi-to-majestic.html",
+      "oldTitle": "Hoodi to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Hoodi to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "hoodi-to-mg-road.html",
+      "oldTitle": "Hoodi to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Hoodi to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hoodi-to-mysore-road.html",
+      "oldTitle": "Hoodi to Mysuru Road Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Hoodi to Mysuru Road Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hoodi-to-vidhana-soudha.html",
+      "oldTitle": "Hoodi to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Hoodi to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hoodi-to-whitefield.html",
+      "oldTitle": "Hoodi to Whitefield (Kadugodi) Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Hoodi to Whitefield (Kadugodi) Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-baiyappanahalli.html",
+      "oldTitle": "Hopefarm Channasandra to Baiyappanahalli Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Hopefarm Channasandra to Baiyappanahalli Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-challaghatta.html",
+      "oldTitle": "Hopefarm Channasandra to Challaghatta Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Hopefarm Channasandra to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-city-railway-station.html",
+      "oldTitle": "Hopefarm Channasandra to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Hopefarm Channasandra to City Railway Station (KSR Bengaluru) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-cubbon-park.html",
+      "oldTitle": "Hopefarm Channasandra to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Hopefarm Channasandra to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-indiranagar.html",
+      "oldTitle": "Hopefarm Channasandra to Indiranagar Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Hopefarm Channasandra to Indiranagar Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-kr-puram.html",
+      "oldTitle": "Hopefarm Channasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Hopefarm Channasandra to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-majestic.html",
+      "oldTitle": "Hopefarm Channasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Hopefarm Channasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-mg-road.html",
+      "oldTitle": "Hopefarm Channasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Hopefarm Channasandra to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-mysore-road.html",
+      "oldTitle": "Hopefarm Channasandra to Mysuru Road Metro: Route, Fare (₹75) & Timings",
+      "newTitle": "Hopefarm Channasandra to Mysuru Road Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-vidhana-soudha.html",
+      "oldTitle": "Hopefarm Channasandra to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Hopefarm Channasandra to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "hopefarm-channasandra-to-whitefield.html",
+      "oldTitle": "Hopefarm Channasandra to Whitefield (Kadugodi) Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Hopefarm Channasandra to Whitefield (Kadugodi) Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "indiranagar-to-cubbon-park.html",
+      "oldTitle": "Indiranagar to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Indiranagar to Cubbon Park (Sri Chamarajendra Park) Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "indiranagar-to-kengeri.html",
+      "oldTitle": "Indiranagar to Kengeri Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Indiranagar to Kengeri Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "indiranagar-to-vidhana-soudha.html",
+      "oldTitle": "Indiranagar to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Indiranagar to Dr. B.R. Ambedkar Station, Vidhana Soudha Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "kengeri-to-indiranagar.html",
+      "oldTitle": "Kengeri to Indiranagar Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Kengeri to Indiranagar Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "kengeri-to-jnanabharathi.html",
+      "oldTitle": "Kengeri to Jnanabharathi Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Kengeri to Jnanabharathi Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "kengeri-to-kr-puram.html",
+      "oldTitle": "Kengeri to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Kengeri to Krishnarajapura (K.R. Puram) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kengeri-to-majestic.html",
+      "oldTitle": "Kengeri to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Kengeri to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "kengeri-to-mg-road.html",
+      "oldTitle": "Kengeri to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Kengeri to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "kengeri-to-mysore-road.html",
+      "oldTitle": "Kengeri to Mysuru Road Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Kengeri to Mysuru Road Metro: Route, Fare (₹40) & Timings"
+    }
+  ],
+  "scopeUnexpectedFiles": [],
+  "browserErrorCount": 0,
+  "browserErrors": [],
+  "staticResults": [
+    {
+      "file": "sri-sathya-sai-hospital-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.44,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "trinity-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.41,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vidhana-soudha-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "vijayanagar-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-sv-road.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "baiyappanahalli-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-baiyappanahalli.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 34,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-city-railway-station.html",
+      "pass": true,
+      "coveragePct": 99.01,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.01,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 98.96,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "benniganahalli-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.21,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "challaghatta-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.43,
+      "internalLinkCount": 40,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "city-railway-station-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "city-railway-station-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "city-railway-station-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "city-railway-station-to-sir-m-v.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "city-railway-station-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-baiyappanahalli.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-city-railway-station.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.02,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-trinity.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "cubbon-park-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.26,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-baiyappanahalli.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 35,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-city-railway-station.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 98.94,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 98.98,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "garudacharpalya-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 98.92,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-baiyappanahalli.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-city-railway-station.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 98.95,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.24,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hoodi-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 98.92,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-baiyappanahalli.html",
+      "pass": true,
+      "coveragePct": 99.22,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-challaghatta.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 39,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-city-railway-station.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 99.26,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.21,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 98.98,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.25,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "hopefarm-channasandra-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "indiranagar-to-cubbon-park.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "indiranagar-to-kengeri.html",
+      "pass": true,
+      "coveragePct": 99.26,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "indiranagar-to-vidhana-soudha.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.26,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-jnanabharathi.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-kr-puram.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 33,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.25,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kengeri-to-mysore-road.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    }
+  ],
+  "browserReport": {
+    "noJs": [
+      {
+        "file": "sri-sathya-sai-hospital-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 26,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 19,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "trinity-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vidhana-soudha-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "vijayanagar-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 17,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-sv-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "baiyappanahalli-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-baiyappanahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 25,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-city-railway-station.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "benniganahalli-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "challaghatta-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 37,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "city-railway-station-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "city-railway-station-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "city-railway-station-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "city-railway-station-to-sir-m-v.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "city-railway-station-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-baiyappanahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-city-railway-station.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-trinity.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "cubbon-park-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-baiyappanahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 28,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-city-railway-station.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "garudacharpalya-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-baiyappanahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 29,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-city-railway-station.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hoodi-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-baiyappanahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-challaghatta.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 36,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-city-railway-station.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 23,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 19,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 29,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "hopefarm-channasandra-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "indiranagar-to-cubbon-park.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "indiranagar-to-kengeri.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "indiranagar-to-vidhana-soudha.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 21,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-jnanabharathi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-kr-puram.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 25,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kengeri-to-mysore-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      }
+    ],
+    "responsiveAndInteractive": [
+      {
+        "file": "sri-sathya-sai-hospital-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹90",
+            "peak": "₹86",
+            "offpeak": "₹81"
+          },
+          "2": {
+            "token": "₹180",
+            "peak": "₹172",
+            "offpeak": "₹162"
+          },
+          "12": {
+            "token": "₹1,080",
+            "peak": "₹1,032",
+            "offpeak": "₹972"
+          },
+          "48": {
+            "token": "₹4,320",
+            "peak": "₹4,128",
+            "offpeak": "₹3,888"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "trinity-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹60",
+            "peak": "₹57",
+            "offpeak": "₹54"
+          },
+          "2": {
+            "token": "₹120",
+            "peak": "₹114",
+            "offpeak": "₹108"
+          },
+          "12": {
+            "token": "₹720",
+            "peak": "₹684",
+            "offpeak": "₹648"
+          },
+          "48": {
+            "token": "₹2,880",
+            "peak": "₹2,736",
+            "offpeak": "₹2,592"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "trinity-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹60",
+            "peak": "₹57",
+            "offpeak": "₹54"
+          },
+          "2": {
+            "token": "₹120",
+            "peak": "₹114",
+            "offpeak": "₹108"
+          },
+          "12": {
+            "token": "₹720",
+            "peak": "₹684",
+            "offpeak": "₹648"
+          },
+          "48": {
+            "token": "₹2,880",
+            "peak": "₹2,736",
+            "offpeak": "₹2,592"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "trinity-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹70",
+            "peak": "₹67",
+            "offpeak": "₹63"
+          },
+          "2": {
+            "token": "₹140",
+            "peak": "₹134",
+            "offpeak": "₹126"
+          },
+          "12": {
+            "token": "₹840",
+            "peak": "₹804",
+            "offpeak": "₹756"
+          },
+          "48": {
+            "token": "₹3,360",
+            "peak": "₹3,216",
+            "offpeak": "₹3,024"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "trinity-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹60",
+            "peak": "₹57",
+            "offpeak": "₹54"
+          },
+          "2": {
+            "token": "₹120",
+            "peak": "₹114",
+            "offpeak": "₹108"
+          },
+          "12": {
+            "token": "₹720",
+            "peak": "₹684",
+            "offpeak": "₹648"
+          },
+          "48": {
+            "token": "₹2,880",
+            "peak": "₹2,736",
+            "offpeak": "₹2,592"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "trinity-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "trinity-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "trinity-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vidhana-soudha-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "vijayanagar-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "baiyappanahalli-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "baiyappanahalli-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "baiyappanahalli-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "baiyappanahalli-to-sv-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "baiyappanahalli-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-baiyappanahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-city-railway-station.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "benniganahalli-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "challaghatta-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "city-railway-station-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "city-railway-station-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "city-railway-station-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "city-railway-station-to-sir-m-v.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "city-railway-station-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-baiyappanahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-city-railway-station.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-trinity.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "cubbon-park-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-baiyappanahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-city-railway-station.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "garudacharpalya-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-baiyappanahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-city-railway-station.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hoodi-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-baiyappanahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-challaghatta.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-city-railway-station.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "hopefarm-channasandra-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "indiranagar-to-cubbon-park.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "indiranagar-to-kengeri.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "indiranagar-to-vidhana-soudha.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-jnanabharathi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-kr-puram.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kengeri-to-mysore-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      }
+    ],
+    "errors": []
+  }
+}
