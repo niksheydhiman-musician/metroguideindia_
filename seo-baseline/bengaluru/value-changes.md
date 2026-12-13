@@ -6,10 +6,32 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | :--- | :--- | :--- | :--- | :--- |
 | `baiyappanahalli-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `baiyappanahalli-to-banashankari.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `baiyappanahalli-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `baiyappanahalli-to-jp-nagar.html` | Token Fare | ₹50 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `baiyappanahalli-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `baiyappanahalli-to-lalbagh.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `baiyappanahalli-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `baiyappanahalli-to-nagasandra.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `baiyappanahalli-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `baiyappanahalli-to-rajajinagar.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-banashankari.html` | Token Fare | ₹50 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `benniganahalli-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `benniganahalli-to-electronic-city.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-jayanagar.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-jp-nagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-lalbagh.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-nagasandra.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-rajajinagar.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `benniganahalli-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `benniganahalli-to-silk-board.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `benniganahalli-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `benniganahalli-to-yeshwanthpur.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `bommanahalli-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `bommanahalli-to-banashankari.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `bommanahalli-to-bommasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -147,18 +169,54 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `chickpet-to-whitefield.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `chickpet-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹50.35 peak / ₹47.7 off-peak | Smart Card: ₹48 peak / ₹45 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `chickpet-to-yeshwanthpur.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `city-railway-station-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `city-railway-station-to-jp-nagar.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `city-railway-station-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `city-railway-station-to-lalbagh.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `city-railway-station-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `city-railway-station-to-nagasandra.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `city-railway-station-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `city-railway-station-to-rajajinagar.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-banashankari.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `cubbon-park-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `cubbon-park-to-electronic-city.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-jayanagar.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-jp-nagar.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-lalbagh.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-nagasandra.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-rajajinagar.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `cubbon-park-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `cubbon-park-to-silk-board.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `cubbon-park-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `cubbon-park-to-yeshwanthpur.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `electronic-city-to-bommasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `electronic-city-to-bommasandra.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `electronic-city-to-btm-layout.html` | Smart Card & QR Policy | Smart Card / QR: ₹50.35 peak / ₹47.7 off-peak | Smart Card: ₹48 peak / ₹45 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `electronic-city-to-btm-layout.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-banashankari.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `garudacharpalya-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `garudacharpalya-to-electronic-city.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-jayanagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-jp-nagar.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-lalbagh.html` | Token Fare | ₹50 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-nagasandra.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-rajajinagar.html` | Token Fare | ₹50 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `garudacharpalya-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `garudacharpalya-to-silk-board.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `garudacharpalya-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `garudacharpalya-to-yeshwanthpur.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hongasandra-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹50.35 peak / ₹47.7 off-peak | Smart Card: ₹48 peak / ₹45 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `hongasandra-to-banashankari.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hongasandra-to-bommanahalli.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -199,13 +257,41 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `hongasandra-to-singasandra.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hongasandra-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹80.75 peak / ₹76.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `hongasandra-to-whitefield.html` | Token Fare | ₹85 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-banashankari.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hoodi-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `hoodi-to-electronic-city.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-jayanagar.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-jp-nagar.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-lalbagh.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-nagasandra.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-rajajinagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hoodi-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `hoodi-to-silk-board.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hoodi-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hoodi-to-yeshwanthpur.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-banashankari.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hopefarm-channasandra-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹85.5 peak / ₹81 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-jayanagar.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-jp-nagar.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-lalbagh.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-nagasandra.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-rajajinagar.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `hopefarm-channasandra-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `hopefarm-channasandra-to-silk-board.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `hopefarm-channasandra-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `hopefarm-channasandra-to-yeshwanthpur.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `indiranagar-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `indiranagar-to-majestic.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `jayadeva-hospital-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -254,6 +340,10 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `jayanagar-to-nagasandra.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `jayanagar-to-silk-institute.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `jayanagar-to-silk-institute.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kengeri-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kengeri-to-jayanagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kengeri-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kengeri-to-yeshwanthpur.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `kr-market-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `kr-market-to-banashankari.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `kr-market-to-chickpet.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -334,10 +424,24 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `kudlu-gate-to-singasandra.html` | Token Fare | ₹11 | ₹10 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `kudlu-gate-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹80.75 peak / ₹76.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `kudlu-gate-to-whitefield.html` | Token Fare | ₹85 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-banashankari.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `kundalahalli-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `kundalahalli-to-electronic-city.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-jayanagar.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-jp-nagar.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-lalbagh.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-nagasandra.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-rajajinagar.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `kundalahalli-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `kundalahalli-to-silk-board.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `kundalahalli-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `kundalahalli-to-yeshwanthpur.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `lalbagh-to-banashankari.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-chickpet.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -356,6 +460,8 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `lalbagh-to-mahalakshmi.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `lalbagh-to-majestic.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `lalbagh-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹50.35 peak / ₹47.7 off-peak | Smart Card: ₹48 peak / ₹45 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `lalbagh-to-mg-road.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `lalbagh-to-nagasandra.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-national-college.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -372,22 +478,54 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `lalbagh-to-silk-board.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-south-end-circle.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `lalbagh-to-south-end-circle.html` | Token Fare | ₹11 | ₹10 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `lalbagh-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `lalbagh-to-whitefield.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `lalbagh-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `lalbagh-to-yeshwanthpur.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-banashankari.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `mahadevapura-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `mahadevapura-to-electronic-city.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-jayanagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-jp-nagar.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-lalbagh.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-nagasandra.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-rajajinagar.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `mahadevapura-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `mahadevapura-to-silk-board.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mahadevapura-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mahadevapura-to-yeshwanthpur.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `majestic-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `majestic-to-nagasandra.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `majestic-to-peenya-industry.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `majestic-to-peenya-industry.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `majestic-to-silk-institute.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `majestic-to-silk-institute.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mg-road-to-silk-institute.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mg-road-to-silk-institute.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-banashankari.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `mysore-road-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `mysore-road-to-electronic-city.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-jayanagar.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-jp-nagar.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-lalbagh.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-nagasandra.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-rajajinagar.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `mysore-road-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `mysore-road-to-silk-board.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `mysore-road-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `mysore-road-to-yeshwanthpur.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `nagasandra-to-banashankari.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-jalahalli.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -398,10 +536,14 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `nagasandra-to-madavara.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `nagasandra-to-majestic.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `nagasandra-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `nagasandra-to-mg-road.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-peenya-industry.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `nagasandra-to-peenya-industry.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-silk-institute.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `nagasandra-to-silk-institute.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `nagasandra-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `nagasandra-to-whitefield.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `nagasandra-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `nagasandra-to-yeshwanthpur.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -410,6 +552,8 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `national-college-to-chickpet.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-electronic-city.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `national-college-to-indiranagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `national-college-to-indiranagar.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-jayanagar.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -422,6 +566,8 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `national-college-to-mahalakshmi.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-majestic.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `national-college-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `national-college-to-mg-road.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-nagasandra.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-peenya.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -434,12 +580,28 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `national-college-to-silk-board.html` | Token Fare | ₹53 | ₹50 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-south-end-circle.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-south-end-circle.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `national-college-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `national-college-to-whitefield.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `national-college-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `national-college-to-yeshwanthpur.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-banashankari.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `pattandur-agrahara-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹80.75 peak / ₹76.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `pattandur-agrahara-to-electronic-city.html` | Token Fare | ₹85 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-jayanagar.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-jp-nagar.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-lalbagh.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-nagasandra.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-rajajinagar.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `pattandur-agrahara-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `pattandur-agrahara-to-silk-board.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `pattandur-agrahara-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `pattandur-agrahara-to-yeshwanthpur.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-banashankari.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-chickpet.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -448,18 +610,24 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `peenya-to-dasarahalli.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-electronic-city.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `peenya-to-indiranagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `peenya-to-indiranagar.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-jalahalli.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-jalahalli.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-jayanagar.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-jp-nagar.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `peenya-to-kr-puram.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `peenya-to-kr-puram.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-lalbagh.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-mahalakshmi.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-mahalakshmi.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-majestic.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `peenya-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `peenya-to-mg-road.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-nagasandra.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-peenya-industry.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -470,6 +638,8 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `peenya-to-sandal-soap.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-silk-board.html` | Token Fare | ₹60 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `peenya-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹76 peak / ₹72 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `peenya-to-whitefield.html` | Token Fare | ₹80 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `peenya-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `peenya-to-yeshwanthpur.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `ragigudda-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -526,12 +696,16 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `sandal-soap-factory-to-dasarahalli.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-electronic-city.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sandal-soap-factory-to-indiranagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sandal-soap-factory-to-indiranagar.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-jalahalli.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-jalahalli.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-jayanagar.html` | Token Fare | ₹40 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-jp-nagar.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sandal-soap-factory-to-kr-puram.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sandal-soap-factory-to-kr-puram.html` | Token Fare | ₹50 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-kuvempu-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-kuvempu-road.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -540,12 +714,16 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `sandal-soap-factory-to-mahalakshmi.html` | Token Fare | ₹11 | ₹10 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹39.9 peak / ₹37.8 off-peak | Smart Card: ₹38 peak / ₹36 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-majestic.html` | Token Fare | ₹42 | ₹40 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sandal-soap-factory-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹33.25 peak / ₹31.5 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sandal-soap-factory-to-mg-road.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-peenya.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-peenya.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹19.95 peak / ₹18.9 off-peak | Smart Card: ₹19 peak / ₹18 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-rajajinagar.html` | Token Fare | ₹21 | ₹20 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹47.5 peak / ₹45 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-silk-board.html` | Token Fare | ₹50 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sandal-soap-factory-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sandal-soap-factory-to-whitefield.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sandal-soap-factory-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹10.45 peak / ₹9.9 off-peak | Smart Card: ₹10 peak / ₹9 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sandal-soap-factory-to-yeshwanthpur.html` | Token Fare | ₹11 | ₹10 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `silk-board-to-bommasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹38 peak / ₹36 off-peak | Smart Card: ₹57 peak / ₹54 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
@@ -564,14 +742,30 @@ All fact updates verified against `https://www.bmrc.co.in/` (2026-12-13).
 | `silk-institute-to-jayanagar.html` | Token Fare | ₹35 | ₹60 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `silk-institute-to-majestic.html` | Smart Card & QR Policy | Smart Card / QR: ₹42.75 peak / ₹40.5 off-peak | Smart Card: ₹67 peak / ₹63 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `silk-institute-to-majestic.html` | Token Fare | ₹45 | ₹70 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `silk-institute-to-mg-road.html` | Smart Card & QR Policy | Smart Card / QR: ₹52.25 peak / ₹49.5 off-peak | Smart Card: ₹76 peak / ₹72 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `silk-institute-to-mg-road.html` | Token Fare | ₹55 | ₹80 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `silk-institute-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `silk-institute-to-nagasandra.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `silk-institute-to-whitefield.html` | Smart Card & QR Policy | Smart Card / QR: ₹80.75 peak / ₹76.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `silk-institute-to-whitefield.html` | Token Fare | ₹85 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `silk-institute-to-yelachenahalli.html` | Smart Card & QR Policy | Smart Card / QR: ₹30.4 peak / ₹28.8 off-peak | Smart Card: ₹29 peak / ₹27 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `silk-institute-to-yelachenahalli.html` | Token Fare | ₹32 | ₹30 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `silk-institute-to-yeshwanthpur.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `silk-institute-to-yeshwanthpur.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-banashankari.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-banashankari.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sri-sathya-sai-hospital-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹80.75 peak / ₹76.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sri-sathya-sai-hospital-to-electronic-city.html` | Token Fare | ₹85 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-jayanagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-jayanagar.html` | Token Fare | ₹65 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-jp-nagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹66.5 peak / ₹63 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-jp-nagar.html` | Token Fare | ₹70 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-lalbagh.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-lalbagh.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-nagasandra.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-nagasandra.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
+| `sri-sathya-sai-hospital-to-rajajinagar.html` | Smart Card & QR Policy | Smart Card / QR: ₹57 peak / ₹54 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
+| `sri-sathya-sai-hospital-to-rajajinagar.html` | Token Fare | ₹60 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `sri-sathya-sai-hospital-to-silk-board.html` | Smart Card & QR Policy | Smart Card / QR: ₹71.25 peak / ₹67.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
 | `sri-sathya-sai-hospital-to-silk-board.html` | Token Fare | ₹75 | ₹90 | https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs) |
 | `trinity-to-electronic-city.html` | Smart Card & QR Policy | Smart Card / QR: ₹61.75 peak / ₹58.5 off-peak | Smart Card: ₹86 peak / ₹81 off-peak | https://www.bmrc.co.in/ (nearest-rupee rounding; QR at token fare) |
