@@ -442,6 +442,16 @@ def render_post_html(slug: str, post: dict) -> str:
     # Generate schemas
     faq_schema = build_faq_schema(post)
     article_schema = build_article_schema(post, slug)
+    breadcrumb_data = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_DOMAIN}/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE_DOMAIN}/blog"},
+            {"@type": "ListItem", "position": 3, "name": title, "item": canonical_url},
+        ],
+    }
+    breadcrumb_schema = '<script type="application/ld+json">\n' + json.dumps(breadcrumb_data, ensure_ascii=False, indent=2) + '\n  </script>'
     
     # Generate TOC
     toc_html = build_toc_html(toc, slug)
@@ -476,6 +486,7 @@ def render_post_html(slug: str, post: dict) -> str:
   <meta property="og:type" content="article"/>
   <meta property="og:url" content="{canonical_url}"/>
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"/>
+  <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <style>
     .post-wrap{{max-width:1200px;margin:0 auto;padding:32px 18px 64px 18px}}
@@ -532,11 +543,12 @@ def render_post_html(slug: str, post: dict) -> str:
   </script>
   {article_schema}
   {faq_schema}
+  {breadcrumb_schema}
 </head>
 <body>
 <nav class="nav">
   <div class="nav-inner">
-    <a href="/" class="logo"><div class="logo-icon">🚄</div>MetroGuideIndia</a>
+    <a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="38" height="38" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a>
     <div class="nav-right">
       <a href="/blog" style="font-size:.8rem;color:var(--muted);padding:6px 10px;border-radius:8px;border:1px solid var(--border2)">← Blog</a>
     </div>
@@ -544,6 +556,13 @@ def render_post_html(slug: str, post: dict) -> str:
 </nav>
 <main>
 <div class="post-wrap">
+  <nav class="mgi-breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+    <a href="/blog">Blog</a>
+    <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+    <span class="mgi-breadcrumb-current" aria-current="page">{escape_html(title)}</span>
+  </nav>
   <a href="/blog" class="post-back">← Back to blog</a>
   <div class="post-grid">
     <article class="blog-article">
@@ -567,6 +586,7 @@ def render_post_html(slug: str, post: dict) -> str:
 </main>
 <footer>
   <div class="wrap" style="text-align:center;padding:20px;color:var(--muted);font-size:.85rem">
+    <div class="foot-logo"><a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="32" height="32" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a></div>
     <div>© 2026 MetroGuideIndia. Not affiliated with any transit agency.</div>
   </div>
 </footer>

@@ -574,6 +574,7 @@ ${mid2.join('\n')}
   <meta name="twitter:title" content="${esc(b.twitter['twitter:title'] || b.title)}"/>
   <meta name="twitter:description" content="${esc(b.twitter['twitter:description'] || b.metaDescription)}"/>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/css/main.css"/>
   <link rel="stylesheet" href="/assets/css/rrts.css"/>
   <script src="/assets/js/scripts.js"></script>
@@ -593,8 +594,8 @@ ${JSON.stringify(faqLd, null, 2)}
   <header class="mgi-header">
     <div class="mgi-header-inner">
       <a href="/" class="logo" aria-label="MetroGuideIndia Home">
-        <span class="logo-icon" aria-hidden="true"><svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span>
-        <span>MetroGuideIndia</span>
+        <picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="38" height="38" alt="" decoding="async"/></picture>
+        <span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span>
       </a>
       <nav class="mgi-nav-links" aria-label="Primary navigation">
         <a class="mgi-nav-link" href="/namo-bharat/" aria-current="page">Namo Bharat</a>
@@ -920,7 +921,7 @@ ${d.faqs.map(q => `          <details class="mgi-faq-item">
 
   <footer class="mgi-footer">
     <div class="site-footer-inner">
-      <div class="foot-logo"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> MetroGuideIndia</div>
+      <div class="foot-logo"><a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="32" height="32" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a></div>
       <p class="foot-desc">Delhi–Meerut Namo Bharat RRTS and Meerut Metro route planner.</p>
       <nav class="foot-links" aria-label="Footer links">
         <a href="/">Home</a><span>·</span>

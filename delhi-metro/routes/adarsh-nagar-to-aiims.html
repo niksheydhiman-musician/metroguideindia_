@@ -15,6 +15,7 @@
   <meta property="og:description" content="Adarsh Nagar to AIIMS: 25.2 km · 19 stations · approx. 72 minutes · fare ₹54 (Smart Card ₹49). Complete route sequence, line transitions &amp; official tariff details."/>
   <meta property="og:type" content="website"/>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <link rel="stylesheet" href="/assets/css/main.css"/>
   <link rel="stylesheet" href="/assets/css/delhi-route.css"/>
@@ -127,10 +128,7 @@
 <body class="dr-page">
   <header class="mgi-header">
     <div class="mgi-header-inner">
-      <a href="/" class="logo" aria-label="MetroGuideIndia Home">
-        <span class="logo-icon" aria-hidden="true"><svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg></span>
-        <span>MetroGuideIndia</span>
-      </a>
+      <a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="38" height="38" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a>
       <nav class="mgi-nav-links" aria-label="Primary navigation">
         <a class="mgi-nav-link" href="/namo-bharat/">Namo Bharat</a>
         <a class="mgi-nav-link" href="/delhi-metro/" aria-current="page">Delhi Metro</a>
@@ -154,6 +152,13 @@
 
   <main>
     <div class="wrap">
+      <nav class="mgi-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+        <a href="/delhi-metro/">Delhi Metro</a>
+        <span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+        <span class="mgi-breadcrumb-current" aria-current="page">Adarsh Nagar to AIIMS</span>
+      </nav>
       <a href="/delhi-metro/" class="dr-back-link">
         <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#arrow-left"></use></svg>
         <span>Delhi Metro Home</span>
@@ -769,7 +774,7 @@
 
   <footer class="mgi-footer">
     <div class="wrap">
-      <div class="foot-logo"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> MetroGuideIndia</div>
+      <div class="foot-logo"><a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="32" height="32" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a></div>
       <p class="foot-desc">Delhi Metro commuter guide with route planning, timings and station insights.</p>
       <div class="foot-links">
         <a href="/">Home</a><span>·</span>
