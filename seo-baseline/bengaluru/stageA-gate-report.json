@@ -1,11 +1,53 @@
 {
-  "timestamp": "2026-12-12T19:20:41.294Z",
+  "timestamp": "2026-12-13T07:55:06.869Z",
   "mode": "stageA",
   "checkedFiles": 6,
   "staticFailCount": 0,
   "dupTitleCount": 0,
   "dupDescCount": 0,
   "symmetryIssues": [],
+  "baselineFractionalPagesInBatch": 6,
+  "baselineFractionalSample": [
+    "chickpet-to-south-end-circle.html",
+    "indiranagar-to-majestic.html",
+    "silk-board-to-electronic-city.html",
+    "baiyappanahalli-to-banashankari.html",
+    "chickpet-to-electronic-city.html",
+    "whitefield-to-challaghatta.html"
+  ],
+  "titleChangedCount": 6,
+  "titleChangedPages": [
+    {
+      "file": "chickpet-to-south-end-circle.html",
+      "oldTitle": "Chickpete to South End Circle Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Chickpete to South End Circle Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "indiranagar-to-majestic.html",
+      "oldTitle": "Indiranagar to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Indiranagar to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "silk-board-to-electronic-city.html",
+      "oldTitle": "Central Silk Board to Electronic City Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Central Silk Board to Electronic City Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "baiyappanahalli-to-banashankari.html",
+      "oldTitle": "Baiyappanahalli to Banashankari Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Baiyappanahalli to Banashankari Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "chickpet-to-electronic-city.html",
+      "oldTitle": "Chickpete to Electronic City Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Chickpete to Electronic City Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "whitefield-to-challaghatta.html",
+      "oldTitle": "Whitefield (Kadugodi) to Challaghatta Metro: Route, Fare (₹85) & Timings",
+      "newTitle": "Whitefield (Kadugodi) to Challaghatta Metro: Route, Fare (₹90) & Timings"
+    }
+  ],
   "scopeUnexpectedFiles": [],
   "browserErrorCount": 0,
   "browserErrors": [],
@@ -64,6 +106,7 @@
       {
         "file": "chickpet-to-south-end-circle.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 5,
         "calcToken": "₹30",
         "faqs": 5,
@@ -74,6 +117,7 @@
       {
         "file": "indiranagar-to-majestic.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 8,
         "calcToken": "₹40",
         "faqs": 5,
@@ -84,6 +128,7 @@
       {
         "file": "silk-board-to-electronic-city.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 8,
         "calcToken": "₹50",
         "faqs": 5,
@@ -94,6 +139,7 @@
       {
         "file": "baiyappanahalli-to-banashankari.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 18,
         "calcToken": "₹70",
         "faqs": 5,
@@ -104,6 +150,7 @@
       {
         "file": "chickpet-to-electronic-city.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 18,
         "calcToken": "₹80",
         "faqs": 5,
@@ -114,6 +161,7 @@
       {
         "file": "whitefield-to-challaghatta.html",
         "h1": true,
+        "hasMetro": true,
         "rows": 37,
         "calcToken": "₹90",
         "faqs": 5,

@@ -454,10 +454,12 @@ function generatePage(file, logs) {
   const lineClasses = segs.map(s => lineSlugClass(s.line));
   const hours = getLineOperatingHours(segs);
 
-  // Title & meta description using verified KB fares (track changes vs baseline)
+  // Title & meta description: preserve baseline verbatim unless token fare changed from verified BMRCL slabs
+  const oldTokenFare = (b.facts && b.facts.tokenFare) || '';
+  const fareChanged = Boolean(segs.length && fares && (!oldTokenFare || formatInr(fares.token) !== oldTokenFare));
   let newTitle = b.title;
   let newDesc = b.metaDescription;
-  if (segs.length && fares) {
+  if (segs.length && fares && fareChanged) {
     newTitle = airport
       ? `${routeTitleName}: Metro to ${destination.name} & Airport Bus Connection`
       : `${routeTitleName} Metro: Route, Fare (${formatInr(fares.token)}) & Timings`;
@@ -469,8 +471,8 @@ function generatePage(file, logs) {
   if (newTitle !== b.title || newDesc !== b.metaDescription) {
     logs.titleMetaChanges.push({ file, oldTitle: b.title, newTitle, oldDesc: b.metaDescription, newDesc });
   }
-  if (b.facts.tokenFare && fares && formatInr(fares.token) !== b.facts.tokenFare) {
-    logs.valueChanges.push({ file, field: 'Token Fare', oldVal: b.facts.tokenFare, newVal: formatInr(fares.token), source: 'https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs)' });
+  if (oldTokenFare && fares && formatInr(fares.token) !== oldTokenFare) {
+    logs.valueChanges.push({ file, field: 'Token Fare', oldVal: oldTokenFare, newVal: formatInr(fares.token), source: 'https://www.bmrc.co.in/ (active Feb 2025 FFC ₹10–₹90 slabs)' });
   }
   if (b.facts.cardQrNote && fares) {
     const newCardNote = `Smart Card: ${formatInr(fares.peakCard)} peak / ${formatInr(fares.offPeakCard)} off-peak`;
@@ -878,7 +880,16 @@ function generatePage(file, logs) {
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>${esc(newTitle)}</title>
   <meta name="description" content="${esc(newDesc)}"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"/>
   <link rel="canonical" href="${esc(canonical)}"/>
+  <meta property="og:title" content="${esc(newTitle)}"/>
+  <meta property="og:description" content="${esc(newDesc)}"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="${esc(canonical)}"/>
+  <meta property="og:site_name" content="MetroGuideIndia"/>
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="${esc(newTitle)}"/>
+  <meta name="twitter:description" content="${esc(newDesc)}"/>
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png"/>
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
@@ -1044,9 +1055,111 @@ const canaryFiles = [
   'whitefield-to-challaghatta.html'          // Long 37-station route
 ];
 
+const TIER1_HUBS = new Set([
+  'nadaprabhu-kempegowda-station-majestic',
+  'mahatma-gandhi-road-mg-road',
+  'indiranagar',
+  'whitefield-kadugodi',
+  'krishnarajapura-kr-puram',
+  'baiyappanahalli',
+  'yeshwanthpur',
+  'central-silk-board',
+  'electronic-city',
+  'jayanagar',
+  'banashankari',
+  'rashtreeya-vidyalaya-road-rv-road',
+  'city-railway-station-ksr-bengaluru'
+]);
+
+const LINE_ORDER = {
+  NO_METRO: 0,
+  YELLOW: 1,
+  'GREEN+YELLOW': 2,
+  'YELLOW+GREEN': 2,
+  'PURPLE+GREEN+YELLOW': 3,
+  'YELLOW+GREEN+PURPLE': 3,
+  GREEN: 4,
+  'GREEN+PURPLE': 5,
+  'PURPLE+GREEN': 5,
+  PURPLE: 6
+};
+
+function buildBatchManifest() {
+  const canarySet = new Set(canaryFiles);
+  const remaining = Object.keys(baseline).filter(f => !canarySet.has(f)).sort();
+  const scored = remaining.map(f => {
+    const stem = f.replace(/\.html$/, '');
+    const [os, ds] = stem.split('-to-');
+    const oid = resolveStationId(os);
+    const airport = ds === 'airport';
+    const did = airport ? (os === 'kr-puram' ? 'krishnarajapura-kr-puram' : 'central-silk-board') : resolveStationId(ds);
+    const segs = oid === did ? [] : computeRouteSegments(oid, did);
+    const lg = segs.length ? segs.map(s => s.line).join('+') : 'NO_METRO';
+    const isTier1 = segs.length > 0 && ((TIER1_HUBS.has(oid) && TIER1_HUBS.has(did)) || airport);
+    return { f, lg, lineRank: LINE_ORDER[lg] ?? 9, isTier1 };
+  });
+
+  const nonTier1 = scored
+    .filter(x => !x.isTier1)
+    .sort((a, b) => (a.lineRank - b.lineRank) || a.lg.localeCompare(b.lg) || a.f.localeCompare(b.f));
+  const tier1 = scored
+    .filter(x => x.isTier1)
+    .sort((a, b) => (a.lineRank - b.lineRank) || a.f.localeCompare(b.f));
+
+  // Split nonTier1 into 6 balanced line-ordered batches (~96 each) and put Tier 1 into final batch(es)
+  const batches = [];
+  const nonTierBatchCount = 6;
+  const baseSize = Math.floor(nonTier1.length / nonTierBatchCount);
+  const extra = nonTier1.length % nonTierBatchCount;
+  let offset = 0;
+  for (let i = 0; i < nonTierBatchCount; i++) {
+    const sz = baseSize + (i < extra ? 1 : 0);
+    const slice = nonTier1.slice(offset, offset + sz);
+    offset += sz;
+    batches.push({
+      batch: i + 1,
+      tier: 'non-tier-1',
+      count: slice.length,
+      lineBreakdown: slice.reduce((m, x) => { m[x.lg] = (m[x.lg] || 0) + 1; return m; }, {}),
+      files: slice.map(x => x.f)
+    });
+  }
+  batches.push({
+    batch: nonTierBatchCount + 1,
+    tier: 'tier-1-last',
+    count: tier1.length,
+    lineBreakdown: tier1.reduce((m, x) => { m[x.lg] = (m[x.lg] || 0) + 1; return m; }, {}),
+    files: tier1.map(x => x.f)
+  });
+
+  const manifest = {
+    generated: '2026-12-13',
+    totalRoutes: Object.keys(baseline).length,
+    stageACanaries: canaryFiles,
+    stageBTotal: remaining.length,
+    tier1Rule: 'No /seo-baseline/gsc-pages.csv present; top interchange/CBD/IT-corridor/airport hub pairs reserved for final Tier 1 batch',
+    batches
+  };
+  fs.writeFileSync(path.join(ROOT, 'seo-baseline/bengaluru/stageB-batches.json'), JSON.stringify(manifest, null, 2), 'utf8');
+  return manifest;
+}
+
+const BATCH_FILE_PATH = path.join(ROOT, 'seo-baseline/bengaluru/stageB-batches.json');
+const batchArg = args.find(a => a.startsWith('--batch='));
 let targets = [];
-if (args.includes('--canary')) {
+if (args.includes('--plan-batches')) {
+  const m = buildBatchManifest();
+  console.log(`Planned ${m.batches.length} Stage B batches for ${m.stageBTotal} routes:`);
+  for (const b of m.batches) console.log(`  Batch ${b.batch} (${b.tier}): ${b.count} files`, JSON.stringify(b.lineBreakdown));
+  process.exit(0);
+} else if (args.includes('--canary')) {
   targets = canaryFiles;
+} else if (batchArg) {
+  const m = fs.existsSync(BATCH_FILE_PATH) ? JSON.parse(fs.readFileSync(BATCH_FILE_PATH, 'utf8')) : buildBatchManifest();
+  const n = Number(batchArg.slice('--batch='.length));
+  const bObj = m.batches.find(x => x.batch === n);
+  if (!bObj) { console.error(`Unknown batch ${n}`); process.exit(1); }
+  targets = bObj.files;
 } else if (args.includes('--all')) {
   targets = Object.keys(baseline).sort();
 } else {
@@ -1054,7 +1167,7 @@ if (args.includes('--canary')) {
   if (fArg) targets = fArg.slice('--files='.length).split(',').map(s => s.trim()).filter(Boolean);
 }
 if (!targets.length) {
-  console.error('Usage: node generate_bengaluru_routes.js --canary | --all | --files=a.html,b.html');
+  console.error('Usage: node generate_bengaluru_routes.js --plan-batches | --canary | --batch=N | --all | --files=a.html,b.html');
   process.exit(1);
 }
 
@@ -1065,15 +1178,35 @@ for (const file of targets) {
   console.log('Generated:', path.join('bengaluru-metro/routes', file));
 }
 
-if (args.includes('--write-logs') || args.includes('--canary') || args.includes('--all')) {
+if (args.includes('--write-logs') || args.includes('--canary') || batchArg || args.includes('--all')) {
+  const tmPath = path.join(ROOT, 'seo-baseline/bengaluru/title-meta-changes.md');
+  const existingTm = new Map();
+  if (!args.includes('--all') && fs.existsSync(tmPath)) {
+    for (const line of fs.readFileSync(tmPath, 'utf8').split(/\r?\n/)) {
+      const m = line.match(/^\|\s*`([^`]+\.html)`\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|$/);
+      if (m) existingTm.set(m[1], { file: m[1], oldTitle: m[2], newTitle: m[3], oldDesc: m[4], newDesc: m[5] });
+    }
+  }
+  for (const x of logs.titleMetaChanges) existingTm.set(x.file, x);
+  const tmRows = [...existingTm.values()].sort((a, b) => a.file.localeCompare(b.file));
   const tmMd = `# Bengaluru Route Title & Meta Description Changes\n\nGenerated: 2026-12-13 (fixes corrupted token fares from mixed ` +
     '`data/bengaluru.json` slabs to active BMRCL `₹10–₹90` distance slabs verified on `bmrc.co.in`)\n\n' +
     '| Page | Old Title | New Title | Old Description | New Description |\n| :--- | :--- | :--- | :--- | :--- |\n' +
-    logs.titleMetaChanges.map(x => `| \`${x.file}\` | ${x.oldTitle} | ${x.newTitle} | ${x.oldDesc} | ${x.newDesc} |`).join('\n') + '\n';
-  fs.writeFileSync(path.join(ROOT, 'seo-baseline/bengaluru/title-meta-changes.md'), tmMd, 'utf8');
+    tmRows.map(x => `| \`${x.file}\` | ${x.oldTitle} | ${x.newTitle} | ${x.oldDesc} | ${x.newDesc} |`).join('\n') + '\n';
+  fs.writeFileSync(tmPath, tmMd, 'utf8');
 
+  const vcPath = path.join(ROOT, 'seo-baseline/bengaluru/value-changes.md');
+  const existingVc = new Map();
+  if (!args.includes('--all') && fs.existsSync(vcPath)) {
+    for (const line of fs.readFileSync(vcPath, 'utf8').split(/\r?\n/)) {
+      const m = line.match(/^\|\s*`([^`]+\.html)`\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|$/);
+      if (m) existingVc.set(`${m[1]}||${m[2]}`, { file: m[1], field: m[2], oldVal: m[3], newVal: m[4], source: m[5] });
+    }
+  }
+  for (const x of logs.valueChanges) existingVc.set(`${x.file}||${x.field}`, x);
+  const vcRows = [...existingVc.values()].sort((a, b) => (a.file.localeCompare(b.file) || a.field.localeCompare(b.field)));
   const vcMd = `# Bengaluru Route Value Changes Log\n\nAll fact updates verified against \`https://www.bmrc.co.in/\` (2026-12-13).\n\n` +
     '| Page | Field | Old Value | New Value | Official Source |\n| :--- | :--- | :--- | :--- | :--- |\n' +
-    logs.valueChanges.map(x => `| \`${x.file}\` | ${x.field} | ${x.oldVal} | ${x.newVal} | ${x.source} |`).join('\n') + '\n';
-  fs.writeFileSync(path.join(ROOT, 'seo-baseline/bengaluru/value-changes.md'), vcMd, 'utf8');
+    vcRows.map(x => `| \`${x.file}\` | ${x.field} | ${x.oldVal} | ${x.newVal} | ${x.source} |`).join('\n') + '\n';
+  fs.writeFileSync(vcPath, vcMd, 'utf8');
 }

@@ -1,11 +1,12 @@
 # Bengaluru Route Pages — SEO & Technical Improvements Log
 
-Date: 2026-12-13 (`bengaluru-routes` branch, Stage A canary)
+Date: 2026-12-13 (`bengaluru-routes` branch, Stage A + Stage B approved metadata)
 
-Each improvement below is additive or fixes verified factual, schema, or accessibility bugs without altering protected baseline URLs, canonicals, `robots`/`og`/`twitter` baselines, headings, or baseline FAQ questions.
+Each improvement below is additive or fixes verified factual, schema, or accessibility bugs without altering protected baseline URLs, canonicals, headings, or baseline FAQ questions.
 
-| Area | Before (Baseline `origin/main`) | After (`bengaluru-routes` Stage A) | Verification / Impact |
+| Area | Before (Baseline `origin/main`) | After (`bengaluru-routes`) | Verification / Impact |
 | :--- | :--- | :--- | :--- |
+| **Robots, Open Graph & Twitter Card Meta Tags** (User-Approved Condition 2) | Missing `<meta name="robots">`, `og:*`, and `twitter:*` tags across all 681 baseline pages | Added `<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">`, `og:title`, `og:description`, `og:type` (`website`), `og:url` (canonical), `og:site_name` (`MetroGuideIndia`), `twitter:card` (`summary`), `twitter:title`, `twitter:description`. `og:image` omitted because no existing Bengaluru or generic site social image is present in `/assets/` (only Delhi blog photos under `/assets/images/blog/` and 16–180px favicons exist) | `og:title` / `twitter:title` match `<title>` and `og:description` / `twitter:description` match `<meta name="description">` verbatim across all regenerated pages |
 | **JSON-LD Trip Type** | Invalid Schema.org type `"@type": "TransitTrip"` | Valid Schema.org `"@type": "TrainTrip"` with `"provider"` (`BMRCL`, `https://www.bmrc.co.in/`), `"offers"` (`price` as exact integer INR, `priceCurrency`: `INR`), and `"TrainStation"` nodes with verified `GeoCoordinates` from `data/namma-metro-kb.json` | Eliminates invalid `TransitTrip` schema errors while matching visible route fare, origin, and destination text verbatim |
 | **Official BMRCL Fares & Rounding** | Corrupted mixed slabs (`₹32`, `₹42`, `₹53`, `₹50`, `₹85`) and fractional Smart Card rupees (`₹30.4`, `₹28.8`, `₹33.25`, etc.) | Verified Feb 2025 BMRCL FFC `₹10–₹90` slabs, nearest-rupee rounded Smart Card 5%/10% fares (`Math.round`), and exact QR = token policy | Zero fractional rupee estimates; 100% consistent across `<title>`, `<meta description>`, H1 subline, summary cards, calculator, comparison table, pass table, FAQ JSON-LD, and live `/js/globalSearchBar.js` planner |
 | **Official Off-Peak Hours** | Unverified generalized off-peak wording | Official `bmrc.co.in` off-peak hours (`Start–08:00 AM`, `12:00 PM–04:00 PM`, `09:00 PM–Close` Mon–Sat, plus all day Sundays & National Holidays `26 Jan`, `15 Aug`, `2 Oct`) | Matches BMRCL tariff notice verbatim across metrics, calculator badge, and FAQ |

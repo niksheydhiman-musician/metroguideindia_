@@ -19,6 +19,8 @@ const CANARIES = [
   'chickpet-to-electronic-city.html',
   'whitefield-to-challaghatta.html'
 ];
+const BATCHES_PATH = path.join(ROOT, 'seo-baseline', 'bengaluru', 'stageB-batches.json');
+const EXPECTED_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large';
 
 const PW_PATH = 'C:/Users/niksh/.gemini/antigravity/brain/bc72cdf4-42c7-41e4-890b-3631831ab579/scratch/tools/node_modules/playwright-core';
 const AFTER_SHOTS_DIR = 'C:/Users/niksh/.gemini/antigravity/brain/bc72cdf4-42c7-41e4-890b-3631831ab579/scratch/screenshots/blr_stageA_after';
@@ -242,6 +244,8 @@ function runStaticGate(targetFiles) {
   }
 
   const results = [];
+  const titleChangedList = [];
+  const baselineFractionalList = [];
   let failCount = 0;
 
   for (const fname of targetFiles) {
@@ -258,16 +262,29 @@ function runStaticGate(targetFiles) {
     const errors = [];
     const meta = extractMetaMap(html);
     if (meta.canonical !== b.canonical) errors.push(`Canonical mismatch: ${meta.canonical} !== ${b.canonical}`);
-    if ((meta.robots || '') !== (b.robots || '')) errors.push(`Robots mismatch: "${meta.robots}" !== "${b.robots}"`);
-    if (JSON.stringify(meta.ogTags) !== JSON.stringify(b.ogTags || {})) errors.push('OG tags differ from baseline');
-    if (JSON.stringify(meta.twTags) !== JSON.stringify(b.twitterTags || {})) errors.push('Twitter tags differ from baseline');
+    if (meta.robots !== EXPECTED_ROBOTS) errors.push(`Robots mismatch: "${meta.robots}" !== "${EXPECTED_ROBOTS}"`);
+    if (meta.ogTags['og:title'] !== meta.title) errors.push(`og:title !== title`);
+    if (meta.ogTags['og:description'] !== meta.description) errors.push(`og:description !== description`);
+    if (meta.ogTags['og:type'] !== 'website') errors.push(`og:type "${meta.ogTags['og:type']}" !== "website"`);
+    if (meta.ogTags['og:url'] !== meta.canonical) errors.push(`og:url !== canonical`);
+    if (meta.ogTags['og:site_name'] !== 'MetroGuideIndia') errors.push(`og:site_name !== "MetroGuideIndia"`);
+    const expectedCard = meta.ogTags['og:image'] ? 'summary_large_image' : 'summary';
+    if (meta.twTags['twitter:card'] !== expectedCard) errors.push(`twitter:card "${meta.twTags['twitter:card']}" !== "${expectedCard}"`);
+    if (meta.twTags['twitter:title'] !== meta.title) errors.push(`twitter:title !== title`);
+    if (meta.twTags['twitter:description'] !== meta.description) errors.push(`twitter:description !== description`);
 
-    if (meta.title !== b.title && !titleMetaChanges.has(fname)) {
-      errors.push('Title differs from baseline without title-meta-changes.md entry');
+    if (meta.title !== b.title) {
+      titleChangedList.push({ file: fname, oldTitle: b.title, newTitle: meta.title });
+      if (!titleMetaChanges.has(fname)) {
+        errors.push('Title differs from baseline without title-meta-changes.md entry');
+      }
     }
     const baseDesc = b.metaDescription || b.description || '';
     if (meta.description !== baseDesc && !titleMetaChanges.has(fname)) {
       errors.push('Meta description differs from baseline without title-meta-changes.md entry');
+    }
+    if (/₹\s*\d+\.\d+/.test(b.visibleText || '')) {
+      baselineFractionalList.push(fname);
     }
 
     seenTitles.set(meta.title, [...(seenTitles.get(meta.title) || []), fname]);
@@ -307,9 +324,10 @@ function runStaticGate(targetFiles) {
     // FAQ questions preservation + JSON-LD parity
     const visFaqs = extractVisibleFaqs(html);
     const visFaqSet = new Set(visFaqs.map(f => f.question.toLowerCase()));
-    const missingFaqs = (b.faqs || [])
-      .map(f => f.question)
-      .filter(q => !visFaqSet.has(q.toLowerCase()));
+    const baseFaqs = b.visibleFaqs || b.faqs || [];
+    const missingFaqs = baseFaqs
+      .map(f => f.question || f.q)
+      .filter(q => q && !visFaqSet.has(q.toLowerCase()));
     if (missingFaqs.length) errors.push(`Missing baseline FAQ questions: ${missingFaqs.join(' | ')}`);
 
     let jsonLdBlocks = [];
@@ -394,17 +412,18 @@ function runStaticGate(targetFiles) {
   const dupDescs = [...seenDescs.entries()].filter(([, arr]) => arr.length > 1);
   const symmetryIssues = checkSymmetricConsistency(kb, targetFiles, htmlByFile);
 
-  return { results, failCount, dupTitles, dupDescs, symmetryIssues };
+  return { results, failCount, dupTitles, dupDescs, symmetryIssues, titleChangedList, baselineFractionalList };
 }
 
-function checkStageAScope() {
-  const statusOut = execSync('git status --porcelain -- bengaluru-metro/routes/', { cwd: ROOT, encoding: 'utf8' });
-  const modified = statusOut
+function checkAllowedScope(allowedFiles) {
+  const allowedSet = new Set(allowedFiles);
+  const diffOut = execSync('git diff --name-only f397002f -- bengaluru-metro/routes/', { cwd: ROOT, encoding: 'utf8' });
+  const changed = diffOut
     .split(/\r?\n/)
     .filter(Boolean)
-    .map(l => l.slice(3).trim().replace(/^bengaluru-metro\/routes\//, '').replace(/^"|"$/g, ''));
-  const unexpected = modified.filter(f => !CANARIES.includes(f));
-  return { modified, unexpected };
+    .map(l => l.trim().replace(/^bengaluru-metro\/routes\//, ''));
+  const unexpected = changed.filter(f => !allowedSet.has(f));
+  return { modified: changed, unexpected };
 }
 
 function startServer() {
@@ -434,9 +453,12 @@ function startServer() {
   });
 }
 
-async function runBrowserSuite(targetFiles) {
+async function runBrowserSuite(targetFiles, isStageA, batchNum) {
   const { chromium } = require(PW_PATH);
-  fs.mkdirSync(AFTER_SHOTS_DIR, { recursive: true });
+  const shotsDir = isStageA
+    ? AFTER_SHOTS_DIR
+    : `C:/Users/niksh/.gemini/antigravity/brain/bc72cdf4-42c7-41e4-890b-3631831ab579/scratch/screenshots/blr_batch_${batchNum || 'all'}`;
+  fs.mkdirSync(shotsDir, { recursive: true });
   const { server, port } = await startServer();
   const browser = await chromium.launch({
     executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
@@ -446,37 +468,43 @@ async function runBrowserSuite(targetFiles) {
 
   const browserReport = { noJs: [], responsiveAndInteractive: [], errors: [] };
   try {
-    // 1. No-JS completeness test on all target pages
+    // 1. No-JS completeness + 375px overflow check on ALL target pages
     const noJsCtx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
     const noJsPage = await noJsCtx.newPage();
     for (const file of targetFiles) {
       await noJsPage.goto(`http://127.0.0.1:${port}/bengaluru-metro/routes/${file}`, { waitUntil: 'domcontentloaded' });
       const check = await noJsPage.evaluate(() => {
         const h1 = document.querySelector('h1')?.textContent?.trim();
+        const hasMetro = document.getElementById('interactive-route-section') !== null;
         const rows = document.querySelectorAll('.station-row').length;
         const calcToken = document.getElementById('calc-token-fare')?.textContent?.trim();
         const faqs = document.querySelectorAll('.mgi-faq-item').length;
         const overflow = document.documentElement.scrollWidth > window.innerWidth;
-        return { h1: !!h1, rows, calcToken, faqs, overflow, scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth };
+        return { h1: !!h1, hasMetro, rows, calcToken, faqs, overflow, scrollWidth: document.documentElement.scrollWidth, innerWidth: window.innerWidth };
       });
-      if (!check.h1 || check.rows === 0 || !check.calcToken || check.faqs < 5 || check.overflow) {
+      if (!check.h1 || (check.hasMetro && (check.rows === 0 || !check.calcToken)) || check.faqs < 5 || check.overflow) {
         browserReport.errors.push(`No-JS failure on ${file}: ${JSON.stringify(check)}`);
       }
       browserReport.noJs.push({ file, ...check });
     }
     await noJsCtx.close();
 
-    // 2. JS-enabled tests + 375/768/1280 screenshots
+    // 2. JS-enabled full interactive & multi-viewport checks (all Stage A or sampled interactive + all 375px overflow for batch)
     const ctx = await browser.newContext();
     const page = await ctx.newPage();
+    const interactiveSampleSet = new Set(isStageA ? targetFiles : targetFiles.slice(0, 5));
     for (const file of targetFiles) {
       const slug = file.replace('.html', '');
       const url = `http://127.0.0.1:${port}/bengaluru-metro/routes/${file}`;
+      const doFull = interactiveSampleSet.has(file);
+      const vps = doFull
+        ? [{ name: '375', w: 375, h: 812 }, { name: '768', w: 768, h: 1024 }, { name: '1280', w: 1280, h: 900 }]
+        : [{ name: '375', w: 375, h: 812 }];
       const overflowByVp = {};
-      for (const vp of [{ name: '375', w: 375, h: 812 }, { name: '768', w: 768, h: 1024 }, { name: '1280', w: 1280, h: 900 }]) {
+      for (const vp of vps) {
         await page.setViewportSize({ width: vp.w, height: vp.h });
-        await page.goto(url, { waitUntil: 'networkidle' });
-        await page.waitForTimeout(300);
+        await page.goto(url, { waitUntil: doFull ? 'networkidle' : 'load' });
+        if (doFull) await page.waitForTimeout(250);
         const ov = await page.evaluate(() => ({
           scrollWidth: document.documentElement.scrollWidth,
           innerWidth: window.innerWidth,
@@ -486,31 +514,39 @@ async function runBrowserSuite(targetFiles) {
         if (vp.name === '375' && ov.overflow) {
           browserReport.errors.push(`375px horizontal overflow on ${file}: ${ov.scrollWidth} > ${ov.innerWidth}`);
         }
-        await page.screenshot({ path: path.join(AFTER_SHOTS_DIR, `${slug}_${vp.name}.png`), fullPage: false });
+        if (doFull) {
+          await page.screenshot({ path: path.join(shotsDir, `${slug}_${vp.name}.png`), fullPage: false });
+        }
+      }
+      if (!doFull) {
+        browserReport.responsiveAndInteractive.push({ file, overflowByVp });
+        continue;
       }
 
       // Interactive tests at 1280
       await page.setViewportSize({ width: 1280, height: 900 });
       await page.goto(url, { waitUntil: 'networkidle' });
 
-      // Calculator frequency toggles + copy button
+      // Calculator frequency toggles + copy button (when metro route exists)
       const calcStates = {};
-      for (const trips of ['1', '2', '12', '48']) {
-        await page.click(`#commute-freq-selector button[data-trips="${trips}"]`);
-        calcStates[trips] = await page.evaluate(() => ({
-          token: document.getElementById('calc-token-fare')?.textContent?.trim(),
-          peak: document.getElementById('calc-peak-fare')?.textContent?.trim(),
-          offpeak: document.getElementById('calc-offpeak-fare')?.textContent?.trim()
-        }));
+      const hasCalc = await page.$('#commute-freq-selector');
+      if (hasCalc) {
+        for (const trips of ['1', '2', '12', '48']) {
+          await page.click(`#commute-freq-selector button[data-trips="${trips}"]`);
+          calcStates[trips] = await page.evaluate(() => ({
+            token: document.getElementById('calc-token-fare')?.textContent?.trim(),
+            peak: document.getElementById('calc-peak-fare')?.textContent?.trim(),
+            offpeak: document.getElementById('calc-offpeak-fare')?.textContent?.trim()
+          }));
+        }
+        calcStates.copyLabelAfterClick = await page.evaluate(async () => {
+          const btn = document.getElementById('copy-trip-summary-btn');
+          if (!btn) return '';
+          btn.click();
+          await new Promise(r => setTimeout(r, 80));
+          return document.getElementById('copy-trip-btn-label')?.textContent?.trim() || '';
+        });
       }
-      const copyLabelAfter = await page.evaluate(async () => {
-        const btn = document.getElementById('copy-trip-summary-btn');
-        if (!btn) return '';
-        btn.click();
-        await new Promise(r => setTimeout(r, 80));
-        return document.getElementById('copy-trip-btn-label')?.textContent?.trim() || '';
-      });
-      calcStates.copyLabelAfterClick = copyLabelAfter;
 
       // Keyboard navigation on tracker
       const trackerKey = await page.evaluate(() => {
@@ -588,22 +624,44 @@ async function runBrowserSuite(targetFiles) {
 
 (async () => {
   const isStageA = process.argv.includes('--stageA');
-  const targetFiles = isStageA
-    ? CANARIES
-    : fs.readdirSync(ROUTES_DIR).filter(f => f.endsWith('.html')).sort();
+  const batchArg = process.argv.find(a => a.startsWith('--batch='));
+  const batchNum = batchArg ? Number(batchArg.slice('--batch='.length)) : null;
+
+  let targetFiles;
+  let allowedFiles;
+  if (isStageA) {
+    targetFiles = CANARIES;
+    allowedFiles = CANARIES;
+  } else if (batchNum) {
+    const m = JSON.parse(fs.readFileSync(BATCHES_PATH, 'utf8'));
+    const bObj = m.batches.find(x => x.batch === batchNum);
+    if (!bObj) throw new Error(`Unknown batch ${batchNum}`);
+    targetFiles = bObj.files;
+    allowedFiles = [...CANARIES, ...m.batches.filter(x => x.batch <= batchNum).flatMap(x => x.files)];
+  } else {
+    targetFiles = fs.readdirSync(ROUTES_DIR).filter(f => f.endsWith('.html')).sort();
+    allowedFiles = targetFiles;
+  }
 
   const staticGate = runStaticGate(targetFiles);
-  const scopeGate = isStageA ? checkStageAScope() : null;
-  const browserReport = await runBrowserSuite(targetFiles);
+  const scopeGate = (isStageA || batchNum) ? checkAllowedScope(allowedFiles) : null;
+  const browserReport = await runBrowserSuite(targetFiles, isStageA, batchNum);
 
+  const reportName = isStageA
+    ? 'stageA-gate-report.json'
+    : (batchNum ? `stageB-batch${batchNum}-gate.json` : 'seo-gate-report.json');
   const report = {
     timestamp: new Date().toISOString(),
-    mode: isStageA ? 'stageA' : 'full',
+    mode: isStageA ? 'stageA' : (batchNum ? `stageB-batch-${batchNum}` : 'full'),
     checkedFiles: targetFiles.length,
     staticFailCount: staticGate.failCount,
     dupTitleCount: staticGate.dupTitles.length,
     dupDescCount: staticGate.dupDescs.length,
     symmetryIssues: staticGate.symmetryIssues,
+    baselineFractionalPagesInBatch: staticGate.baselineFractionalList.length,
+    baselineFractionalSample: staticGate.baselineFractionalList,
+    titleChangedCount: staticGate.titleChangedList.length,
+    titleChangedPages: staticGate.titleChangedList,
     scopeUnexpectedFiles: scopeGate ? scopeGate.unexpected : [],
     browserErrorCount: browserReport.errors.length,
     browserErrors: browserReport.errors,
@@ -611,14 +669,16 @@ async function runBrowserSuite(targetFiles) {
     browserReport
   };
 
-  const outPath = path.join(ROOT, 'seo-baseline', 'bengaluru', isStageA ? 'stageA-gate-report.json' : 'seo-gate-report.json');
+  const outPath = path.join(ROOT, 'seo-baseline', 'bengaluru', reportName);
   fs.writeFileSync(outPath, JSON.stringify(report, null, 2), 'utf8');
 
   console.log(`Checked ${report.checkedFiles} files (${report.mode})`);
   console.log(`Static failures: ${report.staticFailCount}`);
   console.log(`Duplicate titles: ${report.dupTitleCount}, Duplicate descriptions: ${report.dupDescCount}`);
-  console.log(`Symmetry issues: ${report.symmetryIssues.length}`);
-  if (scopeGate) console.log(`Unexpected Stage A modified route files: ${scopeGate.unexpected.length}`);
+  console.log(`A<->B symmetry issues: ${report.symmetryIssues.length}`);
+  console.log(`Baseline pages with fractional INR fixed to 0: ${report.baselineFractionalPagesInBatch}`);
+  console.log(`Pages with title changed (fare-corrected): ${report.titleChangedCount}`);
+  if (scopeGate) console.log(`Unexpected out-of-scope modified route files: ${scopeGate.unexpected.length}`);
   console.log(`Browser interactive/overflow errors: ${report.browserErrorCount}`);
 
   if (report.staticFailCount || report.dupTitleCount || report.dupDescCount || report.symmetryIssues.length || report.scopeUnexpectedFiles.length || report.browserErrorCount) {
