@@ -897,7 +897,7 @@ function generatePage(file, logs) {
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SV6378N2ZW"></script>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/css/main.css" fetchpriority="high"/>
-  <link rel="stylesheet" href="/assets/css/delhi-route.css" fetchpriority="high"/>
+  <link rel="stylesheet" href="/assets/css/bengaluru-route.css" fetchpriority="high"/>
   <script type="application/ld+json">
 ${ldJson(breadcrumbLd)}
   </script>
@@ -1038,7 +1038,7 @@ ${ldJson(faqLd)}
     </div>
   </footer>
 
-  <script>window.addEventListener('load',function(){['/js/globalSearchBar.js?v=20260410','/assets/js/delhi-route-tracker.js'].forEach(function(u){var s=document.createElement('script');s.src=u;document.body.appendChild(s);});},{once:true});</script>
+  <script>window.addEventListener('load',function(){['/js/globalSearchBar.js?v=20260410','/assets/js/bengaluru-route-tracker.js'].forEach(function(u){var s=document.createElement('script');s.src=u;document.body.appendChild(s);});},{once:true});</script>
 </body>
 </html>
 `;
