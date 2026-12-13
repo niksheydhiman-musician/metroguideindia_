@@ -1,0 +1,3649 @@
+{
+  "timestamp": "2026-12-13T08:07:42.807Z",
+  "mode": "stageB-batch-3",
+  "checkedFiles": 98,
+  "staticFailCount": 0,
+  "dupTitleCount": 0,
+  "dupDescCount": 0,
+  "symmetryIssues": [],
+  "baselineFractionalPagesInBatch": 90,
+  "baselineFractionalSample": [
+    "kr-market-to-jp-nagar.html",
+    "kr-market-to-lalbagh.html",
+    "kr-market-to-mahalakshmi.html",
+    "kr-market-to-majestic.html",
+    "kr-market-to-nagasandra.html",
+    "kr-market-to-national-college.html",
+    "kr-market-to-rajajinagar.html",
+    "kr-market-to-sampige-road.html",
+    "kr-market-to-sandal-soap.html",
+    "kr-market-to-south-end-circle.html",
+    "kr-market-to-yeshwanthpur.html",
+    "lalbagh-to-banashankari.html",
+    "lalbagh-to-chickpet.html",
+    "lalbagh-to-jayanagar.html",
+    "lalbagh-to-jp-nagar.html",
+    "lalbagh-to-kr-market.html",
+    "lalbagh-to-mahalakshmi.html",
+    "lalbagh-to-majestic.html",
+    "lalbagh-to-nagasandra.html",
+    "lalbagh-to-national-college.html",
+    "lalbagh-to-peenya.html",
+    "lalbagh-to-rajajinagar.html",
+    "lalbagh-to-rv-road.html",
+    "lalbagh-to-sandal-soap.html",
+    "lalbagh-to-south-end-circle.html",
+    "majestic-to-nagasandra.html",
+    "majestic-to-peenya-industry.html",
+    "majestic-to-silk-institute.html",
+    "nagasandra-to-jalahalli.html",
+    "nagasandra-to-jayanagar.html",
+    "nagasandra-to-madavara.html",
+    "nagasandra-to-majestic.html",
+    "nagasandra-to-peenya-industry.html",
+    "nagasandra-to-silk-institute.html",
+    "nagasandra-to-yeshwanthpur.html",
+    "national-college-to-banashankari.html",
+    "national-college-to-chickpet.html",
+    "national-college-to-jayanagar.html",
+    "national-college-to-jp-nagar.html",
+    "national-college-to-kr-market.html",
+    "national-college-to-lalbagh.html",
+    "national-college-to-mahalakshmi.html",
+    "national-college-to-majestic.html",
+    "national-college-to-nagasandra.html",
+    "national-college-to-rajajinagar.html",
+    "national-college-to-sandal-soap.html",
+    "national-college-to-south-end-circle.html",
+    "national-college-to-yeshwanthpur.html",
+    "peenya-to-banashankari.html",
+    "peenya-to-chickpet.html",
+    "peenya-to-dasarahalli.html",
+    "peenya-to-jalahalli.html",
+    "peenya-to-jayanagar.html",
+    "peenya-to-jp-nagar.html",
+    "peenya-to-lalbagh.html",
+    "peenya-to-mahalakshmi.html",
+    "peenya-to-majestic.html",
+    "peenya-to-nagasandra.html",
+    "peenya-to-peenya-industry.html",
+    "peenya-to-rajajinagar.html",
+    "peenya-to-sandal-soap.html",
+    "peenya-to-yeshwanthpur.html",
+    "rv-road-to-silk-institute.html",
+    "sandal-soap-factory-to-banashankari.html",
+    "sandal-soap-factory-to-chickpet.html",
+    "sandal-soap-factory-to-dasarahalli.html",
+    "sandal-soap-factory-to-jalahalli.html",
+    "sandal-soap-factory-to-jp-nagar.html",
+    "sandal-soap-factory-to-kuvempu-road.html",
+    "sandal-soap-factory-to-lalbagh.html",
+    "sandal-soap-factory-to-mahalakshmi.html",
+    "sandal-soap-factory-to-majestic.html",
+    "sandal-soap-factory-to-peenya.html",
+    "sandal-soap-factory-to-rajajinagar.html",
+    "sandal-soap-factory-to-yeshwanthpur.html",
+    "silk-institute-to-banashankari.html",
+    "silk-institute-to-doddakallasandra.html",
+    "silk-institute-to-jayanagar.html",
+    "silk-institute-to-majestic.html",
+    "silk-institute-to-nagasandra.html",
+    "silk-institute-to-yelachenahalli.html",
+    "yeshwanthpur-to-nagasandra.html",
+    "yeshwanthpur-to-peenya-industry.html",
+    "yeshwanthpur-to-rajajinagar.html",
+    "chickpet-to-indiranagar.html",
+    "chickpet-to-mg-road.html",
+    "chickpet-to-whitefield.html",
+    "kr-market-to-indiranagar.html",
+    "kr-market-to-mg-road.html",
+    "kr-market-to-whitefield.html"
+  ],
+  "titleChangedCount": 98,
+  "titleChangedPages": [
+    {
+      "file": "kr-market-to-jp-nagar.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "kr-market-to-lalbagh.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Lalbagh Botanical Garden Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Lalbagh Botanical Garden Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "kr-market-to-mahalakshmi.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Mahalakshmi Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Mahalakshmi Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "kr-market-to-majestic.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "kr-market-to-nagasandra.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Nagasandra Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "kr-market-to-national-college.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to National College Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to National College Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "kr-market-to-peenya.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Peenya Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Peenya Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kr-market-to-rajajinagar.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Rajajinagar Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Rajajinagar Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "kr-market-to-sampige-road.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Mantri Square Sampige Road Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Mantri Square Sampige Road Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "kr-market-to-sandal-soap.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Sandal Soap Factory Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Sandal Soap Factory Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "kr-market-to-south-end-circle.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to South End Circle Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to South End Circle Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "kr-market-to-yeshwanthpur.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Yeshwanthpur Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "lalbagh-to-banashankari.html",
+      "oldTitle": "Lalbagh Botanical Garden to Banashankari Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Banashankari Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "lalbagh-to-chickpet.html",
+      "oldTitle": "Lalbagh Botanical Garden to Chickpete Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Chickpete Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "lalbagh-to-jayanagar.html",
+      "oldTitle": "Lalbagh Botanical Garden to Jayanagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Jayanagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "lalbagh-to-jp-nagar.html",
+      "oldTitle": "Lalbagh Botanical Garden to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "lalbagh-to-kr-market.html",
+      "oldTitle": "Lalbagh Botanical Garden to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "lalbagh-to-mahalakshmi.html",
+      "oldTitle": "Lalbagh Botanical Garden to Mahalakshmi Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Mahalakshmi Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "lalbagh-to-majestic.html",
+      "oldTitle": "Lalbagh Botanical Garden to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "lalbagh-to-nagasandra.html",
+      "oldTitle": "Lalbagh Botanical Garden to Nagasandra Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "lalbagh-to-national-college.html",
+      "oldTitle": "Lalbagh Botanical Garden to National College Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to National College Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "lalbagh-to-peenya.html",
+      "oldTitle": "Lalbagh Botanical Garden to Peenya Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Peenya Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "lalbagh-to-rajajinagar.html",
+      "oldTitle": "Lalbagh Botanical Garden to Rajajinagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Rajajinagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "lalbagh-to-rv-road.html",
+      "oldTitle": "Lalbagh Botanical Garden to Rashtreeya Vidyalaya Road (RV Road) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Rashtreeya Vidyalaya Road (RV Road) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "lalbagh-to-sandal-soap.html",
+      "oldTitle": "Lalbagh Botanical Garden to Sandal Soap Factory Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Sandal Soap Factory Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "lalbagh-to-south-end-circle.html",
+      "oldTitle": "Lalbagh Botanical Garden to South End Circle Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to South End Circle Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "lalbagh-to-yeshwanthpur.html",
+      "oldTitle": "Lalbagh Botanical Garden to Yeshwanthpur Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "majestic-to-nagasandra.html",
+      "oldTitle": "Nadaprabhu Kempegowda Station, Majestic to Nagasandra Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Nadaprabhu Kempegowda Station, Majestic to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "majestic-to-peenya-industry.html",
+      "oldTitle": "Nadaprabhu Kempegowda Station, Majestic to Peenya Industry Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Nadaprabhu Kempegowda Station, Majestic to Peenya Industry Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "majestic-to-silk-institute.html",
+      "oldTitle": "Nadaprabhu Kempegowda Station, Majestic to Silk Institute Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Nadaprabhu Kempegowda Station, Majestic to Silk Institute Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "nagasandra-to-banashankari.html",
+      "oldTitle": "Nagasandra to Banashankari Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Nagasandra to Banashankari Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "nagasandra-to-jalahalli.html",
+      "oldTitle": "Nagasandra to Jalahalli Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Nagasandra to Jalahalli Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "nagasandra-to-jayanagar.html",
+      "oldTitle": "Nagasandra to Jayanagar Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Nagasandra to Jayanagar Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "nagasandra-to-madavara.html",
+      "oldTitle": "Nagasandra to Madavara (BIEC) Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Nagasandra to Madavara (BIEC) Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "nagasandra-to-majestic.html",
+      "oldTitle": "Nagasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Nagasandra to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "nagasandra-to-peenya-industry.html",
+      "oldTitle": "Nagasandra to Peenya Industry Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Nagasandra to Peenya Industry Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "nagasandra-to-silk-institute.html",
+      "oldTitle": "Nagasandra to Silk Institute Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Nagasandra to Silk Institute Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "nagasandra-to-yeshwanthpur.html",
+      "oldTitle": "Nagasandra to Yeshwanthpur Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Nagasandra to Yeshwanthpur Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "national-college-to-banashankari.html",
+      "oldTitle": "National College to Banashankari Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "National College to Banashankari Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "national-college-to-chickpet.html",
+      "oldTitle": "National College to Chickpete Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "National College to Chickpete Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "national-college-to-jayanagar.html",
+      "oldTitle": "National College to Jayanagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "National College to Jayanagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "national-college-to-jp-nagar.html",
+      "oldTitle": "National College to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "National College to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "national-college-to-kr-market.html",
+      "oldTitle": "National College to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "National College to Krishna Rajendra Market (KR Market) Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "national-college-to-lalbagh.html",
+      "oldTitle": "National College to Lalbagh Botanical Garden Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "National College to Lalbagh Botanical Garden Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "national-college-to-mahalakshmi.html",
+      "oldTitle": "National College to Mahalakshmi Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "National College to Mahalakshmi Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "national-college-to-majestic.html",
+      "oldTitle": "National College to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "National College to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "national-college-to-nagasandra.html",
+      "oldTitle": "National College to Nagasandra Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "National College to Nagasandra Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "national-college-to-peenya.html",
+      "oldTitle": "National College to Peenya Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "National College to Peenya Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "national-college-to-rajajinagar.html",
+      "oldTitle": "National College to Rajajinagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "National College to Rajajinagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "national-college-to-sandal-soap.html",
+      "oldTitle": "National College to Sandal Soap Factory Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "National College to Sandal Soap Factory Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "national-college-to-south-end-circle.html",
+      "oldTitle": "National College to South End Circle Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "National College to South End Circle Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "national-college-to-yeshwanthpur.html",
+      "oldTitle": "National College to Yeshwanthpur Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "National College to Yeshwanthpur Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "peenya-to-banashankari.html",
+      "oldTitle": "Peenya to Banashankari Metro: Route, Fare (₹50) & Timings",
+      "newTitle": "Peenya to Banashankari Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "peenya-to-chickpet.html",
+      "oldTitle": "Peenya to Chickpete Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Peenya to Chickpete Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "peenya-to-dasarahalli.html",
+      "oldTitle": "Peenya to Dasarahalli Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Peenya to Dasarahalli Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "peenya-to-jalahalli.html",
+      "oldTitle": "Peenya to Jalahalli Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Peenya to Jalahalli Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "peenya-to-jayanagar.html",
+      "oldTitle": "Peenya to Jayanagar Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Peenya to Jayanagar Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "peenya-to-jp-nagar.html",
+      "oldTitle": "Peenya to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹55) & Timings",
+      "newTitle": "Peenya to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹80) & Timings"
+    },
+    {
+      "file": "peenya-to-lalbagh.html",
+      "oldTitle": "Peenya to Lalbagh Botanical Garden Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Peenya to Lalbagh Botanical Garden Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "peenya-to-mahalakshmi.html",
+      "oldTitle": "Peenya to Mahalakshmi Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Peenya to Mahalakshmi Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "peenya-to-majestic.html",
+      "oldTitle": "Peenya to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Peenya to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "peenya-to-nagasandra.html",
+      "oldTitle": "Peenya to Nagasandra Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Peenya to Nagasandra Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "peenya-to-peenya-industry.html",
+      "oldTitle": "Peenya to Peenya Industry Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Peenya to Peenya Industry Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "peenya-to-rajajinagar.html",
+      "oldTitle": "Peenya to Rajajinagar Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Peenya to Rajajinagar Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "peenya-to-sandal-soap.html",
+      "oldTitle": "Peenya to Sandal Soap Factory Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Peenya to Sandal Soap Factory Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "peenya-to-yeshwanthpur.html",
+      "oldTitle": "Peenya to Yeshwanthpur Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Peenya to Yeshwanthpur Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "rv-road-to-silk-institute.html",
+      "oldTitle": "Rashtreeya Vidyalaya Road (RV Road) to Silk Institute Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Rashtreeya Vidyalaya Road (RV Road) to Silk Institute Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-banashankari.html",
+      "oldTitle": "Sandal Soap Factory to Banashankari Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Sandal Soap Factory to Banashankari Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-chickpet.html",
+      "oldTitle": "Sandal Soap Factory to Chickpete Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Sandal Soap Factory to Chickpete Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-dasarahalli.html",
+      "oldTitle": "Sandal Soap Factory to Dasarahalli Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Sandal Soap Factory to Dasarahalli Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-jalahalli.html",
+      "oldTitle": "Sandal Soap Factory to Jalahalli Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Sandal Soap Factory to Jalahalli Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-jayanagar.html",
+      "oldTitle": "Sandal Soap Factory to Jayanagar Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Sandal Soap Factory to Jayanagar Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-jp-nagar.html",
+      "oldTitle": "Sandal Soap Factory to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Sandal Soap Factory to Jaya Prakash Nagar (JP Nagar) Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-kuvempu-road.html",
+      "oldTitle": "Sandal Soap Factory to Mahakavi Kuvempu Road Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Sandal Soap Factory to Mahakavi Kuvempu Road Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-lalbagh.html",
+      "oldTitle": "Sandal Soap Factory to Lalbagh Botanical Garden Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Sandal Soap Factory to Lalbagh Botanical Garden Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-mahalakshmi.html",
+      "oldTitle": "Sandal Soap Factory to Mahalakshmi Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Sandal Soap Factory to Mahalakshmi Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-majestic.html",
+      "oldTitle": "Sandal Soap Factory to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Sandal Soap Factory to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-peenya.html",
+      "oldTitle": "Sandal Soap Factory to Peenya Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Sandal Soap Factory to Peenya Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-rajajinagar.html",
+      "oldTitle": "Sandal Soap Factory to Rajajinagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Sandal Soap Factory to Rajajinagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "sandal-soap-factory-to-yeshwanthpur.html",
+      "oldTitle": "Sandal Soap Factory to Yeshwanthpur Metro: Route, Fare (₹11) & Timings",
+      "newTitle": "Sandal Soap Factory to Yeshwanthpur Metro: Route, Fare (₹10) & Timings"
+    },
+    {
+      "file": "silk-institute-to-banashankari.html",
+      "oldTitle": "Silk Institute to Banashankari Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Silk Institute to Banashankari Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "silk-institute-to-doddakallasandra.html",
+      "oldTitle": "Silk Institute to Doddakallasandra Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Silk Institute to Doddakallasandra Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "silk-institute-to-jayanagar.html",
+      "oldTitle": "Silk Institute to Jayanagar Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Silk Institute to Jayanagar Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "silk-institute-to-majestic.html",
+      "oldTitle": "Silk Institute to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹45) & Timings",
+      "newTitle": "Silk Institute to Nadaprabhu Kempegowda Station, Majestic Metro: Route, Fare (₹70) & Timings"
+    },
+    {
+      "file": "silk-institute-to-nagasandra.html",
+      "oldTitle": "Silk Institute to Nagasandra Metro: Route, Fare (₹70) & Timings",
+      "newTitle": "Silk Institute to Nagasandra Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "silk-institute-to-yelachenahalli.html",
+      "oldTitle": "Silk Institute to Yelachenahalli Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Silk Institute to Yelachenahalli Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "silk-institute-to-yeshwanthpur.html",
+      "oldTitle": "Silk Institute to Yeshwanthpur Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Silk Institute to Yeshwanthpur Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "yeshwanthpur-to-nagasandra.html",
+      "oldTitle": "Yeshwanthpur to Nagasandra Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Yeshwanthpur to Nagasandra Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "yeshwanthpur-to-peenya-industry.html",
+      "oldTitle": "Yeshwanthpur to Peenya Industry Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Yeshwanthpur to Peenya Industry Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "yeshwanthpur-to-rajajinagar.html",
+      "oldTitle": "Yeshwanthpur to Rajajinagar Metro: Route, Fare (₹21) & Timings",
+      "newTitle": "Yeshwanthpur to Rajajinagar Metro: Route, Fare (₹20) & Timings"
+    },
+    {
+      "file": "yeshwanthpur-to-silk-institute.html",
+      "oldTitle": "Yeshwanthpur to Silk Institute Metro: Route, Fare (₹60) & Timings",
+      "newTitle": "Yeshwanthpur to Silk Institute Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "chickpet-to-indiranagar.html",
+      "oldTitle": "Chickpete to Indiranagar Metro: Route, Fare (₹53) & Timings",
+      "newTitle": "Chickpete to Indiranagar Metro: Route, Fare (₹50) & Timings"
+    },
+    {
+      "file": "chickpet-to-mg-road.html",
+      "oldTitle": "Chickpete to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹32) & Timings",
+      "newTitle": "Chickpete to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹30) & Timings"
+    },
+    {
+      "file": "chickpet-to-whitefield.html",
+      "oldTitle": "Chickpete to Whitefield (Kadugodi) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Chickpete to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "kr-market-to-indiranagar.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Indiranagar Metro: Route, Fare (₹35) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Indiranagar Metro: Route, Fare (₹60) & Timings"
+    },
+    {
+      "file": "kr-market-to-mg-road.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹42) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Mahatma Gandhi Road (MG Road) Metro: Route, Fare (₹40) & Timings"
+    },
+    {
+      "file": "kr-market-to-whitefield.html",
+      "oldTitle": "Krishna Rajendra Market (KR Market) to Whitefield (Kadugodi) Metro: Route, Fare (₹65) & Timings",
+      "newTitle": "Krishna Rajendra Market (KR Market) to Whitefield (Kadugodi) Metro: Route, Fare (₹90) & Timings"
+    },
+    {
+      "file": "lalbagh-to-indiranagar.html",
+      "oldTitle": "Lalbagh Botanical Garden to Indiranagar Metro: Route, Fare (₹40) & Timings",
+      "newTitle": "Lalbagh Botanical Garden to Indiranagar Metro: Route, Fare (₹60) & Timings"
+    }
+  ],
+  "scopeUnexpectedFiles": [],
+  "browserErrorCount": 0,
+  "browserErrors": [],
+  "staticResults": [
+    {
+      "file": "kr-market-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.38,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 27,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-national-college.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-peenya.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-sampige-road.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-sandal-soap.html",
+      "pass": true,
+      "coveragePct": 99.01,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-south-end-circle.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-chickpet.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-kr-market.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 29,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-national-college.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-peenya.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 98.95,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-rv-road.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-sandal-soap.html",
+      "pass": true,
+      "coveragePct": 99.01,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-south-end-circle.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 98.98,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "majestic-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.22,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "majestic-to-peenya-industry.html",
+      "pass": true,
+      "coveragePct": 99,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "majestic-to-silk-institute.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.24,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-jalahalli.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 30,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-madavara.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.24,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-peenya-industry.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-silk-institute.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "nagasandra-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-chickpet.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.36,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-kr-market.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 98.95,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.35,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.21,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-peenya.html",
+      "pass": true,
+      "coveragePct": 99.21,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-sandal-soap.html",
+      "pass": true,
+      "coveragePct": 98.99,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-south-end-circle.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "national-college-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 98.96,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.24,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-chickpet.html",
+      "pass": true,
+      "coveragePct": 98.92,
+      "internalLinkCount": 23,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-dasarahalli.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-jalahalli.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 26,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99.23,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-majestic.html",
+      "pass": true,
+      "coveragePct": 98.98,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-peenya-industry.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-sandal-soap.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "peenya-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "rv-road-to-silk-institute.html",
+      "pass": true,
+      "coveragePct": 98.97,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.25,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-chickpet.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-dasarahalli.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-jalahalli.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 99.24,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-jp-nagar.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-kuvempu-road.html",
+      "pass": true,
+      "coveragePct": 99.34,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-lalbagh.html",
+      "pass": true,
+      "coveragePct": 99,
+      "internalLinkCount": 24,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-mahalakshmi.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-peenya.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "sandal-soap-factory-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 16,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-banashankari.html",
+      "pass": true,
+      "coveragePct": 99.33,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-doddakallasandra.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-jayanagar.html",
+      "pass": true,
+      "coveragePct": 98.94,
+      "internalLinkCount": 22,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-majestic.html",
+      "pass": true,
+      "coveragePct": 99.28,
+      "internalLinkCount": 25,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 36,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-yelachenahalli.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "silk-institute-to-yeshwanthpur.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "yeshwanthpur-to-nagasandra.html",
+      "pass": true,
+      "coveragePct": 99.29,
+      "internalLinkCount": 20,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "yeshwanthpur-to-peenya-industry.html",
+      "pass": true,
+      "coveragePct": 99.32,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "yeshwanthpur-to-rajajinagar.html",
+      "pass": true,
+      "coveragePct": 99.3,
+      "internalLinkCount": 18,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "yeshwanthpur-to-silk-institute.html",
+      "pass": true,
+      "coveragePct": 99.27,
+      "internalLinkCount": 31,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.37,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.39,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "chickpet-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.31,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 19,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-mg-road.html",
+      "pass": true,
+      "coveragePct": 99.42,
+      "internalLinkCount": 17,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "kr-market-to-whitefield.html",
+      "pass": true,
+      "coveragePct": 99.45,
+      "internalLinkCount": 28,
+      "baselineLinkCount": 10,
+      "errors": []
+    },
+    {
+      "file": "lalbagh-to-indiranagar.html",
+      "pass": true,
+      "coveragePct": 99.4,
+      "internalLinkCount": 21,
+      "baselineLinkCount": 10,
+      "errors": []
+    }
+  ],
+  "browserReport": {
+    "noJs": [
+      {
+        "file": "kr-market-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-national-college.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-peenya.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-sampige-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-sandal-soap.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-south-end-circle.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-chickpet.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-kr-market.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-national-college.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-peenya.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-rv-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-sandal-soap.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-south-end-circle.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "majestic-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "majestic-to-peenya-industry.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "majestic-to-silk-institute.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 22,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-jalahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 20,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-madavara.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-peenya-industry.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-silk-institute.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 29,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "nagasandra-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-chickpet.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-kr-market.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 17,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-peenya.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-sandal-soap.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-south-end-circle.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "national-college-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 18,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-chickpet.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-dasarahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-jalahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 19,
+        "calcToken": "₹80",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 14,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 5,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-peenya-industry.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-sandal-soap.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "peenya-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "rv-road-to-silk-institute.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 15,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-chickpet.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-dasarahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-jalahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 13,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-jp-nagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-kuvempu-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-lalbagh.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 11,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-mahalakshmi.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-peenya.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 3,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "sandal-soap-factory-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 2,
+        "calcToken": "₹10",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-banashankari.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 8,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-doddakallasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-jayanagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-majestic.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 16,
+        "calcToken": "₹70",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 29,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-yelachenahalli.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "silk-institute-to-yeshwanthpur.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 23,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "yeshwanthpur-to-nagasandra.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "yeshwanthpur-to-peenya-industry.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "yeshwanthpur-to-rajajinagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 4,
+        "calcToken": "₹20",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "yeshwanthpur-to-silk-institute.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 23,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 9,
+        "calcToken": "₹50",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 6,
+        "calcToken": "₹30",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "chickpet-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 24,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 10,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-mg-road.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 7,
+        "calcToken": "₹40",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "kr-market-to-whitefield.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 25,
+        "calcToken": "₹90",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      },
+      {
+        "file": "lalbagh-to-indiranagar.html",
+        "h1": true,
+        "hasMetro": true,
+        "rows": 12,
+        "calcToken": "₹60",
+        "faqs": 5,
+        "overflow": false,
+        "scrollWidth": 375,
+        "innerWidth": 375
+      }
+    ],
+    "responsiveAndInteractive": [
+      {
+        "file": "kr-market-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹50",
+            "peak": "₹48",
+            "offpeak": "₹45"
+          },
+          "2": {
+            "token": "₹100",
+            "peak": "₹96",
+            "offpeak": "₹90"
+          },
+          "12": {
+            "token": "₹600",
+            "peak": "₹576",
+            "offpeak": "₹540"
+          },
+          "48": {
+            "token": "₹2,400",
+            "peak": "₹2,304",
+            "offpeak": "₹2,160"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "kr-market-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹20",
+            "peak": "₹19",
+            "offpeak": "₹18"
+          },
+          "2": {
+            "token": "₹40",
+            "peak": "₹38",
+            "offpeak": "₹36"
+          },
+          "12": {
+            "token": "₹240",
+            "peak": "₹228",
+            "offpeak": "₹216"
+          },
+          "48": {
+            "token": "₹960",
+            "peak": "₹912",
+            "offpeak": "₹864"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "kr-market-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹40",
+            "peak": "₹38",
+            "offpeak": "₹36"
+          },
+          "2": {
+            "token": "₹80",
+            "peak": "₹76",
+            "offpeak": "₹72"
+          },
+          "12": {
+            "token": "₹480",
+            "peak": "₹456",
+            "offpeak": "₹432"
+          },
+          "48": {
+            "token": "₹1,920",
+            "peak": "₹1,824",
+            "offpeak": "₹1,728"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "kr-market-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹20",
+            "peak": "₹19",
+            "offpeak": "₹18"
+          },
+          "2": {
+            "token": "₹40",
+            "peak": "₹38",
+            "offpeak": "₹36"
+          },
+          "12": {
+            "token": "₹240",
+            "peak": "₹228",
+            "offpeak": "₹216"
+          },
+          "48": {
+            "token": "₹960",
+            "peak": "₹912",
+            "offpeak": "₹864"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "kr-market-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          },
+          "768": {
+            "scrollWidth": 768,
+            "innerWidth": 768,
+            "overflow": false
+          },
+          "1280": {
+            "scrollWidth": 1280,
+            "innerWidth": 1280,
+            "overflow": false
+          }
+        },
+        "calcStates": {
+          "1": {
+            "token": "₹70",
+            "peak": "₹67",
+            "offpeak": "₹63"
+          },
+          "2": {
+            "token": "₹140",
+            "peak": "₹134",
+            "offpeak": "₹126"
+          },
+          "12": {
+            "token": "₹840",
+            "peak": "₹804",
+            "offpeak": "₹756"
+          },
+          "48": {
+            "token": "₹3,360",
+            "peak": "₹3,216",
+            "offpeak": "₹3,024"
+          },
+          "copyLabelAfterClick": "Copied Summary!"
+        },
+        "trackerKey": {
+          "hasRow": true,
+          "afterArrowDown": ""
+        },
+        "collapseState": null,
+        "interchangeTheme": null,
+        "plannerCheck": null
+      },
+      {
+        "file": "kr-market-to-national-college.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-peenya.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-sampige-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-sandal-soap.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-south-end-circle.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-chickpet.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-kr-market.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-national-college.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-peenya.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-rv-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-sandal-soap.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-south-end-circle.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "majestic-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "majestic-to-peenya-industry.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "majestic-to-silk-institute.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-jalahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-madavara.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-peenya-industry.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-silk-institute.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "nagasandra-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-chickpet.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-kr-market.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-peenya.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-sandal-soap.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-south-end-circle.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "national-college-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-chickpet.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-dasarahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-jalahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-peenya-industry.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-sandal-soap.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "peenya-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "rv-road-to-silk-institute.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-chickpet.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-dasarahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-jalahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-jp-nagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-kuvempu-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-lalbagh.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-mahalakshmi.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-peenya.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "sandal-soap-factory-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-banashankari.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-doddakallasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-jayanagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-majestic.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-yelachenahalli.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "silk-institute-to-yeshwanthpur.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "yeshwanthpur-to-nagasandra.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "yeshwanthpur-to-peenya-industry.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "yeshwanthpur-to-rajajinagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "yeshwanthpur-to-silk-institute.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "chickpet-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-mg-road.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "kr-market-to-whitefield.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      },
+      {
+        "file": "lalbagh-to-indiranagar.html",
+        "overflowByVp": {
+          "375": {
+            "scrollWidth": 375,
+            "innerWidth": 375,
+            "overflow": false
+          }
+        }
+      }
+    ],
+    "errors": []
+  }
+}
