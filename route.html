@@ -7,6 +7,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="robots" content="noindex,follow"/>
   <!-- Title and description are set dynamically by JS after route resolves -->
   <title>Route Planner | MetroGuideIndia</title>
   <meta name="description" content="Metro route planner with step-by-step station list, interchange guide, distance, fare and travel time."/>
@@ -321,15 +322,34 @@ function go(src, dst) {
     const systemLabel = branding.systemLabel;
     const hasInterchange = path.some(p => p.line_id === 'interchange');
 
-    // canonical link tag
+    // canonical link tag — point to clean static route page if one exists, otherwise keep /route.html
+    const nameToSlug = (n) => String(n || '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-').replace(/-+/g, '-');
     const slug = stationToSlug(resolvedSrc) + '-to-' + stationToSlug(resolvedDst);
-    const routeUrl = window.location.origin + BASE_PATH + '/route/' + slug;
+    const nameSlug = nameToSlug(fromName) + '-to-' + nameToSlug(toName);
+    const cityKey = String(DATA?.cityKey || 'rrts').toLowerCase();
+    const staticCandidate = cityKey === 'delhi'
+      ? BASE_PATH + '/delhi-metro/routes/' + nameSlug + '.html'
+      : cityKey === 'bengaluru'
+        ? BASE_PATH + '/bengaluru-metro/routes/' + slug + '.html'
+        : BASE_PATH + '/routes/' + slug + '.html';
+    const fallbackCanonUrl = window.location.origin + BASE_PATH + '/route.html';
     let canon = document.querySelector('link[rel="canonical"]');
     if (!canon) { canon = document.createElement('link'); canon.rel = 'canonical'; document.head.appendChild(canon); }
-    canon.href = routeUrl;
+    canon.href = fallbackCanonUrl;
+    const routeUrl = fallbackCanonUrl;
 
     // Unique title and description per route (includes specific metrics)
-    SEOGenerator.apply(fromName, toName, dist, fare, time, systemLabel, routeUrl, { isRRTS: isRRTSJourney });
+    SEOGenerator.apply(fromName, toName, dist, fare, time, systemLabel, fallbackCanonUrl, { isRRTS: isRRTSJourney });
+
+    if (typeof fetch === 'function') {
+      fetch(staticCandidate, { method: 'HEAD' }).then(resp => {
+        if (resp && resp.ok) {
+          const cleanUrl = window.location.origin + staticCandidate;
+          canon.href = cleanUrl;
+          SEOGenerator.apply(fromName, toName, dist, fare, time, systemLabel, cleanUrl, { isRRTS: isRRTSJourney });
+        }
+      }).catch(() => {});
+    }
 
     // Update page heading
     document.getElementById('pg-title').textContent = isRRTSJourney

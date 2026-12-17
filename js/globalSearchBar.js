@@ -177,7 +177,17 @@
       dstSearch.value = srcName;
     });
 
-    function submitRoute() {
+    function nameToSlug(name) {
+      return String(name || '')
+        .toLowerCase()
+        .replace(/&/g, 'and')
+        .replace(/[^a-z0-9\s-]/g, '')
+        .trim()
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-');
+    }
+
+    async function submitRoute() {
       const fromId = srcHidden.value;
       const toId = dstHidden.value;
 
@@ -193,6 +203,23 @@
       const payloadCity = String((payload && payload.cityKey) || '').toLowerCase();
       const city = payloadCity || detectCityKey() || 'rrts';
       const slug = stationToSlug(fromId) + '-to-' + stationToSlug(toId);
+      const nameSlug = nameToSlug(srcSearch.value) + '-to-' + nameToSlug(dstSearch.value);
+      const staticCandidates = city === 'delhi'
+        ? ['/delhi-metro/routes/' + nameSlug + '.html', '/delhi-metro/routes/' + slug + '.html']
+        : city === 'bengaluru'
+          ? ['/bengaluru-metro/routes/' + slug + '.html', '/bengaluru-metro/routes/' + nameSlug + '.html']
+          : ['/routes/' + slug + '.html', '/routes/' + nameSlug + '.html'];
+
+      for (let i = 0; i < staticCandidates.length; i++) {
+        try {
+          const resp = await fetch(staticCandidates[i], { method: 'HEAD' });
+          if (resp && resp.ok) {
+            window.location.assign(staticCandidates[i]);
+            return;
+          }
+        } catch (e) {}
+      }
+
       const target = '/route.html?city=' + encodeURIComponent(city) +
         (city === 'bengaluru' ? '' : '&r=' + encodeURIComponent(slug)) +
         '&from=' + encodeURIComponent(fromId) + '&to=' + encodeURIComponent(toId);

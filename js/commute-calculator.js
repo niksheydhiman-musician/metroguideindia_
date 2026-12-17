@@ -5,23 +5,62 @@
   'use strict';
 
   var STATIONS = [
-    ['sarai-kale-khan', 'Sarai Kale Khan', 0],
-    ['new-ashok-nagar', 'New Ashok Nagar', 4],
-    ['anand-vihar', 'Anand Vihar', 8],
-    ['sahibabad', 'Sahibabad', 17],
-    ['ghaziabad', 'Ghaziabad', 20],
-    ['guldhar', 'Guldhar', 28],
-    ['duhai', 'Duhai', 32],
-    ['murad-nagar', 'Murad Nagar', 40],
-    ['modi-nagar-south', 'Modi Nagar South', 47],
-    ['modi-nagar-north', 'Modi Nagar North', 51],
-    ['meerut-south', 'Meerut South', 60],
-    ['shatabdi-nagar', 'Shatabdi Nagar', 65],
-    ['begumpul', 'Begumpul', 72],
-    ['modipuram', 'Modipuram', 82]
+    ['sarai-kale-khan', 'Sarai Kale Khan', 0, 'rrts'],
+    ['new-ashok-nagar', 'New Ashok Nagar', 5.3, 'rrts'],
+    ['anand-vihar', 'Anand Vihar', 12.4, 'rrts'],
+    ['sahibabad', 'Sahibabad', 18.5, 'rrts'],
+    ['ghaziabad', 'Ghaziabad', 23.6, 'rrts'],
+    ['guldhar', 'Guldhar', 27.9, 'rrts'],
+    ['duhai', 'Duhai', 31.9, 'rrts'],
+    ['murad-nagar', 'Murad Nagar', 35.9, 'rrts'],
+    ['modi-nagar-south', 'Modi Nagar South', 42.8, 'rrts'],
+    ['modi-nagar-north', 'Modi Nagar North', 46.8, 'rrts'],
+    ['meerut-south', 'Meerut South', 55.1, 'both'],
+    ['partapur', 'Partapur', 57.7, 'meerut'],
+    ['rithani', 'Rithani', 59.2, 'meerut'],
+    ['shatabdi-nagar', 'Shatabdi Nagar', 61.3, 'both'],
+    ['brahmpuri', 'Brahampuri', 63.1, 'meerut'],
+    ['meerut-central', 'Meerut Central', 64.5, 'meerut'],
+    ['bhaisali', 'Bhaisali Bus Adda', 66.6, 'meerut'],
+    ['begumpul', 'Begumpul', 67.8, 'both'],
+    ['mes-colony', 'MES Colony', 69.9, 'meerut'],
+    ['daurli', 'Daurli', 72.7, 'meerut'],
+    ['meerut-north', 'Meerut North', 74.1, 'meerut'],
+    ['modipuram', 'Modipuram', 78.9, 'both']
   ];
+  var SLUG_ALIASES = {
+    'brahampuri': 'brahmpuri',
+    'bhaisali-bus-adda': 'bhaisali',
+    'muradnagar': 'murad-nagar',
+    'modinagar-south': 'modi-nagar-south',
+    'modinagar-north': 'modi-nagar-north'
+  };
+  var RRTS_ORDER = [
+    'sarai-kale-khan', 'new-ashok-nagar', 'anand-vihar', 'sahibabad', 'ghaziabad',
+    'guldhar', 'duhai', 'murad-nagar', 'modi-nagar-south', 'modi-nagar-north',
+    'meerut-south', 'shatabdi-nagar', 'begumpul', 'modipuram'
+  ];
+  // Official NCRTC RRTS standard coach fares (upper triangle matching RRTS_ORDER)
+  var RRTS_MATRIX = [
+    [0, 30, 50, 60, 80, 90, 100, 120, 140, 140, 160, 180, 200, 210],
+    [30, 0, 30, 50, 60, 70, 80, 100, 120, 130, 150, 160, 180, 200],
+    [50, 30, 0, 30, 40, 50, 60, 80, 100, 100, 130, 140, 160, 180],
+    [60, 50, 30, 0, 30, 30, 40, 60, 80, 90, 110, 130, 140, 160],
+    [80, 60, 40, 30, 0, 20, 30, 40, 60, 80, 90, 110, 120, 140],
+    [90, 70, 50, 30, 20, 0, 20, 30, 50, 60, 80, 100, 120, 130],
+    [100, 80, 60, 40, 30, 20, 0, 20, 40, 50, 70, 90, 100, 120],
+    [120, 100, 80, 60, 40, 30, 20, 0, 20, 30, 60, 70, 90, 110],
+    [140, 120, 100, 80, 60, 50, 40, 20, 0, 20, 40, 60, 70, 90],
+    [140, 130, 100, 90, 80, 60, 50, 30, 20, 0, 30, 50, 60, 80],
+    [160, 150, 130, 110, 90, 80, 70, 60, 40, 30, 0, 20, 40, 60],
+    [180, 160, 140, 130, 110, 100, 90, 70, 60, 50, 20, 0, 20, 30],
+    [200, 180, 160, 140, 120, 120, 100, 90, 70, 60, 40, 20, 0, 20],
+    [210, 200, 180, 160, 140, 130, 120, 110, 90, 80, 60, 30, 20, 0]
+  ];
+  var MEERUT_IDX_START = 10; // 'meerut-south' in STATIONS
+  var RRTS_IX_STATIONS = [10, 13, 17, 21]; // meerut-south, shatabdi-nagar, begumpul, modipuram
   var DELHI = ['sarai-kale-khan', 'new-ashok-nagar', 'anand-vihar'];
-  var FULL_FARE_KM = 82, FULL_FARE = 213, PREMIUM = 1.2, NCMC_DISC = 0.10;
+  var PREMIUM = 1.2, NCMC_DISC = 0.10;
   var PASS = { two: 600, four: 2000, cycle: 0 };
 
   // Per-duration daily parking (₹): [free, <=6h, 6-12h, 12-16h, full day]
@@ -49,15 +88,22 @@
 
   function idx(slug) {
     slug = (slug || '').toLowerCase().trim();
+    if (SLUG_ALIASES[slug]) slug = SLUG_ALIASES[slug];
     for (var i = 0; i < STATIONS.length; i++) if (STATIONS[i][0] === slug) return i;
     return -1;
   }
-  var from = idx(root.getAttribute('data-from'));
+  var fromAttr = (root.getAttribute('data-from') || '').trim();
   var toAttr = (root.getAttribute('data-to') || '').trim();
+  var from = idx(fromAttr);
   var to = idx(toAttr);
   if (from < 0) from = to >= 0 && to !== 0 ? 0 : 0;
-  if (to < 0) to = from === idx('modipuram') ? idx('sarai-kale-khan') : idx('modipuram');
+  if (to < 0) to = from === STATIONS.length - 1 ? 0 : STATIONS.length - 1;
   if (to === from) to = from === STATIONS.length - 1 ? 0 : STATIONS.length - 1;
+
+  var pageKm = parseFloat(root.getAttribute('data-km'));
+  var pageFare = parseFloat(root.getAttribute('data-fare'));
+  var pageTime = parseFloat(root.getAttribute('data-time'));
+  var initFrom = from, initTo = to;
 
   var state = { from: from, to: to, coach: 'std', pay: 'single', park: 'none', dur: '12', freq: '22' };
 
@@ -101,16 +147,63 @@
     }).join('') + '</select>';
   }
 
+  function rrtsBaseFare(aIdx, bIdx) {
+    var ri = RRTS_ORDER.indexOf(STATIONS[aIdx][0]);
+    var rj = RRTS_ORDER.indexOf(STATIONS[bIdx][0]);
+    if (ri < 0 || rj < 0) return null;
+    return RRTS_MATRIX[ri][rj];
+  }
+
+  function meerutBaseFare(aIdx, bIdx) {
+    if (aIdx < MEERUT_IDX_START || bIdx < MEERUT_IDX_START) return null;
+    var stops = Math.abs(aIdx - bIdx);
+    if (stops === 0) return 0;
+    if (stops <= 2) return 20;
+    if (stops <= 5) return 30;
+    if (stops <= 7) return 40;
+    if (stops <= 9) return 50;
+    return 60;
+  }
+
+  function standardFare(a, b) {
+    if (a === initFrom && b === initTo && isFinite(pageFare) && pageFare > 0) return pageFare;
+    var sysA = STATIONS[a][3], sysB = STATIONS[b][3];
+    if (sysA !== 'meerut' && sysB !== 'meerut') {
+      var directRrts = rrtsBaseFare(a, b);
+      if (directRrts !== null) return directRrts;
+    }
+    if (sysA !== 'rrts' && sysB !== 'rrts') {
+      var directMetro = meerutBaseFare(a, b);
+      if (directMetro !== null) return directMetro;
+    }
+    // Cross-system journey: RRTS leg + Meerut Metro leg via Meerut South / interchange
+    var rrtsSide = sysA === 'meerut' ? b : a;
+    var metroSide = sysA === 'meerut' ? a : b;
+    var best = rrtsBaseFare(rrtsSide, MEERUT_IDX_START) + meerutBaseFare(MEERUT_IDX_START, metroSide);
+    for (var i = 1; i < RRTS_IX_STATIONS.length; i++) {
+      var ix = RRTS_IX_STATIONS[i];
+      var candidate = rrtsBaseFare(rrtsSide, ix) + meerutBaseFare(ix, metroSide);
+      if (candidate < best) best = candidate;
+    }
+    return best;
+  }
+
   function fareFor(a, b, coach, pay) {
-    var km = Math.abs(STATIONS[a][2] - STATIONS[b][2]);
-    var f = Math.max(20, Math.round(km * FULL_FARE / FULL_FARE_KM));
-    if (coach === 'prem') f = Math.round(f * PREMIUM);
+    var km = (a === initFrom && b === initTo && isFinite(pageKm) && pageKm > 0)
+      ? pageKm
+      : Number(Math.abs(STATIONS[a][2] - STATIONS[b][2]).toFixed(1));
+    var f = standardFare(a, b);
+    var hasRrtsLeg = STATIONS[a][3] !== 'meerut' || STATIONS[b][3] !== 'meerut';
+    if (coach === 'prem' && hasRrtsLeg) f = Math.round(f * PREMIUM);
     if (pay === 'ncmc') f = Math.round(f * (1 - NCMC_DISC));
     return { fare: f, km: km };
   }
 
   function compute() {
-    var s = state, km = Math.abs(STATIONS[s.from][2] - STATIONS[s.to][2]);
+    var s = state;
+    var km = (s.from === initFrom && s.to === initTo && isFinite(pageKm) && pageKm > 0)
+      ? pageKm
+      : Number(Math.abs(STATIONS[s.from][2] - STATIONS[s.to][2]).toFixed(1));
     var region = DELHI.indexOf(STATIONS[s.from][0]) >= 0 ? 'delhi' : 'up';
     var one = fareFor(s.from, s.to, s.coach, s.pay).fare;
     var base = fareFor(s.from, s.to, s.coach, 'single').fare;
@@ -133,7 +226,9 @@
 
     // Road vs train
     var roadKm = km * 1.15;
-    var trainMin = Math.round(km / 70 * 60 + 10);
+    var trainMin = (s.from === initFrom && s.to === initTo && isFinite(pageTime) && pageTime > 0)
+      ? pageTime
+      : Math.round(km / 70 * 60 + 10);
     var roadMin = Math.round(roadKm / 25 * 60);
     var bike = roadKm * 2.5, cab = 120 + roadKm * 15;
     return { region: region, one: one, km: km, parkDay: parkDay, parkMonthly: parkMonthly, parkLabel: parkLabel,
@@ -189,7 +284,7 @@
       line('Saved vs Two-Wheeler petrol (' + rs(c.bike) + ')', rs(Math.max(0, c.bike - c.trainTrip)), 'mcc-save') +
       line('Saved vs App Cab (' + rs(c.cab) + ')', rs(Math.max(0, c.cab - c.trainTrip)), 'mcc-save') + '</div>' +
       '</div>' +
-      '<p class="mcc-note">Estimates based on distance-proportional RRTS fares (₹213 for the full corridor) and indicative NCRTC parking tariffs. Premium ≈ 1.2x. Verify at the station or the RRTS Connect app. Tickets for ' + esc(tripsLabel) + '.</p>';
+      '<p class="mcc-note">Estimates based on official NCRTC Namo Bharat RRTS (₹20–₹210) &amp; Meerut Metro (₹20–₹60) fare slabs and indicative NCRTC parking tariffs. Premium ≈ 1.2x on RRTS legs. Verify at the station or the RRTS Connect app. Tickets for ' + esc(tripsLabel) + '.</p>';
   }
 
   root.addEventListener('click', function (e) {
