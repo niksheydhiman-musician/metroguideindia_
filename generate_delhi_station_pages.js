@@ -38,6 +38,8 @@ const FROZEN_SLUG_ALIASES = {
   'noida-sector-61': 'sector-61-noida',
   'noida-sector-62': 'sector-62-noida',
   'punjabi-bagh-east': 'punjabi-bagh',
+  'pulbangash': 'pul-bangash',
+  'qutab-minar': 'qutub-minar',
   'raja-nahar-singh-ballabhgarh': 'raja-nahar-singh',
   'rohini': 'rohini-east',
   'sant-surdas-sihi': 'sant-surdas',
@@ -173,9 +175,20 @@ function parseRouteFile(fileName, originName) {
   };
 }
 
-function getOutgoingRoutes(slug, originName) {
-  const prefix = `${slug}-to-`;
-  const files = existingRouteFiles.filter((f) => f.startsWith(prefix)).sort();
+function getOutgoingRoutes(slugs, originName) {
+  const slugList = Array.isArray(slugs) ? slugs : [slugs];
+  const seen = new Set();
+  const files = [];
+  for (const s of slugList) {
+    const prefix = `${s}-to-`;
+    for (const f of existingRouteFiles) {
+      if (f.startsWith(prefix) && !seen.has(f)) {
+        seen.add(f);
+        files.push(f);
+      }
+    }
+  }
+  files.sort();
   return files.map((f) => parseRouteFile(f, originName));
 }
 
@@ -207,9 +220,9 @@ function getLineTerminiNames(lineId) {
   return { start: onLine[0].name, end: onLine[onLine.length - 1].name };
 }
 
-function computeModel(st) {
+function computeModel(st, fileSlugOverride) {
   const name = st.names.en;
-  const slug = st.slug;
+  const slug = fileSlugOverride || st.slug;
   const canonicalUrl = `https://metroguideindia.com/delhi-metro/stations/${slug}.html`;
   const layoutLabel = formatLayout(st.structure?.type);
 
@@ -313,7 +326,7 @@ function computeModel(st) {
   const hasVerifiedTimings = platformRows.some((r) => r.firstTrain || r.lastTrain);
 
   // Outgoing routes matching static route pages
-  const allOutgoingRoutes = getOutgoingRoutes(slug, name);
+  const allOutgoingRoutes = getOutgoingRoutes([st.slug, slug], name);
   const standardRoutes = allOutgoingRoutes.filter((r) => !r.isAirportTariff);
   // Featured cards: up to 12 standard-fare routes (direct first, then interchange)
   const featuredRoutes = [...standardRoutes]
@@ -326,7 +339,12 @@ function computeModel(st) {
     (b) => b.verified === true && b.name && !/Nearest Bus Stand/i.test(b.name)
   );
   const lastMileNote = st.connectivity?.last_mile_note || null;
-  const railwayStation = st.connectivity?.railway_station || null;
+  const rawRail = st.connectivity?.railway_station || null;
+  const railwayStation = rawRail
+    ? (typeof rawRail === 'string'
+      ? rawRail
+      : [rawRail.name, rawRail.distance_km ? `(${rawRail.distance_km} km)` : '', rawRail.via ? `via ${rawRail.via}` : ''].filter(Boolean).join(' '))
+    : null;
 
   // Parking & facilities (verified only)
   const parkingAvailable = st.facilities?.parking?.available;
@@ -419,43 +437,16 @@ function computeModel(st) {
 
 function buildTitle(name, opts) {
   const base = `${name} Metro Station`;
-  const candidates = [];
-  if (opts.hasGates && opts.hasRoutes) {
-    candidates.push(`${base}: Lines, Gates & Routes`);
-  } else if (opts.hasGates) {
-    candidates.push(`${base}: ${opts.lineShort}, Gates & Info`);
-    candidates.push(`${base}: Lines, Gates & Info`);
-  } else if (opts.hasRoutes) {
-    candidates.push(`${base}: Lines, Nearby & Routes`);
-    candidates.push(`${base}: Lines & Routes | MGI`);
-  } else {
-    candidates.push(`${base}: ${opts.lineShort} Guide`);
-    candidates.push(`${base}: ${opts.lineShort} Station Guide`);
-    candidates.push(`${base}: Lines & Station Info`);
+  if (opts.hasGates) {
+    const full = `${base}: Exit Gates, Platform Map, Timings & Landmarks (2026)`;
+    if (full.length <= 78) return full;
+    const mid = `${base}: Exit Gates, Timings & Landmarks (2026)`;
+    if (mid.length <= 78) return mid;
+    return `${base}: Exit Gates & Timings (2026)`;
   }
-  candidates.push(`${base}: Lines & Routes`);
-  candidates.push(`${base}: Station Guide`);
-  candidates.push(`${base} – Delhi Metro`);
-  candidates.push(base);
-
-  // Pick first candidate between 45 and 60 chars, else 40 to 60 chars, else <= 60 chars
-  for (const c of candidates) {
-    if (c.length >= 45 && c.length <= 60) return c;
-  }
-  for (const c of candidates) {
-    if (c.length >= 40 && c.length <= 60) return c;
-  }
-  for (const c of candidates) {
-    if (c.length <= 60) return c;
-  }
-  // Word-boundary trim if station name itself is huge
-  const words = base.split(' ');
-  let out = '';
-  for (const w of words) {
-    if ((out + ' ' + w).trim().length > 60) break;
-    out = (out + ' ' + w).trim();
-  }
-  return out || base.slice(0, 60);
+  const noGates = `${base}: Platform Map, Timings & Routes (2026)`;
+  if (noGates.length <= 78) return noGates;
+  return `${base}: Platform Map & Timings (2026)`;
 }
 
 function buildMetaDescription(ctx) {
@@ -569,30 +560,36 @@ function renderHtml(m) {
   else if (m.verifiedDistrict) subParts.push(m.verifiedDistrict);
   else if (m.verifiedPincode) subParts.push(`PIN ${m.verifiedPincode}`);
 
-  // Quick Facts metrics
-  const qfItems = [];
-  if (m.layoutLabel) {
-    qfItems.push({
-      lbl: 'Station Layout',
-      val: m.platformCount ? `${m.layoutLabel} · ${m.platformCount} Platforms` : m.layoutLabel
-    });
-  }
-  if (m.openedDisplay) {
-    qfItems.push({ lbl: 'Opened', val: m.openedDisplay });
-  }
-  if (m.areaDisplay) {
-    qfItems.push({ lbl: 'Location', val: m.areaDisplay });
-  }
-  if (m.gates.length > 0) {
-    qfItems.push({ lbl: 'Gates', val: `${m.gates.length} Entry / Exit Gates` });
-  }
-  if (m.parkingAvailable === true || m.parkingAvailable === false) {
-    qfItems.push({ lbl: 'DMRC Parking', val: m.parkingAvailable ? 'Available' : 'Not Available' });
-  }
+  // Quick Facts 5-row compact table (verified KB data only)
+  const lineSummary = m.lines.map((l) => l.lineName).join(' · ') +
+    (m.station.interchange?.external_interchanges?.length
+      ? ' + ' + m.station.interchange.external_interchanges.map((e) => e.system).join(', ')
+      : '');
+  const platDirSummary = m.platformRows.length
+    ? `${m.platformCount ? `${m.platformCount} Platforms · ` : ''}` + m.platformRows.map((r) => `P${r.platformNo || '?'} → ${r.towards}`).join(' / ')
+    : `${m.platformCount ? `${m.platformCount} Platforms` : m.layoutLabel}${m.lines.length ? ' · ' + m.lines.map((l) => [l.prevName ? `Prev: ${l.prevName}` : '', l.nextName ? `Next: ${l.nextName}` : ''].filter(Boolean).join(', ')).filter(Boolean).join(' | ') : ''}`;
+  const firstLastSummary = m.hasVerifiedTimings
+    ? m.platformRows.filter((r) => r.firstTrain || r.lastTrain).map((r) => `P${r.platformNo || '?'}: ${r.firstTrain || '—'} – ${r.lastTrain || '—'}`).join(' · ')
+    : (kb.timings_rules?.weekday_typical_window || '05:30 – 23:00 (varies by line)');
+  const parkingSummary = m.parkingAvailable === true
+    ? `Available${m.parkingNote ? ` (${m.parkingNote})` : ''}`
+    : (m.parkingAvailable === false ? 'Not available (DMRC parking directory)' : null);
 
-  const quickFactsHtml = qfItems.map((it) => (
-    `        <div class="mgi-metric-card"><div class="mgi-metric-lbl">${esc(it.lbl)}</div><div class="mgi-metric-val">${esc(it.val)}</div></div>`
-  )).join('\n');
+  const qfRows = [
+    { lbl: 'Line(s)', val: lineSummary },
+    { lbl: 'Platforms & Direction', val: platDirSummary },
+    { lbl: 'First / Last Train', val: firstLastSummary }
+  ];
+  if (parkingSummary) qfRows.push({ lbl: 'Parking Status', val: parkingSummary });
+  if (m.gates.length > 0) qfRows.push({ lbl: 'Total Entry / Exit Gates', val: `${m.gates.length} Entry / Exit Gates` });
+
+  const quickFactsHtml = `        <div class="st-table-wrap">
+          <table class="st-table">
+            <tbody>
+${qfRows.map((r) => `              <tr><th scope="row">${esc(r.lbl)}</th><td>${esc(r.val)}</td></tr>`).join('\n')}
+            </tbody>
+          </table>
+        </div>`;
 
   // Neighbouring stations block
   const corridorsHtml = m.lines.map((l) => {
@@ -695,18 +692,27 @@ function renderHtml(m) {
       : '';
 
     routesSectionHtml = `
-      <section class="mgi-card" aria-label="Popular Routes from ${esc(m.name)}">
+      <section class="mgi-card" aria-label="Top Routes from ${esc(m.name)}">
         <div class="mgi-sec-head">
-          <h2 class="mgi-sec-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> Popular Routes from ${esc(m.name)}</h2>
+          <h2 class="mgi-sec-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> Top Routes from ${esc(m.name)}</h2>
           <span class="mgi-sec-line"></span>
         </div>
-        <p class="st-lead">Fares, travel times, stops, and interchanges matching each Delhi Metro route guide.</p>
+        <p class="st-lead">Fares, travel times, stops, and interchanges matching each Delhi Metro route guide. <a href="/fares.html">View Delhi Metro Fare Chart →</a></p>
         ${(filterButtons || searchBox) ? `<div class="st-route-bar">${filterButtons}${searchBox}</div>` : ''}
         <div class="pr-grid" id="popular-routes-grid">
 ${cardsHtml}
         </div>
         <p id="popular-routes-empty" class="st-note" hidden>No matching routes found. Use the route planner above to search any Delhi Metro destination.</p>
 ${fullListHtml}
+      </section>`;
+  } else {
+    routesSectionHtml = `
+      <section class="mgi-card" aria-label="Top Routes from ${esc(m.name)}">
+        <div class="mgi-sec-head">
+          <h2 class="mgi-sec-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#train"></use></svg> Top Routes from ${esc(m.name)}</h2>
+          <span class="mgi-sec-line"></span>
+        </div>
+        <p class="st-lead">Plan a trip from ${esc(m.name)} using the route planner above or check <a href="/fares.html">Delhi Metro Fares &amp; Smart Card Discounts</a> and <a href="/delhi-metro/">Delhi Metro Route Guides</a>.</p>
       </section>`;
   }
 
@@ -745,44 +751,43 @@ ${fullListHtml}
       </section>`;
   }
 
-  // Section f2: Gates
+  // Section f2: Gate-by-Gate Landmark Table (verified KB data only)
   let gatesSectionHtml = '';
   if (m.gates.length > 0) {
-    const gateCards = m.gates.map((g) => {
-      const chips = [];
-      if (g.step_free === true) chips.push('<span class="mgi-badge mgi-badge--success">Step-free / Wheelchair</span>');
-      else if (g.step_free === false) chips.push('<span class="mgi-badge">Stair access</span>');
-      if (Array.isArray(g.facilities) && g.facilities.includes('lift')) chips.push('<span class="mgi-badge mgi-badge--info">Lift</span>');
-      if (g.open_hours?.from && g.open_hours?.to) chips.push(`<span class="mgi-badge">${esc(g.open_hours.from)}–${esc(g.open_hours.to)}</span>`);
-
-      const descParts = [];
-      if (g.side) descParts.push(g.side);
-      if (Array.isArray(g.landmarks) && g.landmarks.length) descParts.push(g.landmarks.join(', '));
-      const descText = descParts.join(' · ');
-
-      const photoHtml = g.photoSrc
-        ? `<img src="${esc(g.photoSrc)}" alt="${esc(m.name)} Metro Station ${esc(g.label)}" width="480" height="320" loading="lazy"/>`
-        : '';
-
-      return `          <div class="st-gate-card">
-            <div>
-              <div class="st-gate-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#gate"></use></svg> ${esc(g.label)}</div>
-              ${descText ? `<p class="st-gate-desc">${esc(descText)}</p>` : ''}
-            </div>
-            ${photoHtml}
-            ${chips.length ? `<div class="mgi-pill-list">${chips.join(' ')}</div>` : ''}
-          </div>`;
+    const gateRows = m.gates.map((g) => {
+      const landmarks = [g.side, ...(Array.isArray(g.landmarks) ? g.landmarks : [])].filter(Boolean).join(' · ') || '—';
+      const accessParts = [];
+      if (g.step_free === true) accessParts.push('Step-free');
+      else if (g.step_free === false) accessParts.push('Stairs');
+      if (Array.isArray(g.facilities) && g.facilities.includes('lift')) accessParts.push('Lift');
+      if (g.open_hours?.from && g.open_hours?.to) accessParts.push(`${g.open_hours.from}–${g.open_hours.to}`);
+      const accessText = accessParts.join(' · ') || '—';
+      return `              <tr>
+                <td><strong>${esc(g.label)}</strong></td>
+                <td>${esc(landmarks)}</td>
+                <td>${esc(accessText)}</td>
+              </tr>`;
     }).join('\n');
+
+    const gatePhotos = m.gates.filter((g) => g.photoSrc).map((g) =>
+      `<div class="st-gate-card"><div class="st-gate-title">${esc(g.label)}</div><img src="${esc(g.photoSrc)}" alt="${esc(m.name)} Metro Station ${esc(g.label)}" width="480" height="320" loading="lazy"/></div>`
+    ).join('\n');
 
     gatesSectionHtml = `
       <section class="mgi-card" aria-label="Entry and Exit Gates">
         <div class="mgi-sec-head">
-          <h2 class="mgi-sec-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#gate"></use></svg> Entry &amp; Exit Gates</h2>
+          <h2 class="mgi-sec-title"><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#gate"></use></svg> Gate-by-Gate Landmark Table</h2>
           <span class="mgi-sec-line"></span>
         </div>
-        <div class="st-gates-grid">
-${gateCards}
+        <div class="st-table-wrap">
+          <table class="st-table">
+            <thead><tr><th>Gate</th><th>Side &amp; Landmarks</th><th>Access / Hours</th></tr></thead>
+            <tbody>
+${gateRows}
+            </tbody>
+          </table>
         </div>
+        ${gatePhotos ? `<div class="st-gates-grid" style="margin-top:14px">${gatePhotos}</div>` : ''}
       </section>`;
   }
 
@@ -1008,9 +1013,7 @@ ${jsonLdScripts}
           <span class="mgi-sec-line"></span>
         </div>
         <p class="st-lead">${esc(m.name)} is ${m.isInterchange ? 'an interchange' : 'an'} ${esc(m.layoutLabel.toLowerCase())} station on the Delhi Metro ${esc(m.lines.map((l) => l.lineName).join(' and '))}.</p>
-        <div class="mgi-metric-grid">
 ${quickFactsHtml}
-        </div>
         <div class="st-corridors">
 ${corridorsHtml}
         </div>
@@ -1054,27 +1057,33 @@ ${faqSectionHtml}
 
 // CLI
 const args = process.argv.slice(2);
+const reverseAliasMap = new Map(Object.entries(FROZEN_SLUG_ALIASES).map(([k, v]) => [v, k]));
 const slugsArgIdx = args.indexOf('--slugs');
-const targetSlugs = slugsArgIdx >= 0 && args[slugsArgIdx + 1]
-  ? args[slugsArgIdx + 1].split(',').map((s) => s.trim()).filter(Boolean)
-  : [];
+let targetFileSlugs = [];
+if (args.includes('--all')) {
+  targetFileSlugs = [...existingStationFiles]
+    .filter((f) => f !== 'index.html')
+    .map((f) => f.replace(/\.html$/, ''))
+    .sort();
+} else if (slugsArgIdx >= 0 && args[slugsArgIdx + 1]) {
+  targetFileSlugs = args[slugsArgIdx + 1].split(',').map((s) => s.trim()).filter(Boolean);
+}
 
-if (!targetSlugs.length) {
-  console.error('Usage: node generate_delhi_station_pages.js --slugs slug1,slug2,...');
+if (!targetFileSlugs.length) {
+  console.error('Usage: node generate_delhi_station_pages.js --all | --slugs slug1,slug2,...');
   process.exit(1);
 }
 
-for (const slug of targetSlugs) {
-  const st = kb.stations.find((s) => s.slug === slug);
+for (const fileSlug of targetFileSlugs) {
+  const kbSlug = reverseAliasMap.get(fileSlug) || fileSlug;
+  const st = kb.stations.find((s) => s.slug === fileSlug) || kb.stations.find((s) => s.slug === kbSlug);
   if (!st) {
-    console.error('Unknown KB slug:', slug);
+    console.error('Unknown KB slug for file:', fileSlug);
     process.exit(1);
   }
-  const model = computeModel(st);
+  const model = computeModel(st, fileSlug);
   const html = renderHtml(model);
-  const outPath = path.join(STATIONS_DIR, `${slug}.html`);
+  const outPath = path.join(STATIONS_DIR, `${fileSlug}.html`);
   fs.writeFileSync(outPath, html);
-  console.log(
-    `Generated ${slug}.html | title (${model.title.length}): "${model.title}" | desc (${model.metaDescription.length}) | routes: ${model.featuredRoutes.length}/${model.allOutgoingRoutes.length} | gates: ${model.gates.length} | nearby: ${model.nearbyPlaces.length} | bus: ${model.busStops.length}`
-  );
 }
+console.log(`Generated ${targetFileSlugs.length} Delhi Metro station pages.`);

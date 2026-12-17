@@ -457,24 +457,98 @@ ${mid2.join('\n')}
   const transferNoteText = transfer ? `Transfer at ${transfer.station}` : 'Direct corridor travel';
   const copySummaryText = `Namo Bharat / Meerut Metro: ${d.origName} -> ${d.destName} | Distance: ${d.distNum} km (~${d.timeNum} min) | Standard Fare: ₹${d.fareNum} (10% NCMC: ₹${ncmcFare})`;
 
-  // Enrich Exit Gates if placeholder on baseline and KB has verified gates
+  // Origin Entry Gates (only when verified KB gate data with landmarks/side exists)
+  const origKb = kbByName.get(norm(d.origName));
+  const origMeerut = meerutByName.get(norm(d.origName));
+  let origEntryCards = [];
+  if (origKb?.exits?.length) {
+    origEntryCards = origKb.exits
+      .filter(g => g.status !== 'closed')
+      .map(g => {
+        const guidance = (g.landmarks || []).join(', ') || g.side || '';
+        if (!guidance) return null;
+        return {
+          name: g.label,
+          sub: guidance,
+          tags: g.step_free ? [{ cls: 'mgi-b-green', text: 'Step-free access' }] : []
+        };
+      })
+      .filter(Boolean);
+  } else if (origMeerut?.gates?.length) {
+    origEntryCards = origMeerut.gates
+      .map(g => {
+        const guidance = [g.side, ...(g.landmarks || [])].filter(Boolean).join(', ');
+        if (!guidance) return null;
+        return {
+          name: g.label,
+          sub: guidance,
+          tags: g.step_free === true ? [{ cls: 'mgi-b-green', text: 'Step-free access' }] : []
+        };
+      })
+      .filter(Boolean);
+  }
+
+  // Enrich Exit Gates from KB; never use postal sub-area or "Verified Gate" badge when landmarks are missing
   let exitCards = d.exitCards;
   const destKb = kbByName.get(norm(d.destName));
   const destMeerut = meerutByName.get(norm(d.destName));
   const hasPlaceholderGate = exitCards.length === 1 && /Follow station signs/i.test(JSON.stringify(exitCards[0]));
-  if (hasPlaceholderGate && destMeerut?.gates?.length) {
-    exitCards = destMeerut.gates.map(g => ({
-      name: g.label,
-      sub: destMeerut.address || `${d.destName}, Meerut, Uttar Pradesh`,
-      tags: g.step_free ? [{ cls: 'mgi-b-green', text: 'Step-free access' }] : [{ cls: 'mgi-b-blue', text: 'Verified Gate' }]
-    }));
+  if (destMeerut?.gates?.length) {
+    exitCards = destMeerut.gates.map(g => {
+      const guidance = [g.side, ...(g.landmarks || [])].filter(Boolean).join(', ');
+      const hasGuidance = Boolean(guidance);
+      const tags = [];
+      if (g.step_free === true) tags.push({ cls: 'mgi-b-green', text: 'Step-free access' });
+      else if (!hasGuidance) tags.push({ cls: 'mgi-b-gray', text: 'Confirm signs on arrival' });
+      return {
+        name: g.label,
+        sub: hasGuidance ? guidance : `${d.destName} station concourse (confirm exact exit signs on arrival)`,
+        tags
+      };
+    });
   } else if (hasPlaceholderGate && destKb?.exits?.length) {
-    exitCards = destKb.exits.filter(g => g.status !== 'closed').map(g => ({
-      name: g.label,
-      sub: (g.landmarks || []).join(', ') || g.side || destKb.location.address,
-      tags: g.step_free ? [{ cls: 'mgi-b-green', text: 'Accessible (Lift/Escalator)' }] : []
-    }));
+    exitCards = destKb.exits.filter(g => g.status !== 'closed').map(g => {
+      const guidance = (g.landmarks || []).join(', ') || g.side || '';
+      const hasGuidance = Boolean(guidance);
+      const tags = [];
+      if (g.step_free === true) tags.push({ cls: 'mgi-b-green', text: 'Accessible (Lift/Escalator)' });
+      else if (!hasGuidance) tags.push({ cls: 'mgi-b-gray', text: 'Confirm signs on arrival' });
+      return {
+        name: g.label,
+        sub: hasGuidance ? guidance : `${d.destName} station concourse (confirm exact exit signs on arrival)`,
+        tags
+      };
+    });
   }
+
+  // Build Exit Gate FAQ answer directly from the exact exitCards rendered on-page so they never contradict
+  const hasSpecificGateGuidance = exitCards.some(ec =>
+    !/^Gate Info$/i.test(ec.name) &&
+    !/confirm exact exit signs on arrival/i.test(ec.sub) &&
+    !/Follow station signs/i.test(ec.sub)
+  );
+  const exitFaqAnswer = hasSpecificGateGuidance
+    ? `Exit gates at ${d.destName} include ${exitCards.map(ec => `${ec.name} (${ec.sub})`).join('; ')}. Follow station signs on arrival for any temporary gate updates.`
+    : (exitCards.some(ec => !/^Gate Info$/i.test(ec.name))
+      ? `${d.destName} station has ${exitCards.map(ec => ec.name).join(' and ')} at the concourse; specific street landmark details are not yet published, so follow station signs or ask staff on arrival.`
+      : `Exit gate landmark details for ${d.destName} are not yet published; follow station signs or ask staff at the concourse for current exit guidance.`);
+
+  const faqs = d.faqs.map(item =>
+    /exit gate/i.test(item.q) ? { q: item.q, a: exitFaqAnswer } : item
+  );
+
+  // Quick Answer timing helpers (strictly from baseline/KB)
+  const rawFirst = String(b.facts.firstTrainText || '').replace(/^The first train information[^:]*:\s*/i, '').replace(/:00\s+(AM|PM)/gi, ' $1').trim();
+  const rawLast = String(b.facts.lastTrainText || '').replace(/^The last train information[^:]*:\s*/i, '').replace(/:00\s+(AM|PM)/gi, ' $1').trim();
+  const timingShort = [rawFirst, rawLast ? `Last: ${rawLast}` : ''].filter(Boolean).join(' · ') || 'Mon–Sat 06:00 AM – 10:00 PM | Sun 08:00 AM – 10:00 PM';
+  const interchangeShort = transfer ? `${transfer.station} (${transfer.platform} → ${transfer.toSystemLabel})` : 'Direct (No interchange)';
+
+  // Superfast Halt flag (only when BOTH endpoints are verified Superfast halts so we never mislead)
+  const sfStopsSet = new Set((kb.timings?.superfast_trains?.stops || []).map(norm));
+  const bothSuperfast = systems !== 'meerut' && sfStopsSet.has(norm(d.origName)) && sfStopsSet.has(norm(d.destName));
+  const hasAnyGateGuidance = hasSpecificGateGuidance || origEntryCards.length > 0;
+  const routeTitle = `${d.origName} to ${d.destName} Metro Route: ₹${d.fareNum} Fare, ${d.timeNum} Min, First/Last Train${hasAnyGateGuidance ? ' & Gates' : ''} (2026)${bothSuperfast ? ' · Superfast Halt' : ''}`;
+  const routeDesc = `${d.origName} to ${d.destName} (${systems === 'meerut' ? 'Meerut Metro' : (systems === 'rrts' ? 'Namo Bharat RRTS' : 'Namo Bharat RRTS + Meerut Metro')}): ₹${d.fareNum} fare (₹${ncmcFare} NCMC 10% off), ${d.distNum} km, ~${d.timeNum} min, ${interchangeShort}. ${timingShort}${hasAnyGateGuidance ? ', plus entry/exit gates' : ''}${bothSuperfast ? '. Direct Superfast halt.' : '.'}`;
 
   // Enrich Amenities only where baseline says "Check on arrival" and KB has verified true
   const facCards = d.facCards.map(fc => {
@@ -527,7 +601,7 @@ ${mid2.join('\n')}
   const faqLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: d.faqs.map(q => ({
+    mainEntity: faqs.map(q => ({
       '@type': 'Question',
       name: q.q,
       acceptedAnswer: { '@type': 'Answer', text: q.a }
@@ -562,17 +636,17 @@ ${mid2.join('\n')}
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>${esc(b.title)}</title>
-  <meta name="description" content="${esc(b.metaDescription)}"/>
+  <title>${esc(routeTitle)}</title>
+  <meta name="description" content="${esc(routeDesc)}"/>
   <link rel="canonical" href="${esc(canonicalUrl)}"/>
   <meta name="robots" content="${esc(robots)}"/>
-  <meta property="og:title" content="${esc(b.og['og:title'] || b.title)}"/>
-  <meta property="og:description" content="${esc(b.og['og:description'] || b.metaDescription)}"/>
+  <meta property="og:title" content="${esc(routeTitle)}"/>
+  <meta property="og:description" content="${esc(routeDesc)}"/>
   <meta property="og:url" content="${esc(b.og['og:url'] || canonicalUrl)}"/>
   <meta property="og:type" content="${esc(b.og['og:type'] || 'website')}"/>
   <meta name="twitter:card" content="${esc(b.twitter['twitter:card'] || 'summary')}"/>
-  <meta name="twitter:title" content="${esc(b.twitter['twitter:title'] || b.title)}"/>
-  <meta name="twitter:description" content="${esc(b.twitter['twitter:description'] || b.metaDescription)}"/>
+  <meta name="twitter:title" content="${esc(routeTitle)}"/>
+  <meta name="twitter:description" content="${esc(routeDesc)}"/>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/assets/css/main.css"/>
@@ -642,22 +716,50 @@ ${JSON.stringify(faqLd, null, 2)}
       <div class="rc rc-visible">
         <div class="rc-summary">
           <div class="rc-sum-item">
+            <div class="rc-val">₹${esc(d.fareNum)}<span> / ₹${ncmcFare} NCMC</span></div>
+            <div class="rc-lbl">Fare (Std / 10% Off)</div>
+          </div>
+          <div class="rc-sum-item">
             <div class="rc-val">${esc(d.distNum)}<span> km</span></div>
             <div class="rc-lbl">Distance</div>
           </div>
           <div class="rc-sum-item">
-            <div class="rc-val">₹${esc(d.fareNum)}</div>
-            <div class="rc-lbl">Std. Fare</div>
-          </div>
-          <div class="rc-sum-item">
             <div class="rc-val">${esc(d.timeNum)}<span> min</span></div>
-            <div class="rc-lbl">Est. Time</div>
+            <div class="rc-lbl">Travel Time (${esc(d.freqRaw)})</div>
           </div>
           <div class="rc-sum-item">
-            <div class="rc-val">${freqDisp}</div>
-            <div class="rc-lbl">Frequency</div>
+            <div class="rc-val" style="font-size:.95rem;line-height:1.25">${esc(interchangeShort)}</div>
+            <div class="rc-lbl">Interchange / Platform</div>
           </div>
         </div>
+        <div class="mgi-note" style="margin:10px 0 14px;padding:10px 12px;border:1px solid var(--border2);border-radius:10px;background:var(--surface2)">
+          <strong>First &amp; Last Train (${esc(d.origName)}):</strong> ${esc(timingShort)}
+        </div>
+
+        ${(origEntryCards.length > 0 || exitCards.length > 0) ? `<section aria-label="Entry and exit gates" style="margin-bottom:18px">
+          ${origEntryCards.length > 0 ? `<h2 class="seq-title" style="font-size:1rem;margin:0 0 8px">Entry Gates — ${esc(d.origName)} Station</h2>
+          <div class="mgi-exit-grid" style="margin-bottom:12px">
+${origEntryCards.map(ec => `            <div class="mgi-card mgi-exit-card">
+              <div class="mgi-exit-hd">
+                <div class="mgi-exit-icon" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#gate"></use></svg></div>
+                <span class="mgi-exit-name">${esc(ec.name)}</span>
+              </div>
+              <span class="mgi-exit-sub">${esc(ec.sub)}</span>
+              ${ec.tags.length ? `<div class="mgi-exit-tags">${ec.tags.map(t => `<span class="mgi-badge ${t.cls}">${esc(t.text)}</span>`).join(' ')}</div>` : ''}
+            </div>`).join('\n')}
+          </div>` : ''}
+          <h2 class="seq-title" style="font-size:1rem;margin:0 0 8px">${esc(d.exitHeading)}</h2>
+          <div class="mgi-exit-grid">
+${exitCards.map(ec => `            <div class="mgi-card mgi-exit-card">
+              <div class="mgi-exit-hd">
+                <div class="mgi-exit-icon" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#gate"></use></svg></div>
+                <span class="mgi-exit-name">${esc(ec.name)}</span>
+              </div>
+              <span class="mgi-exit-sub">${esc(ec.sub)}</span>
+              ${ec.tags.length ? `<div class="mgi-exit-tags">${ec.tags.map(t => `<span class="mgi-badge ${t.cls}">${esc(t.text)}</span>`).join(' ')}</div>` : ''}
+            </div>`).join('\n')}
+          </div>
+        </section>` : ''}
 
         <div class="seq-header-bar">
           <h2 class="seq-title">Full Corridor Station Sequence &amp; Transfer</h2>
@@ -753,7 +855,7 @@ ${d.peakCards.map(p => `          <div class="mgi-card mgi-peak-card">
         </div>
       </section>
 
-      <div id="mgi-commute-calculator" data-from="${esc(getCommuteCalcSlug(d.origName))}" data-to="${esc(getCommuteCalcSlug(d.destName))}"></div>
+      <div id="mgi-commute-calculator" data-from="${esc(getCommuteCalcSlug(d.origName))}" data-to="${esc(getCommuteCalcSlug(d.destName))}" data-km="${esc(d.distNum)}" data-fare="${esc(d.fareNum)}" data-time="${esc(d.timeNum)}"></div>
       <script src="/js/commute-calculator.js" defer></script>
 
       <section aria-label="Station amenities">
@@ -772,26 +874,6 @@ ${facCards.map(fc => `          <div class="mgi-card mgi-fac-card">
         <p class="mgi-note">Amenities and accessibility features can vary by station; check current facilities on arrival.</p>
       </section>
 
-      <section aria-label="Exit gates">
-        <div class="mgi-sec-head">
-          <div class="mgi-sec-line"></div>
-          <h2 class="mgi-sec-title">${esc(d.exitHeading)}</h2>
-          <div class="mgi-sec-line"></div>
-        </div>
-        <div class="mgi-exit-grid">
-${exitCards.map(ec => `          <div class="mgi-card mgi-exit-card">
-            <div class="mgi-exit-hd">
-              <div class="mgi-exit-icon" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#gate"></use></svg></div>
-              <span class="mgi-exit-name">${esc(ec.name)}</span>
-            </div>
-            <span class="mgi-exit-sub">${esc(ec.sub)}</span>
-            <div class="mgi-exit-tags">
-              ${ec.tags.map(t => `<span class="mgi-badge ${t.cls}">${esc(t.text)}</span>`).join(' ')}
-            </div>
-          </div>`).join('\n')}
-        </div>
-      </section>
-
       <section aria-label="Corridor route map">
         <div class="mgi-sec-head">
           <div class="mgi-sec-line"></div>
@@ -808,6 +890,20 @@ ${exitCards.map(ec => `          <div class="mgi-card mgi-exit-card">
             <span><i class="mgi-dot-red" aria-hidden="true"></i> Namo Bharat RRTS stops</span>
             <span><i class="mgi-dot-green" aria-hidden="true"></i> Meerut Metro stops</span>
           </div>
+        </div>
+      </section>
+
+      <section aria-label="Frequently asked questions">
+        <div class="mgi-sec-head">
+          <div class="mgi-sec-line"></div>
+          <h2 class="mgi-sec-title">Frequently Asked Questions</h2>
+          <div class="mgi-sec-line"></div>
+        </div>
+        <div class="mgi-card mgi-faq-wrap">
+${faqs.map(q => `          <details class="mgi-faq-item">
+            <summary class="mgi-faq-q"><span>${esc(q.q)}</span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg></summary>
+            <div class="mgi-faq-a">${esc(q.a)}</div>
+          </details>`).join('\n')}
         </div>
       </section>
 
@@ -841,20 +937,6 @@ ${d.ecoCards.map(ec => `          <div class="mgi-card mgi-eco-card">
             <span class="mgi-eco-unit">${esc(ec.unit)}</span>
             <span class="mgi-eco-desc">${esc(ec.desc)}</span>
           </div>`).join('\n')}
-        </div>
-      </section>
-
-      <section aria-label="Frequently asked questions">
-        <div class="mgi-sec-head">
-          <div class="mgi-sec-line"></div>
-          <h2 class="mgi-sec-title">Frequently Asked Questions</h2>
-          <div class="mgi-sec-line"></div>
-        </div>
-        <div class="mgi-card mgi-faq-wrap">
-${d.faqs.map(q => `          <details class="mgi-faq-item">
-            <summary class="mgi-faq-q"><span>${esc(q.q)}</span><svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#chevron-down"></use></svg></summary>
-            <div class="mgi-faq-a">${esc(q.a)}</div>
-          </details>`).join('\n')}
         </div>
       </section>
     </div>
@@ -949,12 +1031,14 @@ ${d.faqs.map(q => `          <details class="mgi-faq-item">
 // CLI
 const args = process.argv.slice(2);
 const filesIdx = args.indexOf('--files');
-const targetFiles = filesIdx >= 0 && args[filesIdx + 1]
-  ? args[filesIdx + 1].split(',').map(s => s.trim()).filter(Boolean)
-  : [];
+const targetFiles = args.includes('--all')
+  ? Object.keys(baseline).sort()
+  : (filesIdx >= 0 && args[filesIdx + 1]
+    ? args[filesIdx + 1].split(',').map(s => s.trim()).filter(Boolean)
+    : []);
 
 if (!targetFiles.length) {
-  console.error('Usage: node generate_rrts_route_pages.js --files a.html,b.html,...');
+  console.error('Usage: node generate_rrts_route_pages.js --all | --files a.html,b.html,...');
   process.exit(1);
 }
 

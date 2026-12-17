@@ -4627,12 +4627,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://metroguideindia.com/blog/connectivity-guide/</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://metroguideindia.com/blog/delhi-meerut-rrts-stations-parking-connectivity.html</loc>
     <lastmod>2026-05-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -4670,12 +4664,6 @@
   </url>
   <url>
     <loc>https://metroguideindia.com/blog/delhi-to-meerut-rrts-travel-guide.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/blog/fare-guide/</loc>
     <lastmod>2026-05-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -14857,12 +14845,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://metroguideindia.com/route.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://metroguideindia.com/routes/anand-vihar-to-begumpul.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -14871,12 +14853,6 @@
   <url>
     <loc>https://metroguideindia.com/routes/anand-vihar-to-bhaisali.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/routes/anand-vihar-to-brahampuri.html</loc>
-    <lastmod>2026-05-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -15709,12 +15685,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://metroguideindia.com/routes/ghaziabad-to-murad-nagar.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://metroguideindia.com/routes/ghaziabad-to-muradnagar.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -16387,12 +16357,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://metroguideindia.com/routes/modi-nagar-north-to-meerut-south.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://metroguideindia.com/routes/modinagar-north-to-anand-vihar.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -16905,12 +16869,6 @@
   <url>
     <loc>https://metroguideindia.com/routes/new-ashok-nagar-to-begumpul.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/routes/new-ashok-nagar-to-bhaisali-bus-adda.html</loc>
-    <lastmod>2026-05-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -17659,138 +17617,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://metroguideindia.com/stations/bommasandra.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/botanical-garden.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/central-secretariat.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/challaghatta.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/chandni-chowk.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/dwarka-sector-21.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/indiranagar.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/jahangirpuri.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/kashmere-gate.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/majestic-bengaluru.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/mg-road-bengaluru.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/millennium-city-centre.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/nagasandra.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/new-delhi.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/noida-electronic-city.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/noida-sector-18.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/rajiv-chowk.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/rv-road.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/sandal-soap-factory.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/silk-institute.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/whitefield-bengaluru.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://metroguideindia.com/stations/yeshwanthpur.html</loc>
-    <lastmod>2026-05-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://metroguideindia.com/stations.html</loc>
     <lastmod>2026-10-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -17904,7 +17730,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-<url><loc>https://metroguideindia.com/blog/namma-metro-purple-line-vs-green-line-which-one-should-you-take-–-complete-line-by-line-guide.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url><loc>https://metroguideindia.com/blog/anand-vihar-to-meerut-metro-route-fare-timings-and-complete-guide-2026-1.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>  <url>
+<url><loc>https://metroguideindia.com/blog/namma-metro-purple-line-vs-green-line-which-one-should-you-take-–-complete-line-by-line-guide.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url>
     <loc>https://metroguideindia.com/blog/agra-metro-guide-2026-route-opening-status-fares-and-timings.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

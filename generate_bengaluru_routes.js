@@ -212,7 +212,7 @@ function buildGateCard(st, roleBadge, roleCls, stationSlug) {
           </div>`;
 }
 
-function buildStationSliderSection(segs, origin, destination, originSlug, destSlug, reverseUrl, reverseLabel, baselineHeadings) {
+function buildStationSliderSection(segs, origin, destination, originSlug, destSlug, reverseUrl, reverseLabel, baselineHeadings, reverseRel = '') {
   if (!segs.length) return '';
   const lineNames = segs.map(s => LINES[s.line].lineName).join(' + ');
   const totalStops = segs.reduce((sum, s, i) => sum + s.ids.length - (i > 0 ? 1 : 0), 0);
@@ -356,7 +356,7 @@ function buildStationSliderSection(segs, origin, destination, originSlug, destSl
         </div>
         <div class="track-footer-actions">
           <a class="reverse-pill-btn" href="/bengaluru-metro/">Plan Another Route</a>
-          <a class="mgi-btn-primary" href="${esc(reverseUrl)}">
+          <a class="mgi-btn-primary" href="${esc(reverseUrl)}"${reverseRel}>
             <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#swap"></use></svg>
             <span>${esc(reverseLabel)}</span>
           </a>
@@ -454,18 +454,20 @@ function generatePage(file, logs) {
   const lineClasses = segs.map(s => lineSlugClass(s.line));
   const hours = getLineOperatingHours(segs);
 
-  // Title & meta description: preserve baseline verbatim unless token fare changed from verified BMRCL slabs
+  // CTR Title & Meta Description (Phase 3 approved formula, only claiming Gates when verified)
   const oldTokenFare = (b.facts && b.facts.tokenFare) || '';
-  const fareChanged = Boolean(segs.length && fares && (!oldTokenFare || formatInr(fares.token) !== oldTokenFare));
+  const hasVerifiedGates = Boolean((origin.gates && origin.gates.length) || (destination.gates && destination.gates.length));
   let newTitle = b.title;
   let newDesc = b.metaDescription;
-  if (segs.length && fares && fareChanged) {
+  if (segs.length && fares) {
     newTitle = airport
-      ? `${routeTitleName}: Metro to ${destination.name} & Airport Bus Connection`
-      : `${routeTitleName} Metro: Route, Fare (${formatInr(fares.token)}) & Timings`;
+      ? `${routeTitleName}: Metro to ${destination.name} & Airport Bus (2026)`
+      : `${originName} to ${destName} Metro Route: ${formatInr(fares.token)} Fare, ${minutes} Min, First/Last Train${hasVerifiedGates ? ' & Gates' : ''} (2026)`;
     newDesc = airport
       ? `${routeTitleName}: metro to ${destination.name} is ${distDisp} km, ~${minutes} min, ${formatInr(fares.token)} token fare (Smart Card ${formatInr(fares.peakCard)} peak / ${formatInr(fares.offPeakCard)} off-peak); connect to BMTC Vayu Vajra airport bus.`
-      : `${routeTitleName} Namma Metro route (${lineLabel}): ${distDisp} km, ~${minutes} min, ${formatInr(fares.token)} token fare (Smart Card ${formatInr(fares.peakCard)} peak / ${formatInr(fares.offPeakCard)} off-peak). Platforms, transfers, gates & timings.`;
+      : `${originName} to ${destName} Namma Metro (${lineLabel}): ${formatInr(fares.token)} token (Smart Card ${formatInr(fares.peakCard)} peak / ${formatInr(fares.offPeakCard)} off-peak), ${distDisp} km, ~${minutes} min, ${transferLabel}. ${hours.monSatShort}${hasVerifiedGates ? ', entry/exit gates' : ''}.`;
+  } else {
+    newTitle = `${originName} to ${destName} Metro Station Guide${hasVerifiedGates ? ' & Gates' : ''} (2026)`;
   }
 
   if (newTitle !== b.title || newDesc !== b.metaDescription) {
@@ -487,6 +489,7 @@ function generatePage(file, logs) {
   const reverseUrl = hasRevFile
     ? `/bengaluru-metro/routes/${revFile}`
     : ((!airport && !same) ? `/route.html?city=bengaluru&from=${encodeURIComponent(destination.id)}&to=${encodeURIComponent(origin.id)}` : '/bengaluru-metro/');
+  const reverseRel = !hasRevFile && reverseUrl.startsWith('/route.html') ? ' rel="nofollow"' : '';
   const reverseLabel = `Reverse Route (${destName} to ${originName})`;
 
   // Alerts for Airport / Orion Mall
@@ -563,7 +566,7 @@ function generatePage(file, logs) {
       </div>`;
   }
 
-  const sliderSectionHtml = buildStationSliderSection(segs, origin, destination, originSlug, destSlug, reverseUrl, reverseLabel, b.headings);
+  const sliderSectionHtml = buildStationSliderSection(segs, origin, destination, originSlug, destSlug, reverseUrl, reverseLabel, b.headings, reverseRel);
 
   // Calculator section
   let calcSectionHtml = '';
@@ -955,7 +958,7 @@ ${ldJson(faqLd)}
           ${transferPill}
           <span class="blr-updated-badge">Last updated: ${esc(kb.as_of)}</span>
         </div>
-        <a class="reverse-pill-btn" href="${esc(reverseUrl)}">
+        <a class="reverse-pill-btn" href="${esc(reverseUrl)}"${reverseRel}>
           <svg class="mgi-icon mgi-icon--sm" aria-hidden="true"><use href="/assets/icons/sprite.svg#swap"></use></svg>
           <span>Reverse Route</span>
         </a>
@@ -967,21 +970,24 @@ ${ldJson(faqLd)}
 
       ${heroSummaryHtml}
 
+      <div class="mgi-sections">
+        ${gatesSection}
+      </div>
+
       ${sliderSectionHtml}
 
       ${calcSectionHtml}
 
       <div class="mgi-sections">
-        ${gatesSection}
         ${peakSection}
         ${compareSection}
         ${savingsSection}
         ${mapSection}
         ${amenitiesSection}
-        ${safetySection}
-        ${ecoSection}
         ${guidesSection}
         ${faqSection}
+        ${safetySection}
+        ${ecoSection}
       </div>
 
       <section id="global-search-section" aria-label="Plan a Route">
