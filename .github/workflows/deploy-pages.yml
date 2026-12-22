@@ -74,7 +74,14 @@ jobs:
             --exclude='/*.py' \
             --exclude='/package.json' \
             --exclude='/package-lock.json' \
+            --exclude='/cloudflare-bulk-redirects.csv' \
+            --exclude='/rrts-data.json' \
+            --exclude='/namo-bharat-stations-data/' \
             --exclude='/data/namma-metro-kb.json' \
+            --exclude='/data/delhi-metro-kb.json' \
+            --exclude='/data/delhi-metro-research.json' \
+            --exclude='/data/rrts-kb.json' \
+            --exclude='/data/rrts-routes.json' \
             ./ _site/
           test -f _site/.nojekyll
           test -f _site/CNAME
@@ -89,6 +96,9 @@ jobs:
           test ! -e _site/templates
           test ! -e _site/scripts
           test ! -e _site/hotfix-report
+          test ! -e _site/cloudflare-bulk-redirects.csv
+          test ! -e _site/rrts-data.json
+          test ! -e _site/namo-bharat-stations-data
 
       - name: Run pre-deploy indexing & health guard
         run: node scripts/predeploy_check.js _site

@@ -201,6 +201,8 @@ jobs:
             --exclude='/tests/' \
             --exclude='/templates/' \
             --exclude='/docs/' \
+            --exclude='/scripts/' \
+            --exclude='/hotfix-report/' \
             --exclude='__pycache__/' \
             --exclude='/00_*.md' \
             --exclude='/COMMIT_READY_SUMMARY.md' \
@@ -214,15 +216,34 @@ jobs:
             --exclude='/*.py' \
             --exclude='/package.json' \
             --exclude='/package-lock.json' \
+            --exclude='/cloudflare-bulk-redirects.csv' \
+            --exclude='/rrts-data.json' \
+            --exclude='/namo-bharat-stations-data/' \
             --exclude='/data/namma-metro-kb.json' \
+            --exclude='/data/delhi-metro-kb.json' \
+            --exclude='/data/delhi-metro-research.json' \
+            --exclude='/data/rrts-kb.json' \
+            --exclude='/data/rrts-routes.json' \
             ./ _site/
           test -f _site/.nojekyll
           test -f _site/CNAME
           test -f _site/robots.txt
           test -f _site/sitemap.xml
+          test -f _site/ads.txt
           test -d _site/assets/brand
           test ! -e _site/brand-source
           test ! -e _site/seo-baseline
+          test ! -e _site/ui-review
+          test ! -e _site/tests
+          test ! -e _site/templates
+          test ! -e _site/scripts
+          test ! -e _site/hotfix-report
+          test ! -e _site/cloudflare-bulk-redirects.csv
+          test ! -e _site/rrts-data.json
+          test ! -e _site/namo-bharat-stations-data
+
+      - name: Run pre-deploy indexing & health guard
+        run: node scripts/predeploy_check.js _site
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
