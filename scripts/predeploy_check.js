@@ -25,16 +25,9 @@ const EXCLUDED_DIRS = [
   '/admin/',
 ];
 
-// Pre-existing broken internal links found on origin/main (2026-12-22) pending user decision.
-// Any NEW broken internal link fails immediately. Run with --strict-links to fail on these too.
-const KNOWN_BROKEN_LINK_ALLOWLIST = new Set([
-  '/bengaluru-metro/routes/',
-  '/bengaluru-metro/mg-road-metro-station.html',
-  '/bengaluru-metro/whitefield-kadugodi-metro-station.html',
-  '/bengaluru-metro/itpl-metro-station.html',
-  '/blog/taj-mahal-by-agra-metro.html',
-  '/namo-bharat-rrts-guide/',
-]);
+// All previously allowlisted broken links were fixed in hotfix-indexing-3 (2026-12-22).
+// Guard now enforces strictly zero broken internal links in HTML pages.
+const KNOWN_BROKEN_LINK_ALLOWLIST = new Set([]);
 
 const errors = [];
 const warnings = [];
