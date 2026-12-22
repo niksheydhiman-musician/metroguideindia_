@@ -1151,10 +1151,232 @@ function buildBatchManifest() {
   return manifest;
 }
 
+function buildRoutesHub() {
+  const allFiles = Object.keys(baseline).sort();
+  const buckets = {
+    purple: [],
+    green: [],
+    yellow: [],
+    purpleGreen: [],
+    greenYellow: [],
+    allThree: [],
+    other: []
+  };
+
+  function routeLabel(file) {
+    const base = file.replace(/\.html$/, '');
+    const parts = base.split('-to-');
+    if (parts.length !== 2) return base;
+    const fmt = (slug) => {
+      if (slug === 'airport') return 'Kempegowda International Airport (KIAB)';
+      if (slug === 'orion-mall') return 'Orion Mall';
+      const id = ALIASES[slug] || slug;
+      if (STATIONS[id] && STATIONS[id].name) return STATIONS[id].name;
+      return slug.split('-').map(w => w ? w[0].toUpperCase() + w.slice(1) : '').join(' ');
+    };
+    return `${fmt(parts[0])} to ${fmt(parts[1])}`;
+  }
+
+  for (const file of allFiles) {
+    const [rawA, rawB] = file.replace(/\.html$/, '').split('-to-');
+    const aIsKnown = !!(STATIONS[ALIASES[rawA] || rawA]);
+    const bIsKnown = !!(STATIONS[ALIASES[rawB] || rawB]);
+    if (!aIsKnown || !bIsKnown || rawB === 'orion-mall') {
+      buckets.other.push({ file, label: routeLabel(file) });
+      continue;
+    }
+    const segs = computeRouteSegments(ALIASES[rawA] || rawA, ALIASES[rawB] || rawB);
+    const lineSet = [...new Set(segs.map(s => s.line))].sort().join('+');
+    const entry = { file, label: routeLabel(file) };
+    if (lineSet === 'PURPLE') buckets.purple.push(entry);
+    else if (lineSet === 'GREEN') buckets.green.push(entry);
+    else if (lineSet === 'YELLOW') buckets.yellow.push(entry);
+    else if (lineSet === 'GREEN+PURPLE') buckets.purpleGreen.push(entry);
+    else if (lineSet === 'GREEN+YELLOW') buckets.greenYellow.push(entry);
+    else if (lineSet === 'GREEN+PURPLE+YELLOW') buckets.allThree.push(entry);
+    else buckets.other.push(entry);
+  }
+
+  const totalCount = allFiles.length;
+  const pLine = LINES.PURPLE;
+  const gLine = LINES.GREEN;
+  const yLine = LINES.YELLOW;
+  const canonical = 'https://metroguideindia.com/bengaluru-metro/routes/';
+  const title = `Bengaluru Metro Routes: ${totalCount} Purple, Green & Yellow Line Guides`;
+  const description = `Browse all ${totalCount} Namma Metro route guides across Purple (${pLine.operationalStations} stations), Green (${gLine.operationalStations}) and Yellow (${yLine.operationalStations}) Lines with ₹10–₹90 fares, interchanges and timings.`;
+
+  const renderSection = (id, heading, sub, items, pillClass, pillText) => {
+    if (!items.length) return '';
+    const linksHtml = items
+      .map(it => `<li><a href="/bengaluru-metro/routes/${esc(it.file)}">${esc(it.label)}</a></li>`)
+      .join('\n');
+    return `<section class="hub-section" id="${esc(id)}" aria-labelledby="${esc(id)}-h">
+<div class="hub-sec-head">
+<div>
+<span class="corridor-pill ${esc(pillClass)}"><span class="corridor-pill-dot" aria-hidden="true"></span> ${esc(pillText)}</span>
+<h2 id="${esc(id)}-h">${esc(heading)} (${items.length})</h2>
+<p class="hub-sec-sub">${esc(sub)}</p>
+</div>
+</div>
+<ul class="hub-route-list">
+${linksHtml}
+</ul>
+</section>`;
+  };
+
+  const bcSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://metroguideindia.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Bengaluru Metro', item: 'https://metroguideindia.com/bengaluru-metro/' },
+      { '@type': 'ListItem', position: 3, name: 'Routes', item: canonical }
+    ]
+  };
+
+  const html = `<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large"/>
+<link rel="canonical" href="${canonical}"/>
+<meta property="og:title" content="${esc(title)}"/>
+<meta property="og:description" content="${esc(description)}"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="${canonical}"/>
+<meta property="og:site_name" content="MetroGuideIndia"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="${esc(title)}"/>
+<meta name="twitter:description" content="${esc(description)}"/>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5420399473611868" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SV6378N2ZW"></script>
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/css/main.css" fetchpriority="high"/>
+<link rel="stylesheet" href="/assets/css/bengaluru-route.css" fetchpriority="high"/>
+<style>
+.hub-intro{margin:10px 0 22px;max-width:72ch;color:#334155;font-size:1rem;line-height:1.6}
+.hub-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.hub-jump a{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid #d5dbe6;background:#fff;color:#0f2744;font-size:.875rem;font-weight:600;text-decoration:none}
+.hub-jump a:hover{border-color:#5b21b6;color:#5b21b6}
+.hub-section{margin:0 0 34px;padding:20px;border:1px solid #e2e8f0;border-radius:14px;background:#fff}
+.hub-sec-head h2{margin:8px 0 4px;font-size:1.35rem;color:#0f2744}
+.hub-sec-sub{margin:0 0 14px;color:#475569;font-size:.9rem}
+.hub-route-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px 16px}
+.hub-route-list li a{display:block;padding:8px 10px;border-radius:8px;border:1px solid #edf2f7;background:#f8fafc;color:#1e293b;font-size:.875rem;line-height:1.35;text-decoration:none}
+.hub-route-list li a:hover{background:#f3e8ff;border-color:#c4b5fd;color:#4c1d95}
+.hub-note{margin:18px 0 0;font-size:.85rem;color:#475569}
+@media(max-width:640px){.hub-section{padding:14px}.hub-route-list{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+${JSON.stringify(bcSchema)}
+</script>
+</head>
+<body class="dr-page blr-page">
+<header class="mgi-header">
+<div class="mgi-header-inner">
+<a href="/" class="logo" aria-label="MetroGuideIndia Home">
+<picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="38" height="38" alt="" decoding="async"/></picture>
+<span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span>
+</a>
+<nav class="mgi-nav-links" aria-label="Primary navigation">
+<a class="mgi-nav-link" href="/namo-bharat/">Namo Bharat</a>
+<a class="mgi-nav-link" href="/delhi-metro/">Delhi Metro</a>
+<a class="mgi-nav-link" href="/bengaluru-metro/" aria-current="page">Bengaluru Metro</a>
+<a class="mgi-nav-link" href="/stations">Stations</a>
+<a class="mgi-nav-link" href="/blog">Blog</a>
+</nav>
+<button class="mgi-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mgi-mobile-nav">
+<svg class="mgi-icon" aria-hidden="true"><use href="/assets/icons/sprite.svg#menu"></use></svg>
+</button>
+</div>
+<nav class="mgi-mobile-drawer" id="mgi-mobile-nav" aria-label="Mobile navigation">
+<a href="/">Home</a>
+<a href="/namo-bharat/">Namo Bharat RRTS</a>
+<a href="/delhi-metro/">Delhi Metro (DMRC)</a>
+<a href="/bengaluru-metro/" aria-current="page">Bengaluru Metro (BMRCL)</a>
+<a href="/stations">All Stations</a>
+<a href="/blog">Transit Blog</a>
+</nav>
+</header>
+
+<main>
+<div class="wrap">
+<nav class="mgi-breadcrumb" aria-label="Breadcrumb">
+<a href="/">Home</a>
+<span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+<a href="/bengaluru-metro/">Bengaluru Metro</a>
+<span class="mgi-breadcrumb-sep" aria-hidden="true"><svg class="mgi-icon mgi-icon--sm"><use href="/assets/icons/sprite.svg#chevron-right"></use></svg></span>
+<span class="mgi-breadcrumb-current" aria-current="page">Routes</span>
+</nav>
+
+<h1>Bengaluru Metro Routes Directory</h1>
+<p class="hub-intro">Browse all ${totalCount} Namma Metro (BMRCL) station-to-station route guides grouped by corridor — covering the Purple Line (${pLine.operationalStations} stations, ${pLine.officialLengthKm} km), Green Line (${gLine.operationalStations} stations, ${gLine.officialLengthKm} km), and Yellow Line (${yLine.operationalStations} stations, ${yLine.officialLengthKm} km). Active token fares range from ₹10 to ₹90 (Smart Card 5% peak / 10% off-peak discount). Looking for a specific station? Visit the <a href="/bengaluru-metro/stations/">Bengaluru Metro Stations directory</a> or use the <a href="/bengaluru-metro/">Namma Metro Route Planner</a>.</p>
+
+<nav class="hub-jump" aria-label="Jump to line section">
+<a href="#purple-line">Purple Line (${buckets.purple.length})</a>
+<a href="#green-line">Green Line (${buckets.green.length})</a>
+<a href="#yellow-line">Yellow Line (${buckets.yellow.length})</a>
+<a href="#purple-green">Purple &amp; Green (${buckets.purpleGreen.length})</a>
+<a href="#green-yellow">Green &amp; Yellow (${buckets.greenYellow.length})</a>
+<a href="#three-line">All 3 Lines (${buckets.allThree.length})</a>
+<a href="#airport-guides">Airport &amp; Walking (${buckets.other.length})</a>
+</nav>
+
+${renderSection('purple-line', 'Purple Line Direct Routes', `${pLine.terminals[0]} ↔ ${pLine.terminals[1]} · ${pLine.operationalStations} stations · ${pLine.officialLengthKm} km`, buckets.purple, 'corridor-pill--purple', 'Purple Line (BMRCL)')}
+${renderSection('green-line', 'Green Line Direct Routes', `${gLine.terminals[0]} ↔ ${gLine.terminals[1]} · ${gLine.operationalStations} stations · ${gLine.officialLengthKm} km`, buckets.green, 'corridor-pill--green', 'Green Line (BMRCL)')}
+${renderSection('yellow-line', 'Yellow Line Direct Routes', `${yLine.terminals[0]} ↔ ${yLine.terminals[1]} · ${yLine.operationalStations} stations · ${yLine.officialLengthKm} km`, buckets.yellow, 'corridor-pill--yellow', 'Yellow Line (BMRCL)')}
+${renderSection('purple-green', 'Purple & Green Line Interchange Routes', 'Transfer via Nadaprabhu Kempegowda Station, Majestic.', buckets.purpleGreen, 'corridor-pill--purple', 'Interchange Routes')}
+${renderSection('green-yellow', 'Green & Yellow Line Interchange Routes', 'Transfer via Rashtreeya Vidyalaya Road (RV Road).', buckets.greenYellow, 'corridor-pill--green', 'Interchange Routes')}
+${renderSection('three-line', 'Purple, Green & Yellow Line Routes', 'Two-interchange journeys via Majestic and RV Road.', buckets.allThree, 'corridor-pill--yellow', '2 Interchanges')}
+${renderSection('airport-guides', 'Airport Connector & Station Walking Guides', 'Kempegowda International Airport (KIAB) feeder and station-walk guides.', buckets.other, 'corridor-pill--direct', 'Connector Guides')}
+
+<section class="blr-official-note" aria-label="Official BMRCL Note">
+<div class="blr-official-top">
+<span class="blr-official-tag">Official Note</span>
+<span class="blr-official-sub">BMRCL Namma Metro Service</span>
+</div>
+<p class="blr-official-copy">MetroGuideIndia is independent and not affiliated with BMRCL. Fares, timings, platforms and facilities can change; confirm with the official <a href="https://www.bmrc.co.in/" rel="noopener noreferrer" target="_blank">BMRCL website</a> or call <strong>1800-425-12345</strong>.</p>
+</section>
+</div>
+</main>
+
+<footer class="mgi-footer">
+<div class="wrap">
+<div class="foot-logo"><a href="/" class="logo" aria-label="MetroGuideIndia Home"><picture class="brand-emblem-wrap" aria-hidden="true"><source type="image/webp" srcset="/assets/brand/emblem-light-40.webp 1x, /assets/brand/emblem-light-80.webp 2x, /assets/brand/emblem-light-120.webp 3x"/><img class="brand-emblem" src="/assets/brand/emblem-light-40.png" srcset="/assets/brand/emblem-light-40.png 1x, /assets/brand/emblem-light-80.png 2x, /assets/brand/emblem-light-120.png 3x" width="32" height="32" alt="" decoding="async"/></picture><span class="brand-wordmark"><span class="brand-wordmark-navy">metroguide</span><span class="brand-wordmark-orange">india</span></span></a></div>
+<p class="foot-desc">Independent transit resource, not affiliated with BMRCL.</p>
+<div class="foot-links">
+<a href="/">Home</a><span>·</span>
+<a href="/bengaluru-metro/">Bengaluru Metro</a><span>·</span>
+<a href="/bengaluru-metro/stations/">Stations</a><span>·</span>
+<a href="/blog.html">Blog</a><span>·</span>
+<a href="/contact.html">Contact</a><span>·</span>
+<a href="/disclaimer.html">Disclaimer</a>
+</div>
+<div class="foot-copy">© 2026 MetroGuideIndia. Independent transit resource, not affiliated with BMRCL.</div>
+</div>
+</footer>
+<script src="/assets/js/scripts.js" defer></script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(ROUTES_DIR, 'index.html'), html, 'utf8');
+  console.log(`Generated hub: bengaluru-metro/routes/index.html (${totalCount} routes)`);
+}
+
 const BATCH_FILE_PATH = path.join(ROOT, 'seo-baseline/bengaluru/stageB-batches.json');
 const batchArg = args.find(a => a.startsWith('--batch='));
 let targets = [];
-if (args.includes('--plan-batches')) {
+if (args.includes('--hub')) {
+  buildRoutesHub();
+  process.exit(0);
+} else if (args.includes('--plan-batches')) {
   const m = buildBatchManifest();
   console.log(`Planned ${m.batches.length} Stage B batches for ${m.stageBTotal} routes:`);
   for (const b of m.batches) console.log(`  Batch ${b.batch} (${b.tier}): ${b.count} files`, JSON.stringify(b.lineBreakdown));
@@ -1174,7 +1396,7 @@ if (args.includes('--plan-batches')) {
   if (fArg) targets = fArg.slice('--files='.length).split(',').map(s => s.trim()).filter(Boolean);
 }
 if (!targets.length) {
-  console.error('Usage: node generate_bengaluru_routes.js --plan-batches | --canary | --batch=N | --all | --files=a.html,b.html');
+  console.error('Usage: node generate_bengaluru_routes.js --hub | --plan-batches | --canary | --batch=N | --all | --files=a.html,b.html');
   process.exit(1);
 }
 
@@ -1184,6 +1406,7 @@ for (const file of targets) {
   fs.writeFileSync(path.join(ROUTES_DIR, file), html, 'utf8');
   console.log('Generated:', path.join('bengaluru-metro/routes', file));
 }
+if (args.includes('--all')) buildRoutesHub();
 
 if (args.includes('--write-logs') || args.includes('--canary') || batchArg || args.includes('--all')) {
   const tmPath = path.join(ROOT, 'seo-baseline/bengaluru/title-meta-changes.md');

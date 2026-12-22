@@ -639,7 +639,7 @@ async function runBrowserSuite(targetFiles, isStageA, batchNum) {
     targetFiles = bObj.files;
     allowedFiles = [...CANARIES, ...m.batches.filter(x => x.batch <= batchNum).flatMap(x => x.files)];
   } else {
-    targetFiles = fs.readdirSync(ROUTES_DIR).filter(f => f.endsWith('.html')).sort();
+    targetFiles = fs.readdirSync(ROUTES_DIR).filter(f => f.endsWith('.html') && f !== 'index.html').sort();
     allowedFiles = targetFiles;
   }
 
