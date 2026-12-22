@@ -59,6 +59,8 @@ jobs:
             --exclude='/tests/' \
             --exclude='/templates/' \
             --exclude='/docs/' \
+            --exclude='/scripts/' \
+            --exclude='/hotfix-report/' \
             --exclude='__pycache__/' \
             --exclude='/00_*.md' \
             --exclude='/COMMIT_READY_SUMMARY.md' \
@@ -78,12 +80,18 @@ jobs:
           test -f _site/CNAME
           test -f _site/robots.txt
           test -f _site/sitemap.xml
+          test -f _site/ads.txt
           test -d _site/assets/brand
           test ! -e _site/brand-source
           test ! -e _site/seo-baseline
           test ! -e _site/ui-review
           test ! -e _site/tests
           test ! -e _site/templates
+          test ! -e _site/scripts
+          test ! -e _site/hotfix-report
+
+      - name: Run pre-deploy indexing & health guard
+        run: node scripts/predeploy_check.js _site
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
